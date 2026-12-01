@@ -101,7 +101,7 @@ export default function BeltTrackingPage() {
 
         <h2>Your gym&rsquo;s promotion guidelines</h2>
         <p>
-          Each gym sets its own numbers: training days per stripe, training days for the belt, and months at the belt. They start from these recommended values:
+          Each gym sets its own numbers: days trained per stripe, days trained for the belt, and months at the belt. Days trained are days the member actually trained; months are calendar time, and a belt needs both. They start from these recommended values:
         </p>
       </div>
 
@@ -110,8 +110,8 @@ export default function BeltTrackingPage() {
           <thead className="text-xs uppercase tracking-wider text-zinc-400">
             <tr className="border-b border-white/10">
               <th scope="col" className="px-5 py-4 font-semibold">Belt</th>
-              <th scope="col" className="px-5 py-4 font-semibold">Days per stripe</th>
-              <th scope="col" className="px-5 py-4 font-semibold">Days for belt</th>
+              <th scope="col" className="px-5 py-4 font-semibold">Days trained per stripe</th>
+              <th scope="col" className="px-5 py-4 font-semibold">Days trained for belt</th>
               <th scope="col" className="px-5 py-4 font-semibold">Months at belt</th>
             </tr>
           </thead>

@@ -41,7 +41,7 @@ const ROWS = [
   {
     feature: "Check-in",
     bjjUs:
-      "In the app, and every check-in is confirmed: by the member's phone on arrival, by the member, or by the professor after class.",
+      "In the app, or automatically on arrival if the member turns it on. Every check-in is confirmed: by the member's phone on arrival, by the member, or by the professor after class.",
     other: "Often a front-desk kiosk or self check-in, counted as entered.",
   },
   {

@@ -86,7 +86,7 @@ export default function FamiliesPage() {
             Other members may see a child&rsquo;s name and belt, for example in class or event lists. Other gyms can&rsquo;t see it.
           </li>
           <li>
-            Arrival check-in is optional and works on the phone of the person who is signed in. If a parent turns it on, arriving at the gym also tells the gym that the kids they checked in made it to class: a yes or no, never a location.
+            Arrival check-in is optional and works on the phone of the person who is signed in. If a parent turns it on, arriving at the gym also tells the gym that the kids they checked in made it to class: a yes or no, never a location. Kids are never checked in automatically.
           </li>
           <li>Apple Health is optional and saves only the signed-in person&rsquo;s own classes, never a child&rsquo;s.</li>
           <li>

@@ -31,7 +31,12 @@ const FAQS: FaqItem[] = [
   {
     question: "Does the app track where members are?",
     answer:
-      "No. Arrival check-in is optional, and the gym learns only whether a member made it to a class they checked in to. The location never leaves the phone.",
+      "No. Arrival check-in is optional, and the gym learns only whether a member made it to a class. The location never leaves the phone.",
+  },
+  {
+    question: "Can members be checked in automatically?",
+    answer:
+      "Yes, if they turn it on. With \"Check me in automatically\" on, when a member arrives at the gym and exactly one of their classes is starting or running, the app checks them in and tells them, with Undo. If two classes could fit, they get a reminder to tap instead. Kids are never checked in automatically. It's off by default.",
   },
   {
     question: "What if someone forgets to check in?",
@@ -74,9 +79,12 @@ export default function AttendancePage() {
         <h2>Checking in to class</h2>
         <ul>
           <li>Members check in from the class schedule, up to 36 hours ahead.</li>
+          <li>
+            <strong>Or automatically, if they choose.</strong> With &ldquo;Check me in automatically&rdquo; on, a member who arrives at the gym when exactly one of their classes is starting or running is checked in and told, with Undo. If two classes could fit, they get a reminder to tap instead. It&rsquo;s off by default, and kids are never checked in automatically.
+          </li>
           <li>The app can remind them before class, and again when they arrive at the gym.</li>
           <li>Parents check in their kids from their own phone.</li>
-          <li>Professors can add or remove check-ins for the last 7 days, so a forgotten check-in is easy to fix.</li>
+          <li>Professors can check in several members at once from Class attendance, and add or remove check-ins for the last 7 days, so a forgotten check-in is easy to fix.</li>
         </ul>
 
         <h2>What attendance powers</h2>
@@ -97,7 +105,7 @@ export default function AttendancePage() {
 
         <h2>Locations stay on the phone</h2>
         <p>
-          Arrival check-in is optional. When it&rsquo;s on, the gym learns only whether a member made it to a class they checked in to. Members&rsquo; locations never leave their phones, and they can turn arrival check-in off at any time; everything else keeps working.
+          Arrival check-in is optional, and so is automatic check-in. When they&rsquo;re on, the gym learns only whether a member made it to a class. Members&rsquo; locations never leave their phones, and they can turn either off at any time; everything else keeps working.
         </p>
       </div>
 

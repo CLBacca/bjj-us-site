@@ -42,6 +42,11 @@ const FAQS: FaqItem[] = [
     question: "How do I know who hasn't signed?",
     answer: "Waiver signatures lists only who still has to sign, with each child's parent.",
   },
+  {
+    question: "What language is the waiver in?",
+    answer:
+      "English. What members sign is always the English text, even when they use the app in Portuguese: buttons and labels follow their language, and a note tells them the waiver is in English.",
+  },
 ]
 
 export default function WaiversPage() {

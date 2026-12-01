@@ -62,7 +62,12 @@ export default function BrandedAppPage() {
         <ul>
           <li>Your gym&rsquo;s name, logo and colors throughout the app.</li>
           <li>Your class schedule, with what&rsquo;s on now and next.</li>
-          <li>Your lesson library and the week&rsquo;s focus, from your professors.</li>
+          <li>Your lesson library, from your professors.</li>
+          <li>
+            The weekly focus: what your professors want everyone drilling this week, with notes and links to the glossary. Set one for the whole gym, or one for each track: Gi, No-Gi, Women, Kids Gi and Kids No-Gi. Each member sees their own track&rsquo;s focus first and can tap to read the others.
+          </li>
+          <li>A jiu-jitsu glossary, with your gym&rsquo;s own terms beside the shared ones. Only your gym sees its terms.</li>
+          <li>A round timer for rolls, positional rounds, shark tank and competition rounds, with templates such as Tabata, EMOM and 30/30, and your gym&rsquo;s own presets.</li>
           <li>Your events: seminars, camps and competitions, with sign-up in the app.</li>
           <li>Your waiver, and an online waiver page for trial students in your logo and color.</li>
         </ul>

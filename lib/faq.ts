@@ -35,7 +35,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "How does check-in and attendance work?",
     answer:
-      'Every check-in is confirmed. With arrival check-in on, the member\'s phone tells the gym they made it (yes or no, the location never leaves the phone). Otherwise the app asks the member "Did you make it?", and after class the professor approves or removes whoever is left.',
+      'Every check-in is confirmed. Members check in from the app, or automatically when they arrive if they turn it on. With arrival check-in on, the member\'s phone tells the gym they made it (yes or no, the location never leaves the phone). Otherwise the app asks the member "Did you make it?", and after class the professor approves or removes whoever is left.',
   },
   {
     question: "How does BJJ-US track belts and promotions?",
@@ -66,6 +66,11 @@ export const FAQ: FaqItem[] = [
     question: "How fast can my gym go live?",
     answer:
       "The same day. Send us your gym's name, logo, brand color and the owner's email. We create your gym, the owner adds the schedule and plans, and members join with their invite codes.",
+  },
+  {
+    question: "Does BJJ-US have a round timer?",
+    answer:
+      "Yes. Members open a round timer from the app's Train tab for rolls, positional rounds, shark tank and competition rounds. It has a start bell, a countdown ring and a template library with Tabata, EMOM, 30/30, drills and more, and staff can save the gym's own presets.",
   },
   {
     question: "Is my gym's data private?",

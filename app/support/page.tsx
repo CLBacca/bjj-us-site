@@ -41,6 +41,11 @@ const MEMBERS: FaqItem[] = [
       "Your gym confirms each check-in. If your phone didn't confirm you arrived, the app asks you instead: tap Yes, or Remove my check-in if you couldn't go. Parents answer for the kids they checked in. You can answer until 15 minutes after the class; after that, your professor approves or removes it.",
   },
   {
+    question: "I was checked in automatically, but I'm not training.",
+    answer:
+      "Tap Undo on the notification that says you were checked in. To stop it happening, turn off Check me in automatically under Profile → Arrival check-in; you'll get a reminder to tap instead.",
+  },
+  {
     question: "I'm not getting notifications.",
     answer:
       "Make sure notifications are allowed for BJJ-US in your phone's Settings, and check Profile → Notification settings in the app.",
@@ -48,7 +53,7 @@ const MEMBERS: FaqItem[] = [
   {
     question: "Why does the app ask for my location?",
     answer:
-      "Only if you turn on Profile → Arrival check-in. Then the app can remind you to check in when you arrive at your gym, and, if you already checked in, tell your gym you made it. Your gym learns only that yes or no. Your location stays on your phone and is never shared. You can say no, or turn it off later in your phone's Settings; everything else keeps working.",
+      "Only if you turn on Profile → Arrival check-in. Then the app can remind you to check in when you arrive at your gym, and, if you already checked in, tell your gym you made it. If you also turn on Check me in automatically, it checks you in when you arrive and exactly one of your classes is starting or running. Your gym learns only that yes or no. Your location stays on your phone and is never shared. You can say no, or turn it off later in your phone's Settings; everything else keeps working.",
   },
   {
     question: "How does Apple Health work?",

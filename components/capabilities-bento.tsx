@@ -70,7 +70,7 @@ export function CapabilitiesBento() {
               <span className="text-xs text-zinc-400">Every check-in confirmed</span>
             </div>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-300">
-              Members check in to class in one tap on their own phone. With arrival check-in on, the phone confirms they made it; otherwise the app asks &ldquo;Did you make it?&rdquo; and the professor approves the rest after class. Every confirmed class counts toward their next promotion.
+              Members check in to class in one tap on their own phone, or automatically when they arrive if they turn it on. With arrival check-in on, the phone confirms they made it; otherwise the app asks &ldquo;Did you make it?&rdquo; and the professor approves the rest after class. Every confirmed class counts toward their next promotion.
             </p>
             <MoreLink href="/bjj-attendance-app/">More about attendance</MoreLink>
           </div>
