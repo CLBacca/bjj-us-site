@@ -41,6 +41,7 @@ structured data are both built from that list. The trial length is in `lib/trial
 | `/branded-gym-app/` | Feature page: each gym's name, logo and colors |
 | `/families/` | Kids and families — App Store Age Suitability URL: how children use the app, what it leaves out, who sees a child's information |
 | `/waiver/?gym=<subdomain>` | A gym's waiver for trial students (no account yet); `&t=<token>` is a lead's personal link. Talks to `api.bjj-us.com/public/waiver` (JJ APP `src/waiver_web.py`); locally to `127.0.0.1:8001` |
+| `/timer/connection-bjj/` | Connection BJJ's round timer for the gym TV (one self-contained file, no API): the app's presets, phase colors and sounds; TV remote arrows + OK. Hosted for the gym |
 
 `/terms/` and `/privacy/app/` are used by the app and by Apple: never move or
 rename them. Keep `public/.well-known/apple-app-site-association` (universal
@@ -55,7 +56,7 @@ the same commit as any app change that collects new data — all three privacy p
 - `public/robots.txt`, `public/sitemap.xml` and `public/llms.txt` (a plain summary for AI crawlers) are served at the root. Add every new public page to the sitemap and to `llms.txt`, and link it from the footer (`components/footer.tsx` and the static legal pages' footers).
 - FAQ structured data: on the home page it's built from `lib/faq.ts`. On the support page and the four feature pages, the `application/ld+json` in the head repeats each page's FAQ word for word: change both together.
 - The site shows no prices (removed 2026-11-22): gyms email support@bjj-us.com for pricing. Don't add prices anywhere (pages, `llms.txt`, the structured data, store listings) without the owner's OK.
-- Pages that shouldn't be in search carry `<meta name="robots" content="noindex">`: `/waiver/`, `/privacy/connection-bjj/`, `/privacy/gym-template/`.
+- Pages that shouldn't be in search carry `<meta name="robots" content="noindex">`: `/waiver/`, `/privacy/connection-bjj/`, `/privacy/gym-template/`, `/timer/connection-bjj/`.
 - IndexNow: the key file is `public/b1f9426e5ac69dc2d83389e464500bfd.txt`. After a deploy changes pages, tell Bing and the other IndexNow engines:
 
   ```bash
