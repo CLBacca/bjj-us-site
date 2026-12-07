@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get the app — BJJ-US</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Download the free BJJ-US app for your gym, on the App Store or Google Play.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#0E0E11">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>
+    // One link for posters, QR codes and messages: bjj-us.com/app/ sends each
+    // phone to its own store, so a printed code never has to change.
+    // ANDROID_LIVE: set to true once BJJ-US is public on Google Play
+    // (bjj-us-admin docs/google-play.md). Until then Android phones stay on
+    // this page and see "coming soon".
+    var APP_STORE = 'https://apps.apple.com/us/app/bjj-us/id6824634967';
+    var GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=com.connectionbjj.app';
+    var ANDROID_LIVE = false;
+    (function () {
+      var ua = navigator.userAgent || '';
+      // iPadOS reports itself as a Mac; a touch screen gives it away.
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var android = /Android/.test(ua);
+      if (ios) location.replace(APP_STORE);
+      else if (android && ANDROID_LIVE) location.replace(GOOGLE_PLAY);
+    })();
+  </script>
+  <style>
+    .getapp .wrap { max-width: 640px; }
+    .getapp .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0; }
+    .getapp .store { display: inline-flex; flex-direction: column; justify-content: center; min-height: 56px; padding: 10px 20px;
+                     border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: inherit; min-width: 200px; }
+    .getapp .store small { color: var(--muted); font-size: 13px; }
+    .getapp .store b { font: 700 20px/1.2 var(--display); }
+    .getapp .store.off { opacity: .6; pointer-events: none; }
+    .getapp ol { padding-left: 22px; margin: 24px 0; }
+    .getapp ol li { color: var(--soft); }
+    .getapp ol li + li { margin-top: 12px; }
+    .getapp .help { color: var(--muted); font-size: 15px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="BJJ-US home">
+        <img src="../assets/logo.svg" alt="" width="34" height="34">
+        BJJ-US
+      </a>
+    </div>
+  </header>
+
+  <main class="doc getapp">
+    <div class="wrap">
+      <h1>Get the BJJ-US app</h1>
+      <p class="lead">Your gym's app for class schedules, check-ins, belt progress and the technique library. It's free.</p>
+      <div class="stores">
+        <a class="store" id="apple" href="https://apps.apple.com/us/app/bjj-us/id6824634967">
+          <small>iPhone and iPad</small><b>App Store</b>
+        </a>
+        <a class="store off" id="google" href="https://play.google.com/store/apps/details?id=com.connectionbjj.app" aria-disabled="true">
+          <small id="google-note">Android: coming soon</small><b>Google Play</b>
+        </a>
+      </div>
+      <ol>
+        <li>Download <strong>BJJ-US</strong> and open it.</li>
+        <li>Enter the invite code your gym gave you. Each code is personal and works once: ask at the front desk if you don't have one.</li>
+        <li>Create your login. The app then shows your gym's name, logo and colors.</li>
+      </ol>
+      <p class="help">Stuck? Email <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 BJJ-US</span>
+      <nav aria-label="Help and legal">
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    if (ANDROID_LIVE) {
+      var g = document.getElementById('google');
+      g.classList.remove('off');
+      g.removeAttribute('aria-disabled');
+      document.getElementById('google-note').textContent = 'Android phones';
+    }
+  </script>
+</body>
+</html>
