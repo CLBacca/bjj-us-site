@@ -36,7 +36,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can members be checked in automatically?",
     answer:
-      "Yes, if they turn it on. With \"Check me in automatically\" on, when a member arrives at the gym and exactly one of their classes is starting or running, the app checks them in and tells them, with Undo. If two classes could fit, they get a reminder to tap instead. Kids are never checked in automatically. It's off by default.",
+      "Yes, if they turn it on. With \"Check me in automatically\" on, when a member arrives at the gym and one of their classes is starting or running, the app checks them in and tells them, with Undo. If two are on at the same time, it picks the one they go to most. If it can't tell, they get a reminder to tap instead. Kids are never checked in automatically. It's off by default.",
   },
   {
     question: "What if someone forgets to check in?",
@@ -80,7 +80,7 @@ export default function AttendancePage() {
         <ul>
           <li>Members check in from the class schedule, up to 36 hours ahead.</li>
           <li>
-            <strong>Or automatically, if they choose.</strong> With &ldquo;Check me in automatically&rdquo; on, a member who arrives at the gym when exactly one of their classes is starting or running is checked in and told, with Undo. If two classes could fit, they get a reminder to tap instead. It&rsquo;s off by default, and kids are never checked in automatically.
+            <strong>Or automatically, if they choose.</strong> With &ldquo;Check me in automatically&rdquo; on, a member who arrives at the gym when one of their classes is starting or running is checked in and told, with Undo. If two are on at the same time, the app picks the one they go to most. If it can&rsquo;t tell, they get a reminder to tap instead. It&rsquo;s off by default, and kids are never checked in automatically.
           </li>
           <li>The app can remind them before class, and again when they arrive at the gym.</li>
           <li>Parents check in their kids from their own phone.</li>
