@@ -26,20 +26,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const description =
-  "The app for BJJ gyms: confirmed check-ins, the class schedule, belt and stripe tracking, promotions and waivers, branded with your gym's name, logo and colors.";
+  "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place.";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://bjj-us.com'),
-  title: 'BJJ Gym App and Jiu-Jitsu Gym Software | BJJ-US',
+  title: 'BJJ-US | Jiu-Jitsu Academy App & Gym Management Software',
   description,
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
+    locale: 'en_US',
     siteName: 'BJJ-US',
     url: '/',
-    title: 'BJJ-US — The app for your jiu-jitsu gym',
-    description:
-      'Confirmed check-ins, schedule, belt progress, promotions and waivers, branded for your gym.',
+    title: 'BJJ-US | Jiu-Jitsu Academy App & Gym Management Software',
+    description,
   },
   twitter: {
     card: 'summary_large_image',

@@ -32,8 +32,8 @@
     .confirm ol { padding-left: 22px; margin: 24px 0; }
     .confirm ol li { color: var(--soft); }
     .confirm ol li + li { margin-top: 12px; }
-    .confirm .lang { border: 1px solid var(--border); background: none; border-radius: 8px; padding: 6px 10px;
-                     font: 600 13px var(--body); color: var(--muted); cursor: pointer; }
+    .confirm .lang { border: 1px solid var(--border); background: #18181B; border-radius: 8px; padding: 6px 10px;
+                     font: 600 13px var(--body); color: var(--soft); cursor: pointer; }
     .confirm .help { color: var(--muted); font-size: 15px; margin-top: 28px; }
   </style>
 </head>
@@ -51,12 +51,16 @@
     <div class="wrap">
       <div class="head">
         <div class="mark" id="mark" aria-hidden="true">✓</div>
-        <button class="lang" id="lang" type="button" aria-label="Português / English">PT</button>
+        <select class="lang" id="lang" aria-label="Language: English, Español, Português">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+          <option value="pt">PT</option>
+        </select>
       </div>
       <h1 id="title">Email confirmed</h1>
       <p class="lead" id="lead">Your account is ready. Now go back to the BJJ-US app to finish joining your gym.</p>
       <ol id="steps">
-        <li>Open the <strong>Gym</strong> app on your phone.</li>
+        <li>Open the <strong>BJJ-US</strong> app on your phone.</li>
         <li>Tap <strong>Sign in</strong> and use the email and password you just created.</li>
         <li>If the app asks, enter your gym’s invite code and your details to finish joining. Your gym’s name and logo appear once you’re in.</li>
       </ol>
@@ -85,7 +89,7 @@
             title: 'Email confirmed',
             lead: 'Your account is ready. Now go back to the BJJ-US app to finish joining your gym.',
             steps: [
-              'Open the <strong>Gym</strong> app on your phone.',
+              'Open the <strong>BJJ-US</strong> app on your phone.',
               'Tap <strong>Sign in</strong> and use the email and password you just created.',
               'If the app asks, enter your gym’s invite code and your details to finish joining. Your gym’s name and logo appear once you’re in.'
             ],
@@ -100,7 +104,7 @@
             lead: 'Something went wrong with this confirmation link.'
           },
           retry: [
-            'Open the <strong>Gym</strong> app and tap <strong>Sign in</strong> with your email and password.',
+            'Open the <strong>BJJ-US</strong> app and tap <strong>Sign in</strong> with your email and password.',
             'If it signs you in, your email is already confirmed: finish joining your gym.',
             'If it says your email isn’t confirmed, email ' + SUPPORT + ' and we’ll send you a new link.'
           ],
@@ -133,13 +137,42 @@
           ],
           retryNote: 'Sua conta e sua senha estão seguras: nada muda até você entrar.',
           help: 'Precisa de ajuda? Escreva para ' + SUPPORT + '.'
+        },
+        es: {
+          ok: {
+            title: 'Correo confirmado',
+            lead: 'Tu cuenta está lista. Ahora vuelve a la app BJJ-US para terminar de unirte a tu academia.',
+            steps: [
+              'Abre la app <strong>BJJ-US</strong> en tu teléfono.',
+              'Toca <strong>Iniciar sesión</strong> y usa el correo y la contraseña que acabas de crear.',
+              'Si la app lo pide, ingresa el código de invitación de tu academia y tus datos para terminar. El nombre y el logo de tu academia aparecen en cuanto entras.'
+            ],
+            note: '¿Abriste este correo en una computadora? No hay problema: inicia sesión en tu teléfono. Ya puedes cerrar esta página.'
+          },
+          expired: {
+            title: 'Este enlace ha caducado',
+            lead: 'Los enlaces de confirmación funcionan una sola vez y caducan después de un tiempo. Algunas apps de correo abren los enlaces para revisarlos y eso puede usarlos.'
+          },
+          failed: {
+            title: 'No pudimos confirmar tu correo',
+            lead: 'Algo salió mal con este enlace de confirmación.'
+          },
+          retry: [
+            'Abre la app <strong>BJJ-US</strong> y toca <strong>Iniciar sesión</strong> con tu correo y contraseña.',
+            'Si inicia sesión, tu correo ya está confirmado: termina de unirte a tu academia.',
+            'Si dice que tu correo no está confirmado, escribe a ' + SUPPORT + ' y te enviaremos un enlace nuevo.'
+          ],
+          retryNote: 'Tu cuenta y contraseña están seguras: nada cambia hasta que inicies sesión.',
+          help: '¿Necesitas ayuda? Escribe a ' + SUPPORT + '.'
         }
       };
 
       var match = /[?&]status=(expired|failed)/.exec(location.search);
       var status = match ? match[1] : 'ok';
-      var lang = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+      var navLang = (navigator.language || '').toLowerCase();
+      var lang = navLang.indexOf('pt') === 0 ? 'pt' : navLang.indexOf('es') === 0 ? 'es' : 'en';
       try { lang = localStorage.getItem('confirmed.lang') || lang; } catch (e) { /* private mode */ }
+      if (!T[lang]) lang = 'en';
 
       function $(id) { return document.getElementById(id); }
 
@@ -147,7 +180,7 @@
         var L = T[lang];
         var page = L[status];
         var steps = status === 'ok' ? page.steps : L.retry;
-        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en';
         document.title = page.title + ' — BJJ-US';
         $('mark').textContent = status === 'ok' ? '✓' : '!';
         $('mark').className = status === 'ok' ? 'mark' : 'mark bad';
@@ -156,11 +189,12 @@
         $('steps').innerHTML = steps.map(function (s) { return '<li>' + s + '</li>'; }).join('');
         $('note').textContent = status === 'ok' ? page.note : L.retryNote;
         $('help').innerHTML = L.help;
-        $('lang').textContent = lang === 'pt' ? 'EN' : 'PT';
+        $('lang').value = lang;
       }
 
-      $('lang').addEventListener('click', function () {
-        lang = lang === 'pt' ? 'en' : 'pt';
+      $('lang').addEventListener('change', function () {
+        lang = $('lang').value;
+        if (!T[lang]) lang = 'en';
         try { localStorage.setItem('confirmed.lang', lang); } catch (e) { /* private mode */ }
         render();
       });

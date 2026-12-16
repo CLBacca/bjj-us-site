@@ -16,56 +16,61 @@ export const FAQ: FaqItem[] = [
   {
     question: "What is BJJ-US?",
     answer:
-      "BJJ-US is an app for running a Brazilian jiu-jitsu gym. Members check in to class, see the schedule and track their belt and stripes. Professors confirm attendance and award promotions. Owners manage memberships, waivers and reports. Every gym sees the app with its own name, logo and colors.",
+      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup Stripe memberships.",
   },
   {
     question: "Who is BJJ-US best for?",
     answer:
-      "Best for jiu-jitsu academies that want their own branded member app and attendance they can trust. It's built for BJJ only: adult and kids belt systems, stripes, promotions and family accounts work the way a jiu-jitsu gym runs.",
+      "Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe billing without generic fitness clutter.",
   },
   {
     question: "How much does BJJ-US cost?",
     answer: priceAnswer,
   },
   {
+    question: "Does BJJ-US charge a markup on Stripe payments?",
+    answer:
+      "No. Your gym connects its own Stripe account directly through Stripe Connect with 0.0% platform markup on memberships, pro-shop gear, and paid seminars or events. You pay only Stripe's standard processing fees.",
+  },
+  {
     question: "Does my gym get its own branded app?",
     answer:
-      "Yes. Members download BJJ-US and join with your gym's invite code; from then on the app shows your gym's name, logo and colors. Change them anytime and every member sees the new look, with no app update and no extra fee.",
+      "Yes. Members download BJJ-US free and join with your gym's invite code; from then on the app shows your gym's name, logo and colors. Change them anytime and every member sees the new look immediately, with no app update and no extra fee.",
   },
   {
     question: "How does check-in and attendance work?",
     answer:
-      'Every check-in is confirmed. Members check in from the app, or automatically when they arrive if they turn it on. With arrival check-in on, the member\'s phone tells the gym they made it (yes or no, the location never leaves the phone). Otherwise the app asks the member "Did you make it?", and after class the professor approves or removes whoever is left.',
+      'Members check in from the app, automatically when they arrive if they turn it on, or at a front-desk kiosk. Every check-in is confirmed: with arrival check-in on, the member\'s phone tells the gym they made it (yes or no—the location never leaves the phone); otherwise the app asks "Did you make it?", and after class the professor approves or removes whoever is left.',
   },
   {
     question: "How does BJJ-US track belts and promotions?",
     answer:
-      "BJJ-US follows the adult and kids belt systems by age, with stripes. It counts each student's time at their belt and training days since their last promotion, and shows who meets your gym's promotion guidelines. The professor always decides.",
+      "BJJ-US follows the IBJJF adult and kids belt systems by age, with stripes. It counts each student's confirmed training days and months at their current belt, and shows professors who meets your gym's promotion guidelines. The professor always makes the final promotion decision.",
+  },
+  {
+    question: "Can academies share their own technique videos and weekly focus?",
+    answer:
+      "Yes. Professors publish their own lesson video library, set a weekly focus for the whole gym or by track (Gi, No-Gi, Women, Kids Gi, Kids No-Gi), and add academy-specific terms to the jiu-jitsu glossary—keeping students focused between classes with no ads or distracting social feeds.",
   },
   {
     question: "Can parents manage their kids' accounts?",
     answer:
-      "Yes. A parent manages their children from one login: checking in, the schedule, belt progress and signing the waiver for them.",
+      "Yes. A parent manages their children under 16 from one login: checking them in to class, viewing the schedule, following belt and stripe progress, and signing the gym's waiver for them.",
   },
   {
-    question: "Does BJJ-US handle waivers?",
+    question: "Does BJJ-US handle digital waivers?",
     answer:
-      "Yes. Start from our waiver template with your gym's legal name, address and state filled in. Members sign in the app, trial students sign online before their first class, and parents sign for kids. Every signature is kept with the exact version signed.",
+      "Yes. Start from our waiver template with your gym's legal name, address and state filled in. Members sign in the app, trial students sign online on your branded waiver page before their first class, and parents sign for kids. Every signature is stored with the exact version signed.",
   },
   {
-    question: "Can I import my current members?",
+    question: "Is BJJ-US available on iPhone, Android, and the web?",
     answer:
-      "Yes. Upload your member list as a spreadsheet (CSV) on the BJJ-US admin website. BJJ-US creates an invite code for each member to join.",
+      "The BJJ-US member app is live on iPhone and iPad on the App Store, and owners and professors manage the academy from any browser at admin.bjj-us.com. The Android member app is coming soon.",
   },
   {
-    question: "Is there a website for gym owners and professors?",
+    question: "Can I import my current members and how fast can my gym go live?",
     answer:
-      "Yes. Owners and professors sign in at admin.bjj-us.com to manage members, the class schedule, attendance, reports, the lesson library, waivers and the gym's branding from a computer.",
-  },
-  {
-    question: "How fast can my gym go live?",
-    answer:
-      "The same day. Send us your gym's name, logo, brand color and the owner's email. We create your gym, the owner adds the schedule and plans, and members join with their invite codes.",
+      "Your gym can go live the same day. Send us your gym's name, logo, brand color and owner email, then upload your member list as a CSV spreadsheet on admin.bjj-us.com (names, birth dates, belts, stripes, parent links, and plans). BJJ-US creates an invite code for each member to join.",
   },
   {
     question: "Does BJJ-US have a round timer?",
@@ -73,13 +78,13 @@ export const FAQ: FaqItem[] = [
       "Yes. Members open a round timer from the app's Train tab for rolls, positional rounds, shark tank and competition rounds. It has a start bell, a countdown ring and a template library with Tabata, EMOM, 30/30, drills and more, and staff can save the gym's own presets.",
   },
   {
-    question: "Is my gym's data private?",
+    question: "Is my gym's data private and where is it hosted?",
     answer:
-      "Yes. Each gym's members, attendance and payments are kept separate from every other gym's, and members' locations never leave their phones.",
+      "Yes. All data is stored and processed in the United States, each gym's members, attendance and payments are isolated at the database level, we never show ads or sell data, and members' phone locations never leave their phones.",
   },
   {
     question: "What languages does BJJ-US support?",
     answer:
-      "The app is in English and Portuguese, and more languages are coming, including Spanish, Italian and French. Each member picks their language, and notifications follow their choice.",
+      "The app is in English, Portuguese, and Spanish, and more languages are coming, including Italian and French. Each member picks their language, and notifications follow their choice.",
   },
 ]

@@ -2,7 +2,12 @@ import type { Metadata } from "next"
 
 import { pageMetadata } from "@/lib/page-metadata"
 
-import { ContentPage, prose } from "@/components/content-page"
+import {
+  breadcrumbJsonLd,
+  ContentPage,
+  prose,
+  webPageJsonLd,
+} from "@/components/content-page"
 
 const PATH = "families/"
 const DESCRIPTION =
@@ -10,7 +15,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Kids and Families — BJJ-US",
+  title: "Kids BJJ Gym App & Family Accounts | BJJ-US",
   description: DESCRIPTION,
   ogTitle: "BJJ-US for Kids and Families",
 })
@@ -21,6 +26,15 @@ export default function FamiliesPage() {
       crumb="Families"
       eyebrow="Parents"
       title="Kids and families"
+      jsonLd={[
+        breadcrumbJsonLd("Families", PATH),
+        webPageJsonLd({
+          name: "Kids BJJ Gym App & Family Accounts",
+          path: PATH,
+          description: DESCRIPTION,
+          dateModified: "2026-11-03",
+        }),
+      ]}
       intro={
         <>
           <p className="text-xs text-zinc-500">Updated November 3, 2026</p>

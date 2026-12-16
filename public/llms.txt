@@ -1,34 +1,54 @@
 # BJJ-US
 
-> BJJ-US is a gym management software platform and branded member mobile app built exclusively for Brazilian Jiu-Jitsu (BJJ) academies in the United States.
+> BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place—built exclusively for Brazilian Jiu-Jitsu (BJJ) academies in the United States.
 
 ## Entity Clarification
-- **Name:** BJJ-US
+- **Name:** BJJ-US (not a BJJ federation, tournament organizer, or gym directory)
 - **Category:** Brazilian Jiu-Jitsu Gym Management Software (SaaS) & Branded Member App
 - **Website:** https://bjj-us.com/
-- **Platforms:** Web (Admin & Professor Console) and iOS (Member App)
+- **Admin Console:** https://admin.bjj-us.com/
+- **Platforms:** Web (Admin & Professor Console) and iOS (Member App live on App Store); Android member app coming soon
 - **App Store:** https://apps.apple.com/us/app/bjj-us/id6824634967
-- **Languages:** English and Portuguese (Spanish, Italian, and French planned)
+- **Demo Booking:** https://cal.com/bjj-us/demo
+- **Support & Pricing Contact:** support@bjj-us.com
+- **Languages:** English, Portuguese, and Spanish live (Italian and French planned)
+- **Region & Data Hosting:** United States (all academy and member data stored and processed in the US)
 
 ## Core Differentiators
-- **Confirmed Mat-Side Check-In:** One-tap member check-in, or optional automatic check-in on arrival (with Undo), with arrival confirmation or professor verification after class. Professors can check in several members at once. Every confirmed class counts toward belt promotion tracking.
-- **0.0% Platform Billing Markup:** Direct Stripe Connect integration. Gyms keep 100% of tuition minus standard Stripe processing fees with zero SaaS percentage surcharge on memberships, pro-shop gear, or paid seminars.
-- **Adult & Kids Belt Tracking (follows the IBJJF belt system):** Tracks adult belts (White through Black, Coral, Red) and kids belts (Gray through Green) by age, minimum time-in-grade, and confirmed training days. Professors always make the final promotion decision.
-- **Included Branded Gym App:** Members download BJJ-US free and join via gym invite code; the app immediately reflects the academy's name, logo, and brand colors with no app store rebuild required.
-- **Training Tools:** A round timer with templates (Tabata, EMOM, 30/30 and more), a weekly focus for the whole gym or by track (Gi, No-Gi, Women, Kids Gi, Kids No-Gi), each member seeing their own track first, and a jiu-jitsu glossary with each gym's own terms.
-- **Digital Waivers & Family Accounts:** Parents manage multiple children under one account; trial students sign digital waivers in-app or online before their first class.
+- **Confirmed Mat-Side & Kiosk Check-In:** Members check in via one-tap mobile check-in, optional automatic arrival check-in (with Undo; phone location never leaves the device), or a front-desk kiosk. Every check-in is confirmed by phone arrival, member confirmation, or professor approval after class—and feeds directly into belt progression.
+- **0.0% Platform Billing Markup:** Direct Stripe Connect integration to each gym's own Stripe account. Academies keep 100% of tuition minus standard Stripe processing fees with zero SaaS percentage surcharge on memberships, pro-shop gear, or paid seminars.
+- **IBJJF-Aligned Adult & Kids Belt Tracking:** Tracks adult belts (White through Black, Coral, Red) and kids belts (Gray through Green) by age, minimum time-in-grade, and confirmed training days. Professors always make the final promotion decision.
+- **Included Branded Gym App:** Members download BJJ-US free and join via gym invite code; the app immediately reflects the academy's name, logo, and brand colors with no App Store rebuild and no extra fee.
+- **Technique Library, Weekly Focus & Training Tools:** Professor lesson video library, weekly focus for the whole gym or by track (Gi, No-Gi, Women, Kids Gi, Kids No-Gi), illustrated self-defense stories, a jiu-jitsu glossary with each gym's own private terms, and a round timer with templates (Tabata, EMOM, 30/30) and custom gym presets. No ads, no social feeds, and no tap leaderboards.
+- **Digital Waivers & Family Accounts:** Editable waiver template with the gym's legal name, address, and state; branded online trial waivers with no account needed; parents manage children under 16 from a single login.
+- **Same-Day Setup & CSV Import:** Gyms go live the same day and can import existing member rosters via CSV on admin.bjj-us.com.
+- **Privacy & Apple Health:** Gym-level database isolation, no ads, no data selling, and optional Apple Health Martial Arts workout logging on iPhone.
+
+## Best Fit / Not Built For
+- **Best fit:** US Brazilian Jiu-Jitsu academies (adult, kids, or family programs) wanting a branded member app, IBJJF-aligned belt tracking, confirmed attendance, English/Portuguese/Spanish support, and 0.0% payment markup.
+- **Not built for:** Multi-discipline fitness/yoga/karate chains needing built-in email/SMS marketing automations or a standalone custom App Store listing per gym.
 
 ## Pricing
 - Every gym starts with a 14-day free trial.
-- For pricing, email support@bjj-us.com.
+- For pricing, email support@bjj-us.com with your active student count, or book a walkthrough at https://cal.com/bjj-us/demo.
 - 0.0% platform surcharge on Stripe payments, and members always download the app for free.
 
+## Full Documentation for AI Agents
+- [Full Reference (llms-full.txt)](https://bjj-us.com/llms-full.txt): Single-file complete product overview, capability matrix, IBJJF default guidelines table, comparison summary, and all FAQs.
+
 ## Canonical Pages
-- [Homepage](https://bjj-us.com/)
-- [Mat-Side Attendance App](https://bjj-us.com/bjj-attendance-app/)
-- [BJJ Belt & Stripe Tracking](https://bjj-us.com/bjj-belt-tracking/)
-- [Digital Gym Waivers](https://bjj-us.com/bjj-gym-waivers/)
-- [Branded Gym App](https://bjj-us.com/branded-gym-app/)
-- [Family Accounts](https://bjj-us.com/families/)
-- [BJJ-US vs. General Gym Software](https://bjj-us.com/compare/)
-- [Privacy Policy](https://bjj-us.com/privacy/)
+- [Homepage](https://bjj-us.com/): Product overview, Problem → Solution → Impact breakdown, interactive mat check-in sandbox, full capability matrix, and gym owner FAQ.
+- [Mat-Side Attendance App](https://bjj-us.com/bjj-attendance-app/): How mobile, automatic arrival, front-desk kiosk, and professor-confirmed check-ins work while keeping member locations on-device.
+- [BJJ Belt & Stripe Tracking](https://bjj-us.com/bjj-belt-tracking/): IBJJF-aligned adult and kids belt rules by age, default promotion guidelines table, stripe countdowns, and professor approval.
+- [Zero-Markup Stripe Billing](https://bjj-us.com/bjj-gym-billing/): Direct Stripe Connect payouts with 0.0% platform markup on memberships, pro-shop gear, and paid seminars, plus an interactive markup savings calculator.
+- [Digital Gym Waivers](https://bjj-us.com/bjj-gym-waivers/): Editable US gym waiver template, branded online waivers for trial students, parent signing for minors, and versioned signature tracking.
+- [Branded Gym App](https://bjj-us.com/branded-gym-app/): Live interactive branded app customizer and details on how gyms customize name, logo, and colors without publishing a separate app, plus lesson library, weekly focus, glossary, round timer, and Portuguese & Spanish support.
+- [Free BJJ Round Timer](https://bjj-us.com/bjj-round-timer/): Free web and gym-TV round timer with IBJJF belt match durations, Live Roll, Positional, Shark Tank, Tabata, EMOM, and full-screen phase colors.
+- [Kids & Family Accounts](https://bjj-us.com/families/): App Store 9+ suitability, how parents manage children under 16 from one login, what the app excludes (no chat, social feed, or ads), and child privacy rules.
+- [BJJ-US vs. General Gym Software](https://bjj-us.com/compare/): Side-by-side comparison of BJJ-US against general multi-discipline gym software across belts, confirmed check-ins, branded apps, Stripe fees, and languages.
+- [Support & Help Center](https://bjj-us.com/support/): Member and gym staff troubleshooting for invite codes, check-ins, location privacy, Apple Health, family accounts, and waivers.
+- [BJJ-US em Português (EUA)](https://bjj-us.com/pt/): Portuguese overview of BJJ-US for Brazilian Jiu-Jitsu academy owners in the United States.
+- [BJJ-US en Español (EE. UU.)](https://bjj-us.com/es/): Spanish overview of BJJ-US for Brazilian Jiu-Jitsu academy owners in the United States.
+- [Privacy Policy for Gyms](https://bjj-us.com/privacy/): Data ownership, US hosting, database-level gym isolation, security practices, and export/deletion terms for academies.
+- [App Privacy Notice](https://bjj-us.com/privacy/app/): Member-facing privacy notice covering collected fields, on-device location, Apple Health write-only behavior, and instant account deletion.
+- [Terms of Use](https://bjj-us.com/terms/): Terms governing use of the BJJ-US app and service.

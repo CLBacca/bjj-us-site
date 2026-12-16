@@ -1,9 +1,8 @@
 import Image from "next/image"
-import matAcademyImg from "@/src/assets/images/bjj_mat_academy_1794950481668.jpg"
-import beltsRackImg from "@/src/assets/images/bjj_belts_rack_1794950482301.jpg"
+import matAcademyImg from "@/src/assets/images/bjj_mat_academy.webp"
+import beltsRackImg from "@/src/assets/images/bjj_belts_rack.webp"
 import { ArrowRight, Check } from "lucide-react"
 
-// Links to the static feature pages (public/<page>/index.html).
 function MoreLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <a
@@ -29,7 +28,7 @@ export function CapabilitiesBento() {
   return (
     <section
       id="features"
-      className="mx-auto max-w-6xl px-6 py-24 sm:py-28"
+      className="mx-auto max-w-6xl border-t border-white/10 px-6 py-24 sm:py-28"
     >
       <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div className="max-w-2xl">
@@ -41,7 +40,7 @@ export function CapabilitiesBento() {
           </h2>
         </div>
         <p className="max-w-md text-sm leading-relaxed text-zinc-400">
-          Generic gym software forces BJJ academies into fitness-class templates. BJJ-US models belts, stripes, training days, promotions and family accounts natively.
+          Generic gym software forces BJJ academies into fitness-class templates. BJJ-US models belts, stripes, training days, technique curricula, waivers, and family accounts natively.
         </p>
       </div>
 
@@ -65,12 +64,12 @@ export function CapabilitiesBento() {
           <div className="relative -mt-12 p-6 sm:p-8">
             <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <h3 className="text-xl font-bold text-white sm:text-2xl">
-                01. Mat-Side Check-In &amp; Attendance
+                01. Mat-Side &amp; Kiosk Attendance Tracking
               </h3>
               <span className="text-xs text-zinc-400">Every check-in confirmed</span>
             </div>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-300">
-              Members check in to class in one tap on their own phone, or automatically when they arrive if they turn it on. With arrival check-in on, the phone confirms they made it; otherwise the app asks &ldquo;Did you make it?&rdquo; and the professor approves the rest after class. Every confirmed class counts toward their next promotion.
+              BJJ-US confirms every class check-in across Gi, No-Gi, and kids classes—via the member&rsquo;s phone, optional automatic arrival check-in, or a front-desk kiosk. Arrival confirmation keeps member locations on their phones, and professors approve anyone left after class. Every confirmed class counts toward belt progression.
             </p>
             <MoreLink href="/bjj-attendance-app/">More about attendance</MoreLink>
           </div>
@@ -79,9 +78,9 @@ export function CapabilitiesBento() {
         {/* 02. Zero-markup billing (col-span-1) */}
         <article className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8">
           <div>
-            <h3 className="text-xl font-bold text-white">02. Zero-Markup Billing</h3>
-            <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-              Connect your own Stripe account directly. Keep 100% of tuition minus standard Stripe card fees—never pay percentage SaaS markups on recurring memberships.
+            <h3 className="text-xl font-bold text-white">02. Zero-Markup Membership Billing</h3>
+            <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+              BJJ-US connects directly to your gym&rsquo;s own Stripe account through Stripe Connect with 0.0% platform markup. Keep 100% of tuition minus standard Stripe card fees—never pay percentage SaaS surcharges on recurring memberships, gear, or seminars.
             </p>
           </div>
 
@@ -93,9 +92,11 @@ export function CapabilitiesBento() {
               </span>
             </div>
             <ul className="mt-5 space-y-2.5 text-xs text-zinc-300">
+              <CheckItem>Automated recurring memberships &amp; family plans</CheckItem>
               <CheckItem>Pro-shop gear sold in the app</CheckItem>
               <CheckItem>Paid event &amp; seminar sign-ups</CheckItem>
             </ul>
+            <MoreLink href="/bjj-gym-billing/">Zero-markup billing &amp; savings</MoreLink>
           </div>
         </article>
 
@@ -116,9 +117,9 @@ export function CapabilitiesBento() {
           </div>
           <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
             <div>
-              <h3 className="text-xl font-bold text-white">03. Belt &amp; Stripe Tracking</h3>
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-                Set training days per stripe and per belt, plus minimum time at each belt, for both the adult and kids belt systems.
+              <h3 className="text-xl font-bold text-white">03. Automated Belt &amp; Stripe Tracking</h3>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+                BJJ-US follows the IBJJF belt system by age, counting confirmed training days and months at belt so professors see who meets promotion guidelines—while always keeping the final decision with the coach.
               </p>
               <MoreLink href="/bjj-belt-tracking/">Belt and stripe tracking</MoreLink>
             </div>
@@ -130,37 +131,70 @@ export function CapabilitiesBento() {
           </div>
         </article>
 
-        {/* 04. Professor tools & waivers (col-span-2). The AI-generated coach
-            photo was removed: it showed real team and gi brands. */}
+        {/* 04. Professor tools & waivers (col-span-2) */}
         <article className="grid gap-8 overflow-hidden rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8 md:grid-cols-2 lg:col-span-2">
           <div>
             <h3 className="text-xl font-bold text-white sm:text-2xl">
-              04. Professor Tools &amp; Digital Waivers
+              04. Professor Tools, Waivers &amp; Families
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              Professors see who made it to each class, see who meets your gym&rsquo;s promotion guidelines, and award stripes and belts. Trial students sign your waiver in the app or online before their first class.
+              Replace front-desk clipboards with digital waivers ready from a state-editable template. Trial students sign online before their first class, parents manage kids under 16 from one login, and professors approve attendance and promotions in seconds.
             </p>
-            <MoreLink href="/bjj-gym-waivers/">More about waivers</MoreLink>
+            <div className="flex flex-wrap gap-x-5">
+              <MoreLink href="/bjj-gym-waivers/">More about waivers</MoreLink>
+              <MoreLink href="/families/">Kids &amp; family accounts</MoreLink>
+            </div>
           </div>
 
           <div className="flex flex-col justify-center">
             <ul className="space-y-3 border-t border-white/10 pt-6 text-sm text-zinc-300 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-              <CheckItem>Approve the rest after class, or fix the past week</CheckItem>
-              <CheckItem>Waivers from a ready template, signed in the app or online</CheckItem>
-              <CheckItem>The professor always decides promotions</CheckItem>
+              <CheckItem>Approve attendance after class, or fix the past 7 days</CheckItem>
+              <CheckItem>Online trial waivers in your gym&rsquo;s logo and color</CheckItem>
+              <CheckItem>Parents manage multiple children from a single login</CheckItem>
+              <CheckItem>No social feeds, ads, or member-to-member chat</CheckItem>
             </ul>
           </div>
         </article>
 
-        {/* 05. Branded app (full width) */}
-        <article className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8 lg:col-span-3 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-          <div className="max-w-3xl">
-            <h3 className="text-xl font-bold text-white sm:text-2xl">05. Your Gym&rsquo;s Own App</h3>
+        {/* 05. Technique videos, weekly focus & training tools (col-span-2) */}
+        <article className="grid gap-8 overflow-hidden rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8 md:grid-cols-2 lg:col-span-2">
+          <div>
+            <h3 className="text-xl font-bold text-white sm:text-2xl">
+              05. Technique Library, Weekly Focus &amp; Round Timer
+            </h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              Members download BJJ-US and join with your gym&rsquo;s invite code; from then on the app shows your gym&rsquo;s name, logo and colors. Change them anytime and every member sees the new look, with no app update. Members use the app in English or Portuguese, and more languages are coming, including Spanish, Italian and French.
+              Keep students studying what you actually teach on the mat—without distracting social feeds or tap leaderboards. Professors publish their own lesson library, set a weekly focus by track, maintain a custom gym glossary, and give members a built-in round timer.
+            </p>
+            <div className="flex flex-wrap gap-x-5">
+              <MoreLink href="/branded-gym-app/">Explore member training tools</MoreLink>
+              <MoreLink href="/bjj-round-timer/">Try free BJJ round timer</MoreLink>
+            </div>
+          </div>
+
+          <div className="flex flex-col justify-center">
+            <ul className="space-y-3 border-t border-white/10 pt-6 text-sm text-zinc-300 md:border-l md:border-t-0 md:pl-8 md:pt-0">
+              <CheckItem>Weekly focus for the whole gym or by track (Gi, No-Gi, Women, Kids)</CheckItem>
+              <CheckItem>Your professors&rsquo; technique video library &amp; illustrated self-defense stories</CheckItem>
+              <CheckItem>Shared BJJ glossary plus your academy&rsquo;s own private terms</CheckItem>
+              <CheckItem>Round timer with Tabata, EMOM, 30/30 templates &amp; custom gym presets</CheckItem>
+            </ul>
+          </div>
+        </article>
+
+        {/* 06. Branded app (col-span-1) */}
+        <article className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8">
+          <div>
+            <h3 className="text-xl font-bold text-white">06. Your Branded Gym App</h3>
+            <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+              Members download BJJ-US free and join with your invite code—instantly seeing your gym&rsquo;s name, logo, and colors with no App Store rebuild. Update branding anytime and support English, Portuguese, and Spanish speakers out of the box.
             </p>
           </div>
-          <MoreLink href="/branded-gym-app/">How your branded app works</MoreLink>
+          <div className="mt-6 border-t border-white/10 pt-4">
+            <p className="text-xs text-zinc-400">
+              English, Portuguese &amp; Spanish live · Italian &amp; French coming
+            </p>
+            <MoreLink href="/branded-gym-app/">How your branded app works</MoreLink>
+          </div>
         </article>
       </div>
     </section>

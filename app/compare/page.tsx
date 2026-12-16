@@ -5,6 +5,7 @@ import {
   ContentPage,
   FaqSection,
   faqJsonLd,
+  webPageJsonLd,
   type FaqItem,
 } from "@/components/content-page"
 import { pageMetadata } from "@/lib/page-metadata"
@@ -20,7 +21,7 @@ export const metadata: Metadata = pageMetadata({
   path: "compare/",
   title: "BJJ-US vs. General Gym Software: Built for Jiu-Jitsu Academies",
   description:
-    "How BJJ-US differs from general gym software: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym's name and logo, Stripe payments with no markup, and Portuguese.",
+    "How BJJ-US differs from general gym software: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym's name and logo, Stripe payments with no markup, and English, Portuguese, and Spanish.",
   ogTitle: "BJJ-US vs. General Gym Software",
   ogDescription:
     "Software built only for jiu-jitsu gyms, compared with software for every kind of gym: belts, check-ins, the member app and payments.",
@@ -41,8 +42,8 @@ const ROWS = [
   {
     feature: "Check-in",
     bjjUs:
-      "In the app, or automatically on arrival if the member turns it on. Every check-in is confirmed: by the member's phone on arrival, by the member, or by the professor after class.",
-    other: "Often a front-desk kiosk or self check-in, counted as entered.",
+      "Mobile app, optional automatic arrival check-in, or front-desk kiosk. Every check-in is confirmed—by the phone on arrival, by the member, or by the professor after class.",
+    other: "Often self check-in or kiosk-only, counted as entered without confirmation.",
   },
   {
     feature: "Member app",
@@ -56,7 +57,7 @@ const ROWS = [
   },
   {
     feature: "Languages for members",
-    bjjUs: "English and Portuguese. Spanish, Italian and French are coming.",
+    bjjUs: "English, Portuguese, and Spanish. Italian and French are coming.",
     other: "Often English only.",
   },
 ]
@@ -65,7 +66,7 @@ const FAQS: FaqItem[] = [
   {
     question: "How is BJJ-US different from general gym software?",
     answer:
-      "General gym software is built for many kinds of gyms at once. BJJ-US is built only for Brazilian jiu-jitsu academies: belt tracking follows the IBJJF belt system, every check-in is confirmed, members use the app in English or Portuguese, and the app shows each gym's name, logo and colors.",
+      "General gym software is built for many kinds of gyms at once. BJJ-US is built only for Brazilian jiu-jitsu academies: belt tracking follows the IBJJF belt system, every check-in is confirmed, members use the app in English, Portuguese, or Spanish, and the app shows each gym's name, logo and colors.",
   },
   {
     question: "Does BJJ-US charge a markup on Stripe payments?",
@@ -89,7 +90,17 @@ const FAQS: FaqItem[] = [
   },
 ]
 
-const structuredData = [breadcrumbJsonLd("BJJ-US vs. general gym software", "compare/"), faqJsonLd(FAQS)]
+const structuredData = [
+  breadcrumbJsonLd("BJJ-US vs. general gym software", "compare/"),
+  webPageJsonLd({
+    name: "BJJ-US vs. General Gym Software",
+    path: "compare/",
+    description:
+      "How BJJ-US differs from general gym software: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym's name and logo, Stripe payments with no markup, and English, Portuguese, and Spanish.",
+    dateModified: "2026-12-16",
+  }),
+  faqJsonLd(FAQS),
+]
 
 const link = "font-medium text-[#E63946] underline-offset-4 hover:underline"
 
@@ -179,7 +190,7 @@ export default function ComparePage() {
               <a href="/branded-gym-app/" className={link}>
                 the app shows your gym&rsquo;s name, logo and colors
               </a>
-              , in English or Portuguese.
+              , in English, Portuguese, or Spanish.
             </p>
           </div>
           <div>
@@ -207,7 +218,7 @@ export default function ComparePage() {
               <li>You run a Brazilian jiu-jitsu academy, for adults, kids or both.</li>
               <li>You want belt tracking that follows the IBJJF belt system, with confirmed attendance behind every promotion.</li>
               <li>
-                Your members speak English or Portuguese, and families need{" "}
+                Your members speak English, Portuguese, or Spanish, and families need{" "}
                 <a href="/families/" className={link}>
                   one login for parents and kids
                 </a>{" "}

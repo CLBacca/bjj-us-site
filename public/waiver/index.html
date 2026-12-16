@@ -32,7 +32,7 @@
     .initial { width: 48px; height: 48px; border-radius: 10px; display: grid; place-items: center; flex: none;
                background: var(--accent); color: var(--on-accent); font: 600 24px/1 var(--display); }
     .gym { font: 600 22px/1.1 var(--display); text-transform: uppercase; letter-spacing: .5px; flex: 1; min-width: 0; overflow-wrap: anywhere; }
-    .lang { border: 1px solid var(--line); background: none; border-radius: 8px; padding: 6px 10px; font: 600 13px var(--body); color: var(--muted); cursor: pointer; }
+    select.lang { width: auto; border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 6px 10px; font: 600 13px var(--body); color: var(--muted); cursor: pointer; }
     main { padding: 24px 0 48px; }
     h1 { font: 600 30px/1.1 var(--display); text-transform: uppercase; margin: 0; }
     .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
@@ -85,7 +85,11 @@
     <div class="wrap">
       <img id="mark" class="logo" src="../assets/logo.svg" alt="" width="48" height="48">
       <div class="gym" id="gym-name">BJJ-US</div>
-      <button class="lang" id="lang" type="button" aria-label="Português / English">PT</button>
+      <select class="lang" id="lang" aria-label="Language: English, Español, Português">
+        <option value="en">EN</option>
+        <option value="es">ES</option>
+        <option value="pt">PT</option>
+      </select>
     </div>
   </header>
 
@@ -266,25 +270,58 @@
         errBusy: 'Muitas tentativas. Aguarde um minuto e tente de novo.',
         errChanged: 'A academia acabou de atualizar o termo. Recarregue a página para ler a nova versão.',
       },
+      es: {
+        loading: 'Cargando…', title: 'Exención de responsabilidad', who: '¿Para quién estás firmando?', self: 'Para mí (18+)',
+        minor: 'Para un participante menor de 18 años (soy su padre, madre o tutor)', contactSelf: 'Tus datos de contacto',
+        contactGuardian: 'Datos del padre, madre o tutor', first: 'Nombre', last: 'Apellido', email: 'Correo electrónico',
+        phone: 'Teléfono', participants: 'Participantes menores de 18', child: 'Menor {n}', remove: 'Quitar', dob: 'Fecha de nacimiento',
+        addKid: '+ Agregar otro menor', next: 'Siguiente', read: 'Lee la exención', sign: 'Firmar',
+        // What's signed (healthSelf, healthKid, esign) is never translated: it
+        // falls back to English, the language the waiver is signed in.
+        englishNote: 'La exención y las declaraciones para firmar permanecen en inglés, el idioma en el que se firman.',
+        typed: 'Escribe tu nombre completo', draw: 'Firma aquí con el dedo o el mouse', drawHint: 'Firma sobre la línea',
+        clear: 'Borrar firma', back: 'Atrás', submit: 'Firmar exención', sending: 'Firmando…',
+        doneTitle: 'Firmado. ¡Gracias!', doneText: 'Enviamos una copia a {email}. ¡Nos vemos en el tatami!',
+        contact: '¿Preguntas? Contacta a {gym}{how}.', powered: 'Con tecnología de', privacy: 'Privacidad',
+        privacyNote: 'Tus datos y firma se envían a {gym}, y BJJ-US los guarda en nombre de la academia.',
+        errFields: 'Completa los campos marcados.', errKid: 'Agrega el nombre y la fecha de nacimiento de cada menor.',
+        errHealth: 'Confirma la declaración de salud.', errEsign: 'Acepta firmar electrónicamente.',
+        errTyped: 'Escribe tu nombre completo.', errSig: 'Firma en el recuadro.',
+        about: 'Un poco sobre ti', found: '¿Cómo nos encontraste?', choose: 'Elige una opción',
+        fGoogle: 'Búsqueda en Google', fInstagram: 'Instagram', fFacebook: 'Facebook', fReferral: 'Un amigo o familiar',
+        fWalkIn: 'Pasé caminando o manejando', fWebsite: 'El sitio web de la academia', fEvent: 'Un evento o seminario', fOther: 'Otro',
+        noteReferral: '¿Quién te recomendó? (opcional)', noteOther: '¿Dónde escuchaste de nosotros? (opcional)',
+        expSelf: '¿Tienes experiencia en artes marciales?', expKid: '¿Tiene experiencia en artes marciales?',
+        yes: 'Sí', no: 'No', expNote: '¿Cuál y por cuánto tiempo? (opcional)',
+        errFound: 'Cuéntanos cómo nos encontraste.', errExp: 'Responde la pregunta sobre experiencia en artes marciales.',
+        errNoGym: 'A este enlace le falta la academia. Pide a tu academia el enlace de la exención.',
+        home: 'Ir a bjj-us.com',
+        errNotFound: 'No encontramos la exención de esta academia. Pide a tu academia el enlace de la exención.',
+        errNetwork: 'No se pudo conectar con el servidor. Revisa tu conexión e intenta de nuevo.',
+        errBusy: 'Demasiados intentos. Espera un minuto e intenta de nuevo.',
+        errChanged: 'La academia acaba de actualizar su exención. Recarga la página para leer la nueva versión.',
+      },
     };
 
     const $ = (id) => document.getElementById(id);
     const params = new URLSearchParams(location.search);
     const gymSlug = (params.get('gym') || '').trim().toLowerCase();
     const token = params.get('t');
-    let lang = (navigator.language || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+    const navLang = (navigator.language || '').toLowerCase();
+    let lang = navLang.startsWith('pt') ? 'pt' : navLang.startsWith('es') ? 'es' : 'en';
     try { lang = localStorage.getItem('waiver.lang') || lang; } catch (e) { /* private mode */ }
+    if (!T[lang]) lang = 'en';
     let data = null;     // GET /public/waiver/{gym}
     let signed = null;   // the email the copy went to
 
     const t = (key, vars) => (T[lang][key] || T.en[key] || key).replace(/\{(\w+)\}/g, (_, k) => (vars && vars[k] != null ? vars[k] : ''));
 
     function applyLang() {
-      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en';
       document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t(el.dataset.t); });
       $('english-note').hidden = lang === 'en';
       $('english-note').textContent = lang === 'en' ? '' : t('englishNote');
-      $('lang').textContent = lang === 'pt' ? 'EN' : 'PT';
+      $('lang').value = lang;
       if (data) {
         $('privacy-note').textContent = t('privacyNote', { gym: data.gym.name });
         renderKids();
@@ -293,8 +330,9 @@
       if (signed) showDone();
     }
 
-    $('lang').addEventListener('click', () => {
-      lang = lang === 'pt' ? 'en' : 'pt';
+    $('lang').addEventListener('change', () => {
+      lang = $('lang').value;
+      if (!T[lang]) lang = 'en';
       try { localStorage.setItem('waiver.lang', lang); } catch (e) { /* private mode */ }
       applyLang();
     });

@@ -1,0 +1,158 @@
+import type { Metadata } from "next"
+
+import {
+  breadcrumbJsonLd,
+  ContentPage,
+  FaqSection,
+  faqJsonLd,
+  prose,
+  RelatedLinks,
+  type FaqItem,
+} from "@/components/content-page"
+import { TRIAL_DAYS } from "@/lib/trial"
+
+const PATH = "es/"
+const TITLE = "App y Software para Academias de Jiu-Jitsu en EE. UU. | BJJ-US"
+const DESCRIPTION =
+  "BJJ-US es la app con la marca de tu academia de Jiu-Jitsu en Estados Unidos: check-in confirmado, cinturones y rayas estilo IBJJF, videos de técnicas, exenciones digitales y Stripe con 0.0% de recargo."
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: {
+    canonical: `/${PATH}`,
+    languages: {
+      "en-US": "/",
+      pt: "/pt/",
+      es: "/es/",
+      "x-default": "/",
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "es_US",
+    siteName: "BJJ-US",
+    url: `/${PATH}`,
+    title: "BJJ-US — La app para tu academia de Jiu-Jitsu en EE. UU.",
+    description: DESCRIPTION,
+    images: [
+      {
+        url: "/assets/og-banner.png",
+        width: 1200,
+        height: 630,
+        alt: "BJJ-US — App y software para academias de Jiu-Jitsu en Estados Unidos",
+      },
+    ],
+  },
+  twitter: { card: "summary_large_image", images: ["/assets/og-banner.png"] },
+}
+
+const FAQS: FaqItem[] = [
+  {
+    question: "¿Qué es BJJ-US?",
+    answer:
+      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales y cobros con Stripe sin recargo de plataforma (0.0%).",
+  },
+  {
+    question: "¿La app está disponible en español, inglés y portugués?",
+    answer:
+      "Sí. Cada alumno elige su idioma en su perfil (Español, Inglés o Portugués), y las notificaciones llegan automáticamente en el idioma elegido.",
+  },
+  {
+    question: "¿BJJ-US cobra un porcentaje adicional sobre los pagos de Stripe?",
+    answer:
+      "No. Tu academia conecta su propia cuenta de Stripe mediante Stripe Connect con 0.0% de recargo de plataforma en membresías, tienda y seminarios pagos. Solo pagas las comisiones estándar de Stripe.",
+  },
+  {
+    question: "¿Cómo funciona el seguimiento de cinturones y rayas?",
+    answer:
+      "BJJ-US sigue el sistema de cinturones adulto e infantil de la IBJJF por edad, contando días entrenados confirmados y meses en el cinturón actual. Muestra quién cumple los requisitos de tu academia, pero el profesor siempre toma la decisión final.",
+  },
+  {
+    question: "¿Funciona en iPhone, Android y computadora?",
+    answer:
+      "La app para miembros ya está disponible en iPhone y iPad en el App Store, y el panel web para dueños y profesores funciona desde cualquier navegador en admin.bjj-us.com. La versión de Android llegará pronto.",
+  },
+]
+
+const webPageEs = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: TITLE,
+  url: `https://bjj-us.com/${PATH}`,
+  description: DESCRIPTION,
+  inLanguage: "es",
+  dateModified: "2026-12-16",
+  isPartOf: { "@id": "https://bjj-us.com/#website" },
+  publisher: { "@id": "https://bjj-us.com/#org" },
+}
+
+export default function SpanishPage() {
+  return (
+    <div lang="es">
+      <ContentPage
+        crumb="Español"
+        eyebrow="Para academias de Jiu-Jitsu en EE. UU."
+        title="La app que pone tu academia de Jiu-Jitsu en tu bolsillo"
+        intro={
+          <p>
+            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales y cobros con Stripe al <strong>0.0% de recargo</strong>—todo con el nombre, logo y colores de tu escuela.
+          </p>
+        }
+        jsonLd={[breadcrumbJsonLd("Español", PATH), webPageEs, faqJsonLd(FAQS)]}
+        cta={{
+          title: "Configura tu academia hoy mismo",
+          text: `Cada academia comienza con ${TRIAL_DAYS} días de prueba gratis. Los miembros siempre descargan la app gratis. Agenda una demostración o escríbenos para empezar.`,
+        }}
+      >
+        <div className={prose}>
+          <h2>Diseñado desde el tatami para academias de BJJ</h2>
+          <p>
+            El software genérico de gimnasios obliga a las escuelas de Jiu-Jitsu a adaptarse a plantillas de fitness. BJJ-US se construye y se usa a diario en una academia activa en Estados Unidos, alineado con cómo realmente operan profesores, dueños, padres y alumnos.
+          </p>
+          <ul>
+            <li>
+              <strong>App con la marca de tu academia incluida:</strong> tus alumnos descargan BJJ-US gratis, ingresan el código de invitación de tu gimnasio y ven tu nombre, logo y colores al instante—sin mantener tu propia app en el App Store.
+            </li>
+            <li>
+              <strong>Español, Inglés y Portugués en vivo:</strong> cada miembro y padre elige su idioma en el perfil, incluyendo las notificaciones.
+            </li>
+            <li>
+              <strong>Check-in confirmado (celular, llegada automática o quiosco en recepción):</strong> cada asistencia se confirma y cuenta hacia la siguiente raya o cinturón, mientras la ubicación del teléfono nunca sale del dispositivo del alumno.
+            </li>
+            <li>
+              <strong>Cinturones y rayas según la IBJJF:</strong> sistema adulto (Blanco a Negro, Coral y Rojo) e infantil hasta los 15 años (Gris a Verde) por edad, días entrenados confirmados y tiempo mínimo en cada grado. El profesor siempre decide.
+            </li>
+            <li>
+              <strong>Videos de técnicas, enfoque semanal y temporizador:</strong> biblioteca de lecciones de tus profesores, enfoque semanal por programa (Gi, No-Gi, Mujeres, Kids Gi, Kids No-Gi), glosario privado de tu academia y temporizador de rounds—sin anuncios ni redes sociales.
+            </li>
+            <li>
+              <strong>0.0% de recargo en Stripe:</strong> conecta tu propia cuenta de Stripe (Stripe Connect) para membresías, tienda y seminarios sin perder un porcentaje en comisiones de software.
+            </li>
+            <li>
+              <strong>Exenciones digitales (waivers) y cuentas familiares:</strong> estudiantes de prueba firman online antes de su primera clase, y los padres gestionan a sus hijos menores de 16 años desde un solo inicio de sesión.
+            </li>
+          </ul>
+
+          <h2>En marcha el mismo día y datos alojados en EE. UU.</h2>
+          <p>
+            Envíanos el nombre, logo, color de marca y correo del dueño. Configuramos tu academia el mismo día, importas tu lista actual mediante hoja de cálculo (CSV) en <strong>admin.bjj-us.com</strong>, y toda la información se almacena en Estados Unidos con aislamiento por gimnasio a nivel de base de datos.
+          </p>
+        </div>
+
+        <FaqSection title="Preguntas frecuentes" items={FAQS} />
+
+        <RelatedLinks
+          links={[
+            { href: "/", label: "English" },
+            { href: "/pt/", label: "Português" },
+            { href: "/bjj-belt-tracking/", label: "Belt tracking" },
+            { href: "/bjj-gym-billing/", label: "0.0% Stripe billing" },
+            { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
+            { href: "/compare/", label: "Compare" },
+          ]}
+        />
+      </ContentPage>
+    </div>
+  )
+}

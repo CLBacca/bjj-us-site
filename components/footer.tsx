@@ -7,8 +7,10 @@ import { APP_STORE_URL } from "@/lib/app-store"
 const FEATURE_LINKS = [
   { href: "/bjj-attendance-app/", label: "Attendance" },
   { href: "/bjj-belt-tracking/", label: "Belt tracking" },
+  { href: "/bjj-gym-billing/", label: "Zero-markup billing" },
   { href: "/bjj-gym-waivers/", label: "Waivers" },
   { href: "/branded-gym-app/", label: "Branded app" },
+  { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
   { href: "/families/", label: "Families" },
   { href: "/compare/", label: "Compare" },
 ]
@@ -17,6 +19,8 @@ const HELP_LINKS = [
   { href: "/support/", label: "Support" },
   { href: "/privacy/", label: "Privacy" },
   { href: "/terms/", label: "Terms" },
+  { href: "/pt/", label: "Português" },
+  { href: "/es/", label: "Español" },
 ]
 
 const linkClass = "transition-colors hover:text-white"
@@ -35,7 +39,7 @@ export function Footer() {
             BJJ-US
           </a>
           <p className="mt-2 text-xs text-zinc-500">
-            bjj-us.com · The app for jiu-jitsu gyms
+            bjj-us.com · Built for US Brazilian Jiu-Jitsu academies · US-hosted data
           </p>
           <a
             href="mailto:support@bjj-us.com"

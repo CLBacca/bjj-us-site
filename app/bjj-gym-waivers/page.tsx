@@ -9,6 +9,7 @@ import {
   faqJsonLd,
   prose,
   RelatedLinks,
+  webPageJsonLd,
   type FaqItem,
 } from "@/components/content-page"
 
@@ -45,7 +46,7 @@ const FAQS: FaqItem[] = [
   {
     question: "What language is the waiver in?",
     answer:
-      "English. What members sign is always the English text, even when they use the app in Portuguese: buttons and labels follow their language, and a note tells them the waiver is in English.",
+      "English. What members sign is always the English text, even when they use the app in Portuguese or Spanish: buttons and labels follow their language, and a note tells them the waiver is in English.",
   },
 ]
 
@@ -60,7 +61,16 @@ export default function WaiversPage() {
           BJJ-US replaces the paper waiver at the front desk. Start from our template, publish it, and collect signatures in the app and online. Every signature is on record, with the exact version each person signed.
         </p>
       }
-      jsonLd={[breadcrumbJsonLd("Waivers", PATH), faqJsonLd(FAQS)]}
+      jsonLd={[
+        breadcrumbJsonLd("Waivers", PATH),
+        webPageJsonLd({
+          name: "Online Waivers for BJJ Gyms",
+          path: PATH,
+          description: DESCRIPTION,
+          dateModified: "2026-12-16",
+        }),
+        faqJsonLd(FAQS),
+      ]}
     >
       <div className={prose}>
         <h2>Start from the template</h2>

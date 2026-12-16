@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import { pageMetadata } from "@/lib/page-metadata"
+import { BrandedAppPreview } from "@/components/branded-app-preview"
 
 import {
   breadcrumbJsonLd,
@@ -9,6 +10,7 @@ import {
   faqJsonLd,
   prose,
   RelatedLinks,
+  webPageJsonLd,
   type FaqItem,
 } from "@/components/content-page"
 
@@ -39,8 +41,9 @@ const FAQS: FaqItem[] = [
       "With an invite code from your gym. You can upload your member list as a spreadsheet (CSV) on the BJJ-US admin website, and BJJ-US creates an invite code for each member.",
   },
   {
-    question: "Is the app available in Portuguese?",
-    answer: "Yes. Each member can switch the app to Portuguese in their profile.",
+    question: "Is the app available in Portuguese or Spanish?",
+    answer:
+      "Yes. Each member can switch the app to English, Portuguese, or Spanish in their profile.",
   },
 ]
 
@@ -55,8 +58,19 @@ export default function BrandedAppPage() {
           With BJJ-US, members open an app with your gym&rsquo;s name, logo and colors, and you never build or publish an app yourself. Members download BJJ-US, join with your gym&rsquo;s invite code, and from then on the app shows your gym.
         </p>
       }
-      jsonLd={[breadcrumbJsonLd("Branded app", PATH), faqJsonLd(FAQS)]}
+      jsonLd={[
+        breadcrumbJsonLd("Branded app", PATH),
+        webPageJsonLd({
+          name: "Branded App for Your BJJ Gym",
+          path: PATH,
+          description: DESCRIPTION,
+          dateModified: "2026-12-16",
+        }),
+        faqJsonLd(FAQS),
+      ]}
     >
+      <BrandedAppPreview />
+
       <div className={prose}>
         <h2>What members see</h2>
         <ul>
@@ -85,9 +99,9 @@ export default function BrandedAppPage() {
         <h2>Your gym&rsquo;s data stays yours</h2>
         <p>Each gym&rsquo;s members, attendance and payments are kept separate from every other gym&rsquo;s.</p>
 
-        <h2>English and Portuguese, with more to come</h2>
+        <h2>English, Portuguese, and Spanish, with more to come</h2>
         <p>
-          Each member can use the app in English or Portuguese, and notifications follow their choice. More languages are coming, including Spanish, Italian and French.
+          Each member can use the app in English, Portuguese, or Spanish, and notifications follow their choice. More languages are coming, including Italian and French.
         </p>
       </div>
 

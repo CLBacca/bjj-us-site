@@ -8,12 +8,13 @@ import {
   faqJsonLd,
   prose,
   RelatedLinks,
+  webPageJsonLd,
   type FaqItem,
 } from "@/components/content-page"
 
 const PATH = "bjj-attendance-app/"
 const DESCRIPTION =
-  "An attendance app for BJJ gyms where every check-in is confirmed: the phone confirms arrival, the member answers, or the professor approves after class."
+  "An attendance app for BJJ gyms with mobile, arrival, and front-desk kiosk check-ins—where every check-in is confirmed and counts toward belt progress."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
@@ -26,7 +27,7 @@ const FAQS: FaqItem[] = [
   {
     question: "How does BJJ-US confirm attendance?",
     answer:
-      "The member's phone confirms they arrived at the gym, or the member answers \"Did you make it?\", or a professor approves the check-in after class.",
+      "Members check in on their phone, automatically on arrival if enabled, or at a front-desk kiosk. Every check-in is confirmed: the phone confirms arrival at the gym, the member answers \"Did you make it?\", or a professor approves attendance after class.",
   },
   {
     question: "Does the app track where members are?",
@@ -56,10 +57,19 @@ export default function AttendancePage() {
       title="The BJJ attendance app with confirmed check-ins"
       intro={
         <p>
-          BJJ-US is an attendance app for Brazilian jiu-jitsu gyms. Members check in to class from their phone, and every check-in is confirmed. Your attendance shows who actually trained, and it feeds belt progress, promotions and reports.
+          BJJ-US is an attendance app for Brazilian jiu-jitsu gyms. Members check in to class from their phone, automatically on arrival, or at a front-desk kiosk—and every check-in is confirmed so your attendance shows who actually trained and feeds belt progress, promotions, and reports.
         </p>
       }
-      jsonLd={[breadcrumbJsonLd("Attendance", PATH), faqJsonLd(FAQS)]}
+      jsonLd={[
+        breadcrumbJsonLd("Attendance", PATH),
+        webPageJsonLd({
+          name: "BJJ Attendance App for Jiu-Jitsu Gyms",
+          path: PATH,
+          description: DESCRIPTION,
+          dateModified: "2026-12-16",
+        }),
+        faqJsonLd(FAQS),
+      ]}
     >
       <div className={prose}>
         <h2>How every check-in is confirmed</h2>
@@ -78,7 +88,7 @@ export default function AttendancePage() {
 
         <h2>Checking in to class</h2>
         <ul>
-          <li>Members check in from the class schedule, up to 36 hours ahead.</li>
+          <li>Members check in from the class schedule in the app, up to 36 hours ahead, or at a <strong>front-desk kiosk</strong> at the gym.</li>
           <li>
             <strong>Or automatically, if they choose.</strong> With &ldquo;Check me in automatically&rdquo; on, a member who arrives at the gym when one of their classes is starting or running is checked in and told, with Undo. If two are on at the same time, the app picks the one they go to most. If it can&rsquo;t tell, they get a reminder to tap instead. It&rsquo;s off by default, and kids are never checked in automatically.
           </li>

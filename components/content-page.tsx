@@ -109,6 +109,30 @@ export function breadcrumbJsonLd(name: string, path: string) {
   }
 }
 
+export function webPageJsonLd({
+  name,
+  path,
+  description,
+  dateModified,
+}: {
+  name: string
+  path: string
+  description: string
+  dateModified: string
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name,
+    url: `${SITE}${path}`,
+    description,
+    inLanguage: "en-US",
+    dateModified,
+    isPartOf: { "@id": `${SITE}#website` },
+    publisher: { "@id": `${SITE}#org` },
+  }
+}
+
 export function ContentPage({
   crumb,
   eyebrow,

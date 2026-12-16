@@ -2,7 +2,14 @@ import type { Metadata } from "next"
 
 import { pageMetadata } from "@/lib/page-metadata"
 
-import { ContentPage, FaqList, faqJsonLd, type FaqItem } from "@/components/content-page"
+import {
+  breadcrumbJsonLd,
+  ContentPage,
+  FaqList,
+  faqJsonLd,
+  webPageJsonLd,
+  type FaqItem,
+} from "@/components/content-page"
 
 const PATH = "support/"
 const DESCRIPTION =
@@ -10,9 +17,9 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Support — BJJ-US",
+  title: "BJJ-US App Support & Help Center | BJJ-US",
   description: DESCRIPTION,
-  ogTitle: "BJJ-US Support",
+  ogTitle: "BJJ-US Support & Help Center",
 })
 
 const MEMBERS: FaqItem[] = [
@@ -71,8 +78,8 @@ const MEMBERS: FaqItem[] = [
     ),
   },
   {
-    question: "Can I use the app in Portuguese?",
-    answer: "Yes. Go to Profile and set Language to Português. Notifications follow your choice too.",
+    question: "Can I use the app in Portuguese or Spanish?",
+    answer: "Yes. Go to Profile and set Language to Português or Español. Notifications follow your choice too.",
   },
   {
     question: "How do I delete my account?",
@@ -125,7 +132,16 @@ export default function SupportPage() {
           Questions about your membership, classes or billing? Ask your gym first; they manage those. For anything about the app, email <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
         </p>
       }
-      jsonLd={[faqJsonLd([...MEMBERS, ...STAFF])]}
+      jsonLd={[
+        breadcrumbJsonLd("Support", PATH),
+        webPageJsonLd({
+          name: "BJJ-US App Support & Help Center",
+          path: PATH,
+          description: DESCRIPTION,
+          dateModified: "2026-12-16",
+        }),
+        faqJsonLd([...MEMBERS, ...STAFF]),
+      ]}
       cta={{
         title: "Run a jiu-jitsu gym?",
         text: "Every gym starts with a 14-day free trial. Members always download the app for free.",

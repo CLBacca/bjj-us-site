@@ -35,12 +35,14 @@ jobs:
       # Apple's links or universal links.
       - name: Check required files
         run: |
-          for f in index.html 404.html CNAME robots.txt sitemap.xml llms.txt \
+          for f in index.html 404.html CNAME robots.txt sitemap.xml llms.txt llms-full.txt \
                    .well-known/apple-app-site-association \
                    terms/index.html privacy/index.html privacy/app/index.html \
-                   support/index.html families/index.html waiver/index.html \
+                   support/index.html families/index.html compare/index.html waiver/index.html \
                    bjj-attendance-app/index.html bjj-belt-tracking/index.html \
-                   bjj-gym-waivers/index.html branded-gym-app/index.html \
+                   bjj-gym-billing/index.html bjj-gym-waivers/index.html \
+                   bjj-round-timer/index.html branded-gym-app/index.html \
+                   pt/index.html es/index.html \
                    confirmed/index.html app/index.html timer/connection-bjj/index.html \
                    assets/site.css assets/logo.png; do
             test -s "out/$f" || { echo "Missing out/$f"; exit 1; }
@@ -60,3 +62,28 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: |
+          curl -fsS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "bjj-us.com",
+              "key": "b1f9426e5ac69dc2d83389e464500bfd",
+              "keyLocation": "https://bjj-us.com/b1f9426e5ac69dc2d83389e464500bfd.txt",
+              "urlList": [
+                "https://bjj-us.com/",
+                "https://bjj-us.com/bjj-attendance-app/",
+                "https://bjj-us.com/bjj-belt-tracking/",
+                "https://bjj-us.com/bjj-gym-billing/",
+                "https://bjj-us.com/bjj-gym-waivers/",
+                "https://bjj-us.com/bjj-round-timer/",
+                "https://bjj-us.com/branded-gym-app/",
+                "https://bjj-us.com/compare/",
+                "https://bjj-us.com/families/",
+                "https://bjj-us.com/support/",
+                "https://bjj-us.com/pt/",
+                "https://bjj-us.com/es/"
+              ]
+            }'

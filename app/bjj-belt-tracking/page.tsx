@@ -9,6 +9,7 @@ import {
   faqJsonLd,
   prose,
   RelatedLinks,
+  webPageJsonLd,
   type FaqItem,
 } from "@/components/content-page"
 
@@ -65,7 +66,16 @@ export default function BeltTrackingPage() {
           BJJ-US keeps every member&rsquo;s belt, stripes and promotions, for the adult and kids belt systems. It counts time at belt and training days, and shows professors who meets your gym&rsquo;s guidelines for the next stripe or belt. The professor always decides.
         </p>
       }
-      jsonLd={[breadcrumbJsonLd("Belt tracking", PATH), faqJsonLd(FAQS)]}
+      jsonLd={[
+        breadcrumbJsonLd("Belt tracking", PATH),
+        webPageJsonLd({
+          name: "BJJ Belt and Stripe Tracking for Gyms",
+          path: PATH,
+          description: DESCRIPTION,
+          dateModified: "2026-12-16",
+        }),
+        faqJsonLd(FAQS),
+      ]}
     >
       <div className={prose}>
         <h2>Adult and kids belts, by age</h2>

@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, CheckCircle2 } from "lucide-react"
+import { ArrowRight, Check, CheckCircle2, Copy } from "lucide-react"
 import { APP_STORE_URL } from "@/lib/app-store"
 import { DEMO_URL } from "@/lib/demo"
 import { TRIAL_DAYS } from "@/lib/trial"
@@ -19,6 +19,25 @@ export function TrialSignup() {
   const [students, setStudents] = useState<string>(STUDENT_RANGES[0])
   const [formError, setFormError] = useState<string | null>(null)
   const [submitted, setSubmitted] = useState(false)
+  const [copied, setCopied] = useState(false)
+
+  const buildEmailBody = () =>
+    [
+      `Academy: ${academyName.trim()}`,
+      `Head coach / owner: ${ownerName.trim()}`,
+      `Email: ${email.trim()}`,
+      `Active students: ${students}`,
+    ].join("\n")
+
+  const copyDetails = async () => {
+    try {
+      await navigator.clipboard.writeText(`To: ${SUPPORT_EMAIL}\nSubject: Set up my gym\n\n${buildEmailBody()}`)
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 2500)
+    } catch {
+      // Clipboard unavailable
+    }
+  }
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
@@ -38,18 +57,14 @@ export function TrialSignup() {
     }
 
     // The site is static, so the request goes out as an email from the
-    // visitor's own mail app, the same way as "Set up my gym" on the old site.
-    const body = [
-      `Academy: ${trimmedAcademy}`,
-      `Head coach / owner: ${trimmedOwner}`,
-      `Email: ${trimmedEmail}`,
-      `Active students: ${students}`,
-    ].join("\n")
+    // visitor's own mail app, with a one-click copy fallback for webmail users.
+    const body = buildEmailBody()
     window.location.href =
       `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Set up my gym")}` +
       `&body=${encodeURIComponent(body)}`
 
     setFormError(null)
+    setCopied(false)
     setSubmitted(true)
   }
 
@@ -118,17 +133,42 @@ export function TrialSignup() {
               <p className="mt-3 text-sm leading-relaxed text-zinc-300">
                 Your email app should have opened a message to{" "}
                 <span className="font-medium text-white">{SUPPORT_EMAIL}</span>{" "}
-                with your details. Send it and we&rsquo;ll set up{" "}
-                <span className="font-medium text-white">{academyName}</span>.
-                Nothing opened? Email us at {SUPPORT_EMAIL}.
+                with your details. Using Gmail or Outlook in your browser? Copy your details below or book a live demo directly.
               </p>
-              <div className="mt-6">
+              <div className="mt-6 flex flex-wrap items-center gap-2.5">
+                <Button
+                  type="button"
+                  size="sm"
+                  onClick={copyDetails}
+                  className="bg-[#E63946] text-white hover:bg-[#B42332]"
+                >
+                  {copied ? (
+                    <>
+                      <Check className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
+                      Copied for webmail
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
+                      Copy details
+                    </>
+                  )}
+                </Button>
+                <a
+                  href={DEMO_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-8 items-center rounded-lg border border-white/15 px-3 text-xs font-semibold text-zinc-200 transition-colors hover:border-white/30 hover:text-white"
+                >
+                  Book a Demo Instead
+                </a>
                 <Button
                   type="button"
                   variant="outline"
                   size="sm"
                   onClick={() => {
                     setSubmitted(false)
+                    setCopied(false)
                     setAcademyName("")
                     setOwnerName("")
                     setEmail("")
