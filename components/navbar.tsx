@@ -10,7 +10,7 @@ import { DEMO_URL } from "@/lib/demo"
 const FEATURE_LINKS = [
   { href: "/bjj-attendance-app/", label: "Attendance & Check-In" },
   { href: "/bjj-belt-tracking/", label: "Belt & Stripe Tracking" },
-  { href: "/bjj-gym-billing/", label: "Zero-Markup Billing" },
+  { href: "/bjj-gym-billing/", label: "Zero-Markup Payments" },
   { href: "/bjj-gym-waivers/", label: "Digital Waivers" },
   { href: "/branded-gym-app/", label: "Branded Gym App" },
   { href: "/bjj-round-timer/", label: "Free BJJ Round Timer" },

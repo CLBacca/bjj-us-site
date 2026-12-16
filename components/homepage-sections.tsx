@@ -5,9 +5,9 @@ const CHALLENGES = [
     icon: Layers,
     title: "Fragmented gym tools",
     problem:
-      "Academy owners juggle separate tools for billing, attendance kiosks, paper waivers, and technique video links.",
+      "Academy owners juggle separate tools for shop sales, attendance kiosks, paper waivers, and technique video links.",
     solution:
-      "BJJ-US puts check-ins, schedules, belt tracking, waivers, Stripe memberships, and your lesson library in one branded app.",
+      "BJJ-US puts check-ins, schedules, belt tracking, waivers, shop and event payments, and your lesson library in one branded app.",
     impact:
       "Less front-desk admin and one clean experience for owners, professors, parents, and students.",
   },
@@ -58,9 +58,9 @@ const CAPABILITY_ROWS = [
       "Professor lesson library, weekly focus by track (Gi, No-Gi, Women, Kids Gi, Kids No-Gi), academy-specific glossary, illustrated technique stories, and round timer with templates & gym presets.",
   },
   {
-    area: "Billing & commerce",
+    area: "Payments & shop",
     detail:
-      "Direct Stripe Connect payouts to your gym's Stripe account with 0.0% platform markup on memberships, pro-shop gear, and paid seminars.",
+      "Card payments for pro-shop gear, private lessons, and paid seminars go to your gym's own Stripe account with 0.0% platform markup. Membership plans and status are tracked for every member.",
   },
   {
     area: "Waivers & families",
@@ -82,8 +82,8 @@ const LAUNCH_STEPS = [
   },
   {
     step: "02",
-    title: "Import members & connect Stripe",
-    text: "Upload your member list via CSV on admin.bjj-us.com, add your schedule, and connect your own Stripe account with 0.0% platform markup.",
+    title: "Import members & add your schedule",
+    text: "Upload your member list via CSV on admin.bjj-us.com, add your class schedule, and set your promotion guidelines.",
   },
   {
     step: "03",
@@ -164,7 +164,7 @@ export function SpecMatrixAndBridge() {
           Everything BJJ-US includes out of the box
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-          Every academy gets the full BJJ-specific platform—branded member app, confirmed attendance, belt tracking, training tools, digital waivers, and direct Stripe Connect billing.
+          Every academy gets the full BJJ-specific platform—branded member app, confirmed attendance, belt tracking, training tools, digital waivers, and zero-markup card payments.
         </p>
       </div>
 
@@ -221,7 +221,7 @@ export function SpecMatrixAndBridge() {
             Built in a live US Brazilian Jiu-Jitsu academy
           </h3>
           <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-            BJJ-US is built and used in daily adult and kids classes at a live US Brazilian Jiu-Jitsu academy—handling real mat check-ins, family accounts, belt promotions, and direct Stripe payouts. All academy data is stored in the United States, isolated per gym at the database level, with zero ads and zero data selling.
+            BJJ-US is built and used in daily adult and kids classes at a live US Brazilian Jiu-Jitsu academy—handling real mat check-ins, family accounts, and belt promotions. All academy data is stored in the United States, isolated per gym at the database level, with zero ads and zero data selling.
           </p>
         </div>
 

@@ -15,7 +15,7 @@ Last updated: 2026-12-16
 | **Check-in & attendance** | One-tap mobile app check-in (up to 36 hours ahead), optional automatic arrival check-in (with Undo; phone location never leaves the phone), front-desk kiosk check-in, and professor post-class verification (plus 7-day retroactive edits) |
 | **Belt & stripe tracking** | IBJJF-aligned adult belts (White, Blue, Purple, Brown, Black, Coral, Red) and kids belts through age 15 (White, Gray, Yellow, Orange, Green in white/solid/black variants), up to 4 stripes below black and up to 6 degrees on black; tracked by confirmed training days and months at belt |
 | **Curriculum & training tools** | Professor lesson video library, weekly focus (whole gym or by track: Gi, No-Gi, Women, Kids Gi, Kids No-Gi), illustrated self-defense stories, shared BJJ glossary plus private gym-specific terms, and round timer (Tabata, EMOM, 30/30 templates + custom gym presets) |
-| **Billing & commerce** | Direct Stripe Connect payouts to the gym's own Stripe account with **0.0% platform markup** on recurring memberships, family plans, pro-shop gear, and paid events/seminars |
+| **Payments & shop** | Card payments for pro-shop gear, private lessons, and paid events/seminars go to the gym's own Stripe account with **0.0% platform markup**. Membership plans and status are tracked; gyms collect monthly dues themselves, outside the app |
 | **Digital waivers** | Editable template pre-filled with gym legal name, address, and state; in-app signing, branded online waiver page for trial students (no account required), parent signing for minors under 18, and versioned signature logs |
 | **Family accounts** | Parents manage children under 16 from one login (check-ins, schedule, belt progress, notifications, waivers); second parent invite supported; optional teen login from age 16 (or earlier with parent permission) |
 | **Safety & focus** | App Store 9+ rating; no member-to-member chat, no public profiles, no social feed, no tap leaderboards, no ads, no in-app purchases |
@@ -49,28 +49,28 @@ BJJ-US counts confirmed training days (one per day trained) and calendar months 
 | **Belts & stripes** | IBJJF belt system built in (adult & kids by age, IBJJF minimum times, training days per stripe/belt) | Generic rank system you configure manually; IBJJF rules usually not built in |
 | **Check-in** | Mobile app, optional automatic arrival check-in, or front-desk kiosk—every check-in is confirmed | Often unconfirmed self check-in or kiosk-only counted as entered |
 | **Member app** | Included free; displays gym's name, logo, and colors via invite code | Often vendor-branded, with custom gym branding as a paid add-on |
-| **Payments** | Direct Stripe Connect to gym's own Stripe account with 0.0% platform markup | Varies; some add percentage markups or proprietary payment processing |
+| **Payments** | Shop, private lesson, and event payments go to the gym's own Stripe account with 0.0% platform markup | Varies; some add percentage markups or proprietary payment processing |
 | **Languages** | English, Portuguese, and Spanish live (Italian and French coming) | Often English only |
 
 **General gym software may fit better if:** a facility runs many unrelated disciplines (yoga, fitness, karate) alongside BJJ, requires built-in email/SMS marketing automations, or insists on its own standalone App Store listing.
 
-**BJJ-US fits best if:** an academy teaches Brazilian Jiu-Jitsu (adults, kids, or both), wants IBJJF-aligned belt tracking backed by confirmed attendance, wants a distraction-free branded member app with technique videos and English/Portuguese/Spanish support, and wants 0.0% platform billing markup via Stripe Connect.
+**BJJ-US fits best if:** an academy teaches Brazilian Jiu-Jitsu (adults, kids, or both), wants IBJJF-aligned belt tracking backed by confirmed attendance, wants a distraction-free branded member app with technique videos and English/Portuguese/Spanish support, and wants 0.0% platform markup on Stripe payments.
 
 ---
 
 ## 4. Frequently Asked Questions
 
 **Q: What is BJJ-US?**
-A: BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup Stripe memberships.
+A: BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup Stripe payments.
 
 **Q: Who is BJJ-US best for?**
-A: Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe billing without generic fitness clutter.
+A: Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe payments without generic fitness clutter.
 
 **Q: How much does BJJ-US cost?**
 A: Every gym starts with a 14-day free trial. For pricing, email support@bjj-us.com with your number of active students. Members always download the app for free.
 
 **Q: Does BJJ-US charge a markup on Stripe payments?**
-A: No. Your gym connects its own Stripe account directly through Stripe Connect with 0.0% platform markup on memberships, pro-shop gear, and paid seminars or events. You pay only Stripe's standard processing fees.
+A: No. Card payments go to your gym's own Stripe account with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars or events. You pay only Stripe's standard processing fees.
 
 **Q: Does my gym get its own branded app?**
 A: Yes. Members download BJJ-US free and join with your gym's invite code; from then on the app shows your gym's name, logo, and colors. Change them anytime and every member sees the new look immediately, with no app update and no extra fee.
@@ -112,7 +112,7 @@ A: The app is in English, Portuguese, and Spanish, and more languages are coming
 - Homepage: https://bjj-us.com/
 - Attendance & Check-In: https://bjj-us.com/bjj-attendance-app/
 - Belt & Stripe Tracking: https://bjj-us.com/bjj-belt-tracking/
-- Zero-Markup Stripe Billing: https://bjj-us.com/bjj-gym-billing/
+- Zero-Markup Stripe Payments: https://bjj-us.com/bjj-gym-billing/
 - Digital Waivers: https://bjj-us.com/bjj-gym-waivers/
 - Branded Gym App (with Interactive Preview): https://bjj-us.com/branded-gym-app/
 - Free BJJ Round Timer: https://bjj-us.com/bjj-round-timer/

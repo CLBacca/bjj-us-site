@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
-import { JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 
-// Brand fonts, self-hosted from the same files the static site uses.
+// All fonts are self-hosted, so a build never depends on Google Fonts.
+// Oswald and Public Sans are the same files the static site uses.
 const oswald = localFont({
   src: '../public/assets/fonts/oswald.woff2',
   weight: '200 700',
@@ -18,9 +18,9 @@ const publicSans = localFont({
   display: 'swap',
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+const jetbrainsMono = localFont({
+  src: '../public/assets/fonts/jetbrains-mono.woff2',
+  weight: '400 600',
   variable: '--font-jetbrains-mono',
   display: 'swap',
 });

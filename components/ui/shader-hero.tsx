@@ -103,7 +103,7 @@ export const Component = ({ onStartTrial, onExploreSandbox }: ShaderHeroProps) =
           BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place.
         </p>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-zinc-400">
-          Built exclusively for US Brazilian Jiu-Jitsu academies—with IBJJF-aligned belt tracking, digital waivers, zero-markup Stripe billing, and your gym&rsquo;s own name, logo, and colors.
+          Built exclusively for US Brazilian Jiu-Jitsu academies—with IBJJF-aligned belt tracking, digital waivers, zero-markup Stripe payments, and your gym&rsquo;s own name, logo, and colors.
         </p>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">

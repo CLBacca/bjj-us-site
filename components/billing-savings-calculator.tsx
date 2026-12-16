@@ -19,7 +19,7 @@ function formatUsd(amount: number) {
 }
 
 export function BillingSavingsCalculator() {
-  const [monthlyVolume, setMonthlyVolume] = useState(20000)
+  const [monthlyVolume, setMonthlyVolume] = useState(5000)
   const [markupPct, setMarkupPct] = useState(2.0)
 
   const monthlySaved = Math.round((monthlyVolume * markupPct) / 100)
@@ -55,7 +55,7 @@ export function BillingSavingsCalculator() {
                 htmlFor="monthly-volume"
                 className="text-sm font-medium text-zinc-200"
               >
-                Monthly tuition, gear &amp; seminar volume
+                Monthly shop, private lesson &amp; event sales
               </label>
               <span className="font-[family-name:var(--font-mono)] text-base font-semibold text-white tabular-nums">
                 {formatUsd(monthlyVolume)}/mo
@@ -64,18 +64,16 @@ export function BillingSavingsCalculator() {
             <input
               id="monthly-volume"
               type="range"
-              min={3000}
-              max={100000}
-              step={1000}
+              min={500}
+              max={20000}
+              step={500}
               value={monthlyVolume}
               onChange={(e) => setMonthlyVolume(Number(e.target.value))}
               className="mt-3 h-2 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-[#E63946]"
             />
             <div className="mt-1.5 flex justify-between text-[11px] text-zinc-500">
-              <span>$3,000</span>
-              <span>$25,000</span>
-              <span>$50,000</span>
-              <span>$100,000</span>
+              <span>$500</span>
+              <span>$20,000</span>
             </div>
           </div>
 

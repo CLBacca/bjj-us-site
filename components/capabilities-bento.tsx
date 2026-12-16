@@ -36,7 +36,7 @@ export function CapabilitiesBento() {
             Built exclusively for Jiu-Jitsu schools
           </p>
           <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Every workflow from <span className="whitespace-nowrap">check-in</span> to your Stripe payout
+            Every workflow from <span className="whitespace-nowrap">check-in</span> to belt promotion
           </h2>
         </div>
         <p className="max-w-md text-sm leading-relaxed text-zinc-400">
@@ -75,12 +75,12 @@ export function CapabilitiesBento() {
           </div>
         </article>
 
-        {/* 02. Zero-markup billing (col-span-1) */}
+        {/* 02. Zero-markup payments (col-span-1) */}
         <article className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8">
           <div>
-            <h3 className="text-xl font-bold text-white">02. Zero-Markup Membership Billing</h3>
+            <h3 className="text-xl font-bold text-white">02. Zero-Markup Card Payments</h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              BJJ-US connects directly to your gym&rsquo;s own Stripe account through Stripe Connect with 0.0% platform markup. Keep 100% of tuition minus standard Stripe card fees—never pay percentage SaaS surcharges on recurring memberships, gear, or seminars.
+              Sell gear, private lessons, and seminar spots in the app. Card payments go to your gym&rsquo;s own Stripe account with 0.0% platform markup, so you pay only Stripe&rsquo;s standard card fees.
             </p>
           </div>
 
@@ -92,11 +92,11 @@ export function CapabilitiesBento() {
               </span>
             </div>
             <ul className="mt-5 space-y-2.5 text-xs text-zinc-300">
-              <CheckItem>Automated recurring memberships &amp; family plans</CheckItem>
               <CheckItem>Pro-shop gear sold in the app</CheckItem>
+              <CheckItem>Private lessons &amp; lesson packs</CheckItem>
               <CheckItem>Paid event &amp; seminar sign-ups</CheckItem>
             </ul>
-            <MoreLink href="/bjj-gym-billing/">Zero-markup billing &amp; savings</MoreLink>
+            <MoreLink href="/bjj-gym-billing/">Zero-markup payments &amp; savings</MoreLink>
           </div>
         </article>
 

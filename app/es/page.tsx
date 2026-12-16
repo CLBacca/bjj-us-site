@@ -51,7 +51,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿Qué es BJJ-US?",
     answer:
-      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales y cobros con Stripe sin recargo de plataforma (0.0%).",
+      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales y pagos con Stripe sin recargo de plataforma (0.0%).",
   },
   {
     question: "¿La app está disponible en español, inglés y portugués?",
@@ -61,7 +61,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿BJJ-US cobra un porcentaje adicional sobre los pagos de Stripe?",
     answer:
-      "No. Tu academia conecta su propia cuenta de Stripe mediante Stripe Connect con 0.0% de recargo de plataforma en membresías, tienda y seminarios pagos. Solo pagas las comisiones estándar de Stripe.",
+      "No. Los pagos con tarjeta van a la cuenta de Stripe de tu propia academia, con 0.0% de recargo de plataforma en la tienda, las clases privadas y los seminarios pagos. Solo pagas las comisiones estándar de Stripe.",
   },
   {
     question: "¿Cómo funciona el seguimiento de cinturones y rayas?",
@@ -96,7 +96,7 @@ export default function SpanishPage() {
         title="La app que pone tu academia de Jiu-Jitsu en tu bolsillo"
         intro={
           <p>
-            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales y cobros con Stripe al <strong>0.0% de recargo</strong>—todo con el nombre, logo y colores de tu escuela.
+            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales y pagos con Stripe al <strong>0.0% de recargo</strong>—todo con el nombre, logo y colores de tu escuela.
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Español", PATH), webPageEs, faqJsonLd(FAQS)]}
@@ -127,7 +127,7 @@ export default function SpanishPage() {
               <strong>Videos de técnicas, enfoque semanal y temporizador:</strong> biblioteca de lecciones de tus profesores, enfoque semanal por programa (Gi, No-Gi, Mujeres, Kids Gi, Kids No-Gi), glosario privado de tu academia y temporizador de rounds—sin anuncios ni redes sociales.
             </li>
             <li>
-              <strong>0.0% de recargo en Stripe:</strong> conecta tu propia cuenta de Stripe (Stripe Connect) para membresías, tienda y seminarios sin perder un porcentaje en comisiones de software.
+              <strong>0.0% de recargo en Stripe:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, sin perder un porcentaje en comisiones de software.
             </li>
             <li>
               <strong>Exenciones digitales (waivers) y cuentas familiares:</strong> estudiantes de prueba firman online antes de su primera clase, y los padres gestionan a sus hijos menores de 16 años desde un solo inicio de sesión.
@@ -147,7 +147,7 @@ export default function SpanishPage() {
             { href: "/", label: "English" },
             { href: "/pt/", label: "Português" },
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
-            { href: "/bjj-gym-billing/", label: "0.0% Stripe billing" },
+            { href: "/bjj-gym-billing/", label: "0.0% Stripe markup" },
             { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
             { href: "/compare/", label: "Compare" },
           ]}

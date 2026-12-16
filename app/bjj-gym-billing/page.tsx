@@ -15,30 +15,35 @@ import {
 
 const PATH = "bjj-gym-billing/"
 const DESCRIPTION =
-  "Direct Stripe Connect billing for Brazilian Jiu-Jitsu academies with 0.0% platform markup on memberships, family plans, pro-shop gear, and paid seminars."
+  "Card payments for Brazilian Jiu-Jitsu academies with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars, paid to your gym's own Stripe account."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Zero-Markup BJJ Gym Billing Software | BJJ-US",
+  title: "Zero-Markup BJJ Gym Payments | BJJ-US",
   description: DESCRIPTION,
-  ogTitle: "BJJ-US: Zero-markup Stripe billing for BJJ academies",
+  ogTitle: "BJJ-US: Zero-markup Stripe payments for BJJ academies",
 })
 
 const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US charge a percentage markup on Stripe payments?",
     answer:
-      "No. BJJ-US adds 0.0% on recurring memberships, pro-shop purchases, and paid seminar or event sign-ups. You connect your gym's own Stripe account through Stripe Connect and pay only Stripe's standard card processing fees.",
+      "No. BJJ-US adds 0.0% on pro-shop purchases, private lessons, and paid seminar or event sign-ups. You pay only Stripe's standard card processing fees.",
   },
   {
-    question: "Who receives member payouts and owns the Stripe account?",
+    question: "Who receives the payouts and owns the Stripe account?",
     answer:
-      "Your gym does. Payments go directly into your academy's own Stripe account, and your gym controls refunds, disputes, and payout schedules.",
+      "Your gym does. Payments go into your academy's own Stripe account, and your gym controls refunds, disputes, and payout schedules.",
   },
   {
     question: "What can my academy sell through BJJ-US?",
     answer:
-      "Recurring adult and kids memberships, pro-shop items such as gis, rashguards, and belts, and paid events including seminars, camps, and in-house competitions—all with 0.0% platform surcharge.",
+      "Pro-shop items such as gis, rashguards, and belts, private and semi-private lessons, and paid events including seminars, camps, and in-house competitions—all with 0.0% platform surcharge.",
+  },
+  {
+    question: "Does BJJ-US charge my members' monthly dues?",
+    answer:
+      "No. Your gym keeps collecting dues the way it does today. BJJ-US tracks each member's plan and membership status next to their attendance and belt progress.",
   },
   {
     question: "How do parents pay for kids' events or gear?",
@@ -46,27 +51,27 @@ const FAQS: FaqItem[] = [
       "For children under 16, parents manage purchases and event sign-ups from their own login through a secure Stripe checkout page. There are no in-app purchases in the iOS app.",
   },
   {
-    question: "Does BJJ-US show my membership prices publicly?",
+    question: "Does BJJ-US show my gym's prices publicly?",
     answer:
-      "Your academy's membership plans and shop items are visible inside your gym's branded experience. For BJJ-US platform pricing, every gym starts with a 14-day free trial and can email support@bjj-us.com or book a demo.",
+      "Your academy's shop items are visible inside your gym's branded experience. For BJJ-US platform pricing, every gym starts with a 14-day free trial and can email support@bjj-us.com or book a demo.",
   },
 ]
 
 export default function BillingPage() {
   return (
     <ContentPage
-      crumb="Billing"
-      eyebrow="Zero-markup billing"
-      title="Zero-markup Stripe billing for BJJ gyms"
+      crumb="Payments"
+      eyebrow="Zero-markup payments"
+      title="Zero-markup Stripe payments for BJJ gyms"
       intro={
         <p>
-          BJJ-US connects directly to your academy&rsquo;s own Stripe account through Stripe Connect with <strong>0.0% platform markup</strong>. Keep 100% of your tuition, pro-shop orders, and seminar sign-ups minus Stripe&rsquo;s standard processing fees.
+          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app with <strong>0.0% platform markup</strong>. Card payments go to your academy&rsquo;s own Stripe account, and you pay only Stripe&rsquo;s standard processing fees.
         </p>
       }
       jsonLd={[
-        breadcrumbJsonLd("Billing", PATH),
+        breadcrumbJsonLd("Payments", PATH),
         webPageJsonLd({
-          name: "Zero-Markup BJJ Gym Billing Software",
+          name: "Zero-Markup BJJ Gym Payments",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-16",
@@ -79,11 +84,11 @@ export default function BillingPage() {
       <div className={prose}>
         <h2>Your Stripe account, direct payouts</h2>
         <p>
-          Many gym platforms add a hidden percentage surcharge on top of card fees or lock academies into proprietary payment processors. With BJJ-US, your academy connects its own Stripe account directly:
+          Many gym platforms add a hidden percentage surcharge on top of card fees or lock academies into proprietary payment processors. With BJJ-US, the Stripe account is your academy&rsquo;s own:
         </p>
         <ul>
           <li>
-            <strong>0.0% BJJ-US surcharge</strong> on monthly memberships, pro-shop items, and paid events.
+            <strong>0.0% BJJ-US surcharge</strong> on pro-shop items, private lessons, and paid events.
           </li>
           <li>
             <strong>Direct payouts</strong> straight from Stripe into your academy&rsquo;s bank account.
@@ -96,22 +101,27 @@ export default function BillingPage() {
           </li>
         </ul>
 
-        <h2>Memberships, pro-shop, and seminars in one place</h2>
+        <h2>Pro-shop, private lessons, and seminars in one place</h2>
         <ul>
           <li>
-            <strong>Recurring memberships &amp; plans:</strong> Track active member plans and membership status alongside confirmed class attendance and reports on <code>admin.bjj-us.com</code>.
+            <strong>Pro-shop gear:</strong> Sell academy gis, rashguards, shorts, and patches directly inside your branded member app without losing a percentage to platform fees.
           </li>
           <li>
-            <strong>Pro-shop gear:</strong> Sell academy gis, rashguards, shorts, and patches directly inside your branded member app without losing a percentage to platform fees.
+            <strong>Private lessons &amp; packs:</strong> Members book a professor&rsquo;s free time and pay by card, with a lesson pack, or at the desk.
           </li>
           <li>
             <strong>Paid events &amp; seminars:</strong> Collect seminar, camp, and competition sign-ups via Stripe checkout—with parents signing up children under 16 from their own account.
           </li>
         </ul>
 
+        <h2>Monthly dues stay the way you run them</h2>
+        <p>
+          BJJ-US does not charge your members&rsquo; monthly dues. Your gym keeps collecting them the way it does today, and you record each member&rsquo;s plan and status on <code>admin.bjj-us.com</code>, next to their attendance and belt progress.
+        </p>
+
         <h2>Built for transparent BJJ academy operations</h2>
         <p>
-          Membership status connects directly with your academy&rsquo;s roster, attendance reports, and family accounts so owners spend less time reconciling spreadsheets and more time on the mat.
+          Membership status sits alongside your academy&rsquo;s roster, attendance reports, and family accounts so owners spend less time reconciling spreadsheets and more time on the mat.
         </p>
       </div>
 

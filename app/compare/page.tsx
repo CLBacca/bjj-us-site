@@ -52,7 +52,7 @@ const ROWS = [
   },
   {
     feature: "Payments",
-    bjjUs: "Your gym's own Stripe account, through Stripe Connect, with 0.0% platform markup.",
+    bjjUs: "Shop, private lesson and event payments go to your gym's own Stripe account, with 0.0% platform markup.",
     other: "Varies: some add a percentage on top of card fees or push their own payment processing.",
   },
   {
@@ -71,7 +71,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US charge a markup on Stripe payments?",
     answer:
-      "No. Your gym connects its own Stripe account through Stripe Connect, and BJJ-US adds 0.0% on memberships, shop orders and event sign-ups. You pay only Stripe's standard processing fees.",
+      "No. Card payments go to your gym's own Stripe account, and BJJ-US adds 0.0% on shop orders, private lessons and event sign-ups. You pay only Stripe's standard processing fees.",
   },
   {
     question: "How does BJJ-US track belts and stripes?",
@@ -196,7 +196,7 @@ export default function ComparePage() {
           <div>
             <h3 className="text-lg font-semibold text-white">0.0% platform markup</h3>
             <p className="mt-2 text-sm leading-relaxed text-zinc-300">
-              Payments go to your gym&rsquo;s own Stripe account through Stripe Connect. BJJ-US adds nothing on memberships, shop orders or event sign-ups; you pay only Stripe&rsquo;s standard fees.
+              Payments go to your gym&rsquo;s own Stripe account. BJJ-US adds nothing on shop orders, private lessons or event sign-ups; you pay only Stripe&rsquo;s standard fees.
             </p>
           </div>
         </section>

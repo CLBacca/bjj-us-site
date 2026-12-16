@@ -16,12 +16,12 @@ export const FAQ: FaqItem[] = [
   {
     question: "What is BJJ-US?",
     answer:
-      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup Stripe memberships.",
+      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup Stripe payments.",
   },
   {
     question: "Who is BJJ-US best for?",
     answer:
-      "Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe billing without generic fitness clutter.",
+      "Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe payments without generic fitness clutter.",
   },
   {
     question: "How much does BJJ-US cost?",
@@ -30,7 +30,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Does BJJ-US charge a markup on Stripe payments?",
     answer:
-      "No. Your gym connects its own Stripe account directly through Stripe Connect with 0.0% platform markup on memberships, pro-shop gear, and paid seminars or events. You pay only Stripe's standard processing fees.",
+      "No. Card payments go to your gym's own Stripe account with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars or events. You pay only Stripe's standard processing fees.",
   },
   {
     question: "Does my gym get its own branded app?",

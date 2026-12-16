@@ -16,7 +16,7 @@
 
 ## Core Differentiators
 - **Confirmed Mat-Side & Kiosk Check-In:** Members check in via one-tap mobile check-in, optional automatic arrival check-in (with Undo; phone location never leaves the device), or a front-desk kiosk. Every check-in is confirmed by phone arrival, member confirmation, or professor approval after class—and feeds directly into belt progression.
-- **0.0% Platform Billing Markup:** Direct Stripe Connect integration to each gym's own Stripe account. Academies keep 100% of tuition minus standard Stripe processing fees with zero SaaS percentage surcharge on memberships, pro-shop gear, or paid seminars.
+- **0.0% Platform Payment Markup:** Card payments for pro-shop gear, private lessons, and paid seminars go to each gym's own Stripe account, minus only Stripe's standard processing fees. Membership plans and status are tracked in BJJ-US; gyms collect monthly dues themselves, outside the app.
 - **IBJJF-Aligned Adult & Kids Belt Tracking:** Tracks adult belts (White through Black, Coral, Red) and kids belts (Gray through Green) by age, minimum time-in-grade, and confirmed training days. Professors always make the final promotion decision.
 - **Included Branded Gym App:** Members download BJJ-US free and join via gym invite code; the app immediately reflects the academy's name, logo, and brand colors with no App Store rebuild and no extra fee.
 - **Technique Library, Weekly Focus & Training Tools:** Professor lesson video library, weekly focus for the whole gym or by track (Gi, No-Gi, Women, Kids Gi, Kids No-Gi), illustrated self-defense stories, a jiu-jitsu glossary with each gym's own private terms, and a round timer with templates (Tabata, EMOM, 30/30) and custom gym presets. No ads, no social feeds, and no tap leaderboards.
@@ -40,7 +40,7 @@
 - [Homepage](https://bjj-us.com/): Product overview, Problem → Solution → Impact breakdown, interactive mat check-in sandbox, full capability matrix, and gym owner FAQ.
 - [Mat-Side Attendance App](https://bjj-us.com/bjj-attendance-app/): How mobile, automatic arrival, front-desk kiosk, and professor-confirmed check-ins work while keeping member locations on-device.
 - [BJJ Belt & Stripe Tracking](https://bjj-us.com/bjj-belt-tracking/): IBJJF-aligned adult and kids belt rules by age, default promotion guidelines table, stripe countdowns, and professor approval.
-- [Zero-Markup Stripe Billing](https://bjj-us.com/bjj-gym-billing/): Direct Stripe Connect payouts with 0.0% platform markup on memberships, pro-shop gear, and paid seminars, plus an interactive markup savings calculator.
+- [Zero-Markup Stripe Payments](https://bjj-us.com/bjj-gym-billing/): 0.0% platform markup on pro-shop gear, private lessons, and paid seminars, paid to the gym's own Stripe account, plus an interactive markup savings calculator.
 - [Digital Gym Waivers](https://bjj-us.com/bjj-gym-waivers/): Editable US gym waiver template, branded online waivers for trial students, parent signing for minors, and versioned signature tracking.
 - [Branded Gym App](https://bjj-us.com/branded-gym-app/): Live interactive branded app customizer and details on how gyms customize name, logo, and colors without publishing a separate app, plus lesson library, weekly focus, glossary, round timer, and Portuguese & Spanish support.
 - [Free BJJ Round Timer](https://bjj-us.com/bjj-round-timer/): Free web and gym-TV round timer with IBJJF belt match durations, Live Roll, Positional, Shark Tank, Tabata, EMOM, and full-screen phase colors.

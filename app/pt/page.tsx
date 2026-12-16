@@ -51,7 +51,7 @@ const FAQS: FaqItem[] = [
   {
     question: "O que é o BJJ-US?",
     answer:
-      "BJJ-US é a plataforma e o aplicativo com a marca da sua academia feito exclusivamente para escolas de Brazilian Jiu-Jitsu nos Estados Unidos: horários, check-in confirmado, progresso de faixas e graus, biblioteca de vídeos, termos digitais e cobrança via Stripe com 0,0% de taxa da plataforma.",
+      "BJJ-US é a plataforma e o aplicativo com a marca da sua academia feito exclusivamente para escolas de Brazilian Jiu-Jitsu nos Estados Unidos: horários, check-in confirmado, progresso de faixas e graus, biblioteca de vídeos, termos digitais e pagamentos via Stripe com 0,0% de taxa da plataforma.",
   },
   {
     question: "O aplicativo funciona em português, inglês e espanhol?",
@@ -59,9 +59,9 @@ const FAQS: FaqItem[] = [
       "Sim. Cada aluno escolhe o idioma do app (Português, Inglês ou Espanhol) no próprio perfil, e as notificações seguem a preferência de cada membro.",
   },
   {
-    question: "O BJJ-US cobra porcentagem sobre as mensalidades no Stripe?",
+    question: "O BJJ-US cobra porcentagem sobre os pagamentos no Stripe?",
     answer:
-      "Não. Sua academia conecta a própria conta Stripe via Stripe Connect com 0,0% de taxa extra da plataforma em mensalidades, produtos da loja e seminários pagos. Você paga apenas as taxas padrão do Stripe.",
+      "Não. Os pagamentos com cartão vão para a conta Stripe da própria academia, com 0,0% de taxa extra da plataforma em produtos da loja, aulas particulares e seminários pagos. Você paga apenas as taxas padrão do Stripe.",
   },
   {
     question: "Como funciona o controle de faixas e graus?",
@@ -96,7 +96,7 @@ export default function PortuguesePage() {
         title="O app da sua academia de Jiu-Jitsu no bolso"
         intro={
           <p>
-            O <strong>BJJ-US</strong> foi feito exclusivamente para academias de Brazilian Jiu-Jitsu nos Estados Unidos: aulas, check-ins confirmados, evolução de faixas e graus, vídeos de técnicas, termos digitais e cobrança direta no Stripe com <strong>0,0% de taxa extra</strong>—tudo com o nome, o logo e as cores da sua escola.
+            O <strong>BJJ-US</strong> foi feito exclusivamente para academias de Brazilian Jiu-Jitsu nos Estados Unidos: aulas, check-ins confirmados, evolução de faixas e graus, vídeos de técnicas, termos digitais e pagamentos no Stripe com <strong>0,0% de taxa extra</strong>—tudo com o nome, o logo e as cores da sua escola.
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Português", PATH), webPagePt, faqJsonLd(FAQS)]}
@@ -127,7 +127,7 @@ export default function PortuguesePage() {
               <strong>Vídeos de técnicas, foco semanal e cronômetro:</strong> biblioteca de aulas dos professores, foco da semana por turma (Gi, No-Gi, Feminino, Kids Gi, Kids No-Gi), glossário próprio da academia e cronômetro de rounds sem feed social nem anúncios.
             </li>
             <li>
-              <strong>0,0% de taxa extra no Stripe:</strong> conecte sua própria conta Stripe (Stripe Connect) para mensalidades, loja da academia e seminários pagos sem repassar porcentagem para o software.
+              <strong>0,0% de taxa extra no Stripe:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, sem repassar porcentagem para o software.
             </li>
             <li>
               <strong>Termos digitais (waivers) e contas de família:</strong> alunos experimentais assinam o termo online antes da primeira aula, e pais gerenciam filhos menores de 16 anos em um único login.
@@ -147,7 +147,7 @@ export default function PortuguesePage() {
             { href: "/", label: "English" },
             { href: "/es/", label: "Español" },
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
-            { href: "/bjj-gym-billing/", label: "0.0% Stripe billing" },
+            { href: "/bjj-gym-billing/", label: "0.0% Stripe markup" },
             { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
             { href: "/compare/", label: "Compare" },
           ]}
