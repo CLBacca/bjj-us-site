@@ -53,7 +53,7 @@ const MEMBERS: FaqItem[] = [
   {
     question: "Why does the app ask for my location?",
     answer:
-      "Only if you turn on Profile → Arrival check-in. Then the app can remind you to check in when you arrive at your gym, and, if you already checked in, tell your gym you made it. If you also turn on Check me in automatically, it checks you in when you arrive and exactly one of your classes is starting or running. Your gym learns only that yes or no. Your location stays on your phone and is never shared. You can say no, or turn it off later in your phone's Settings; everything else keeps working.",
+      "Only if you turn on Profile → Arrival check-in. Then the app can remind you to check in when you arrive at your gym, and, if you already checked in, tell your gym you made it. If you also turn on Check me in automatically, it checks you in when you arrive and one of your classes is starting or running. If two are on at the same time, it picks the one you go to most. Your gym learns only whether you made it. Your location stays on your phone and is never shared. You can say no, or turn it off later in your phone's Settings; everything else keeps working.",
   },
   {
     question: "How does Apple Health work?",
