@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import { pageMetadata } from "@/lib/page-metadata"
+import { SampleWaiver } from "@/components/sample-waiver"
 
 import {
   breadcrumbJsonLd,
@@ -15,16 +16,21 @@ import {
 
 const PATH = "bjj-gym-waivers/"
 const DESCRIPTION =
-  "Digital waivers for jiu-jitsu gyms: start from a template, members sign in the app, trial students sign online before class, and parents sign for kids."
+  "Free BJJ waiver template to copy or download for Word. Or go paperless: members sign in the app, trial students sign online, and parents sign for kids."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "BJJ Waiver Template & Online Waivers for Gyms | BJJ-US",
+  title: "Free BJJ Waiver Template & Online Waivers for Gyms | BJJ-US",
   description: DESCRIPTION,
-  ogTitle: "BJJ-US: Waivers without the clipboard",
+  ogTitle: "Free BJJ waiver template and online waivers",
 })
 
 const FAQS: FaqItem[] = [
+  {
+    question: "Is the BJJ waiver template free?",
+    answer:
+      "Yes. Copy the text or download the Word file, with no account needed. Replace the blanks with your gym's legal name, address and state. It's a sample, not legal advice, so have it reviewed by a lawyer in your state before anyone signs it.",
+  },
   {
     question: "What should a BJJ waiver include?",
     answer:
@@ -42,7 +48,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Do I have to write our waiver from scratch?",
     answer:
-      "No. Start from the BJJ-US template, filled in with your gym's legal name, address and state, then edit it for your gym.",
+      "No. Start from the free template on this page. In BJJ-US, the same template comes filled in with your gym's legal name, address and state, ready to edit for your gym.",
   },
   {
     question: "Can I put our waiver on our website or Instagram?",
@@ -65,16 +71,16 @@ export default function WaiversPage() {
     <ContentPage
       crumb="Waivers"
       eyebrow="Waivers"
-      title="BJJ waiver template and online waivers"
+      title="Free BJJ waiver template and online waivers"
       intro={
         <p>
-          BJJ-US replaces the paper waiver at the front desk of your jiu-jitsu gym. Start from our BJJ waiver template, publish it, and collect signatures in the app and online. Every signature is on record, with the exact version each person signed.
+          Copy or download a free sample waiver for your jiu-jitsu gym, with no account needed. When you&rsquo;re ready to drop the clipboard, BJJ-US collects the same waiver in the app and online, and keeps every signature on record.
         </p>
       }
       jsonLd={[
         breadcrumbJsonLd("Waivers", PATH),
         webPageJsonLd({
-          name: "BJJ Waiver Template & Online Waivers for Gyms",
+          name: "Free BJJ Waiver Template & Online Waivers for Gyms",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-16",
@@ -82,13 +88,15 @@ export default function WaiversPage() {
         faqJsonLd(FAQS),
       ]}
     >
-      <div className={prose}>
-        <h2>Start from the template</h2>
-        <p>
-          An admin adds the gym&rsquo;s legal name and address, then starts from the BJJ-US waiver template. It comes filled in with your gym&rsquo;s legal name, address and state. Review it, edit it for your gym and publish it.
+      <section>
+        <h2 className="text-2xl font-bold tracking-tight text-white">Free sample waiver</h2>
+        <p className="mt-4 text-[15px] leading-relaxed text-zinc-300">
+          Replace the highlighted blanks with your gym&rsquo;s legal name, address and state. It&rsquo;s a sample and a starting point, not legal advice: have it reviewed by a lawyer in your state before anyone signs it.
         </p>
-        <p>The template is a starting point, not legal advice. Have it reviewed for your state before you publish it.</p>
+        <SampleWaiver />
+      </section>
 
+      <div className={prose}>
         <h2>What a US BJJ liability waiver typically covers</h2>
         <ul>
           <li>
@@ -114,10 +122,15 @@ export default function WaiversPage() {
           </li>
         </ul>
         <p>
-          With BJJ-US, the template covers the first four, and the online form adds the health declaration, the electronic signature consent and the signing record.
+          The sample above covers the first five. Sign online with BJJ-US and the form adds the electronic signature consent and the signing record.
         </p>
         <p>
           This list is a starting point, not legal advice. Waiver rules differ by state, especially for minors, so have yours reviewed for your state.
+        </p>
+
+        <h2>Collect it without paper</h2>
+        <p>
+          In BJJ-US, an admin starts from the same template, already filled in with your gym&rsquo;s legal name, address and state. Review it, edit it for your gym and publish it.
         </p>
 
         <h2>Three ways to sign</h2>

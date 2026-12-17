@@ -37,7 +37,7 @@ structured data are both built from that list. The trial length is in `lib/trial
 | `/support/` | Support / FAQ — App Store support URL |
 | `/bjj-attendance-app/` | Feature page: confirmed check-ins and attendance |
 | `/bjj-belt-tracking/` | Feature page: belts, stripes, promotion guidelines (numbers mirror the backend's DEFAULT_GUIDELINES) |
-| `/bjj-gym-waivers/` | Feature page: waiver template, signing in the app and online |
+| `/bjj-gym-waivers/` | Free sample waiver (`lib/sample-waiver.ts`, the same text as the app's template; its Word file is `public/assets/bjj-waiver-template.docx` — change them together), signing in the app and online |
 | `/branded-gym-app/` | Feature page: each gym's name, logo and colors |
 | `/families/` | Kids and families — App Store Age Suitability URL: how children use the app, what it leaves out, who sees a child's information |
 | `/waiver/?gym=<subdomain>` | A gym's waiver for trial students (no account yet); `&t=<token>` is a lead's personal link. Talks to `api.bjj-us.com/public/waiver` (JJ APP `src/waiver_web.py`); locally to `127.0.0.1:8001` |
