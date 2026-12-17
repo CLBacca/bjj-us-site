@@ -84,6 +84,8 @@ jobs:
                 "https://bjj-us.com/families/",
                 "https://bjj-us.com/support/",
                 "https://bjj-us.com/pt/",
-                "https://bjj-us.com/es/"
+                "https://bjj-us.com/es/",
+                "https://bjj-us.com/llms.txt",
+                "https://bjj-us.com/llms-full.txt"
               ]
             }'

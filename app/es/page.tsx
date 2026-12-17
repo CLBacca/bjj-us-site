@@ -14,7 +14,7 @@ import { TRIAL_DAYS } from "@/lib/trial"
 const PATH = "es/"
 const TITLE = "App y Software para Academias de Jiu-Jitsu en EE. UU. | BJJ-US"
 const DESCRIPTION =
-  "BJJ-US es la app con la marca de tu academia de Jiu-Jitsu en Estados Unidos: check-in confirmado, cinturones y rayas estilo IBJJF, videos de técnicas, exenciones digitales y Stripe con 0.0% de recargo."
+  "App para tu academia de Jiu-Jitsu en EE. UU.: check-in confirmado, cinturones IBJJF, videos de técnicas, waivers digitales y 0.0% de recargo en Stripe."
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -17,11 +17,13 @@ import { TRIAL_DAYS } from "@/lib/trial"
 // in 2026-11. Keep it fair: no claim a reader could prove false of the
 // category as a whole. No BJJ-US prices.
 
+const DESCRIPTION =
+  "BJJ-US vs. general gym software: IBJJF belt tracking, confirmed check-ins, an app with your gym's name and logo, and 0.0% markup on Stripe payments."
+
 export const metadata: Metadata = pageMetadata({
   path: "compare/",
   title: "BJJ-US vs. General Gym Software: Built for Jiu-Jitsu Academies",
-  description:
-    "How BJJ-US differs from general gym software: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym's name and logo, Stripe payments with no markup, and English, Portuguese, and Spanish.",
+  description: DESCRIPTION,
   ogTitle: "BJJ-US vs. General Gym Software",
   ogDescription:
     "Software built only for jiu-jitsu gyms, compared with software for every kind of gym: belts, check-ins, the member app and payments.",
@@ -95,8 +97,7 @@ const structuredData = [
   webPageJsonLd({
     name: "BJJ-US vs. General Gym Software",
     path: "compare/",
-    description:
-      "How BJJ-US differs from general gym software: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym's name and logo, Stripe payments with no markup, and English, Portuguese, and Spanish.",
+    description: DESCRIPTION,
     dateModified: "2026-12-16",
   }),
   faqJsonLd(FAQS),

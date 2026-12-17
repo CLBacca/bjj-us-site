@@ -19,12 +19,17 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Online Waivers for BJJ Gyms | BJJ-US",
+  title: "BJJ Waiver Template & Online Waivers for Gyms | BJJ-US",
   description: DESCRIPTION,
   ogTitle: "BJJ-US: Waivers without the clipboard",
 })
 
 const FAQS: FaqItem[] = [
+  {
+    question: "What should a BJJ waiver include?",
+    answer:
+      "A US jiu-jitsu waiver typically covers a release of liability, the participant's acceptance of contact-sport risk, emergency medical care, parent or guardian consent for anyone under 18, a health and injury declaration, consent to sign electronically, and a record of who signed which version and when. This is general information, not legal advice: have your waiver reviewed for your state.",
+  },
   {
     question: "Can trial students sign before their first class?",
     answer:
@@ -38,6 +43,11 @@ const FAQS: FaqItem[] = [
     question: "Do I have to write our waiver from scratch?",
     answer:
       "No. Start from the BJJ-US template, filled in with your gym's legal name, address and state, then edit it for your gym.",
+  },
+  {
+    question: "Can I put our waiver on our website or Instagram?",
+    answer:
+      "Yes. Your gym gets its own waiver link. Add it to your website or Instagram bio, or print it as a QR code for the front desk. People sign on their phone, with no app or account needed.",
   },
   {
     question: "How do I know who hasn't signed?",
@@ -55,16 +65,16 @@ export default function WaiversPage() {
     <ContentPage
       crumb="Waivers"
       eyebrow="Waivers"
-      title="Online waivers for BJJ gyms"
+      title="BJJ waiver template and online waivers"
       intro={
         <p>
-          BJJ-US replaces the paper waiver at the front desk. Start from our template, publish it, and collect signatures in the app and online. Every signature is on record, with the exact version each person signed.
+          BJJ-US replaces the paper waiver at the front desk of your jiu-jitsu gym. Start from our BJJ waiver template, publish it, and collect signatures in the app and online. Every signature is on record, with the exact version each person signed.
         </p>
       }
       jsonLd={[
         breadcrumbJsonLd("Waivers", PATH),
         webPageJsonLd({
-          name: "Online Waivers for BJJ Gyms",
+          name: "BJJ Waiver Template & Online Waivers for Gyms",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-16",
@@ -79,6 +89,37 @@ export default function WaiversPage() {
         </p>
         <p>The template is a starting point, not legal advice. Have it reviewed for your state before you publish it.</p>
 
+        <h2>What a US BJJ liability waiver typically covers</h2>
+        <ul>
+          <li>
+            <strong>Release of liability:</strong> the participant gives up claims against the gym, its staff and its volunteers, as far as state law allows.
+          </li>
+          <li>
+            <strong>Contact-sport risk:</strong> they understand that jiu-jitsu can cause injury, including serious injury, and choose to take part at their own risk.
+          </li>
+          <li>
+            <strong>Emergency medical care:</strong> the gym may give first aid or call for help, and the participant covers the cost of treatment.
+          </li>
+          <li>
+            <strong>Parent or guardian consent:</strong> an adult signs for anyone under 18.
+          </li>
+          <li>
+            <strong>Health and injury declaration:</strong> they are fit to train and will tell the professor about injuries or medical conditions.
+          </li>
+          <li>
+            <strong>Electronic signature consent:</strong> they agree that signing on a screen counts like signing on paper.
+          </li>
+          <li>
+            <strong>A signing record:</strong> who signed, the date and time, and the exact version of the text.
+          </li>
+        </ul>
+        <p>
+          With BJJ-US, the template covers the first four, and the online form adds the health declaration, the electronic signature consent and the signing record.
+        </p>
+        <p>
+          This list is a starting point, not legal advice. Waiver rules differ by state, especially for minors, so have yours reviewed for your state.
+        </p>
+
         <h2>Three ways to sign</h2>
         <ul>
           <li>
@@ -92,6 +133,13 @@ export default function WaiversPage() {
           </li>
         </ul>
         <p>The online waiver page shows your gym&rsquo;s logo and color, not ours.</p>
+
+        <div className="mt-8 rounded-2xl border border-[#E63946]/30 bg-[#18181B] p-6">
+          <p className="!mt-0 text-base font-semibold text-white">One waiver link, anywhere your students find you</p>
+          <p className="!mt-2">
+            Your gym gets its own branded waiver link: <code className="break-words">bjj-us.com/waiver/?gym=your-gym</code>. Add it to your academy&rsquo;s website or Instagram bio, or print it as a QR code for the front desk. Visitors sign before they step on the mat.
+          </p>
+        </div>
 
         <h2>See who still has to sign</h2>
         <p>

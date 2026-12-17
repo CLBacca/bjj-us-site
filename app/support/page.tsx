@@ -17,7 +17,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "BJJ-US App Support & Help Center | BJJ-US",
+  title: "BJJ-US App Support, Check-In & Waiver Help Center | BJJ-US",
   description: DESCRIPTION,
   ogTitle: "BJJ-US Support & Help Center",
 })
@@ -135,7 +135,7 @@ export default function SupportPage() {
       jsonLd={[
         breadcrumbJsonLd("Support", PATH),
         webPageJsonLd({
-          name: "BJJ-US App Support & Help Center",
+          name: "BJJ-US App Support, Check-In & Waiver Help Center",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-16",

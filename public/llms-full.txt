@@ -113,7 +113,7 @@ A: The app is in English, Portuguese, and Spanish, and more languages are coming
 - Attendance & Check-In: https://bjj-us.com/bjj-attendance-app/
 - Belt & Stripe Tracking: https://bjj-us.com/bjj-belt-tracking/
 - Zero-Markup Stripe Payments: https://bjj-us.com/bjj-gym-billing/
-- Digital Waivers: https://bjj-us.com/bjj-gym-waivers/
+- BJJ Waiver Template & Online Waivers: https://bjj-us.com/bjj-gym-waivers/
 - Branded Gym App (with Interactive Preview): https://bjj-us.com/branded-gym-app/
 - Free BJJ Round Timer: https://bjj-us.com/bjj-round-timer/
 - Kids & Families: https://bjj-us.com/families/

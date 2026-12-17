@@ -20,7 +20,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Branded App for Your BJJ Gym | BJJ-US",
+  title: "Branded BJJ Gym App With Your Logo & Colors | BJJ-US",
   description: DESCRIPTION,
   ogTitle: "BJJ-US: Your gym's own branded app",
 })
@@ -61,7 +61,7 @@ export default function BrandedAppPage() {
       jsonLd={[
         breadcrumbJsonLd("Branded app", PATH),
         webPageJsonLd({
-          name: "Branded App for Your BJJ Gym",
+          name: "Branded BJJ Gym App With Your Logo & Colors",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-16",

@@ -15,7 +15,7 @@ import {
 
 const PATH = "bjj-round-timer/"
 const DESCRIPTION =
-  "Free online BJJ round timer for sparring, positional rounds, IBJJF competition matches, Tabata, EMOM, and gym TVs—with start bells, color-coded warnings, and full-screen mode."
+  "Free online BJJ round timer for sparring, IBJJF rounds, Tabata and EMOM, with start bells, color warnings and a full-screen mode for your gym TV."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,

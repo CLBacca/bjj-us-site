@@ -15,11 +15,11 @@ import {
 
 const PATH = "bjj-gym-billing/"
 const DESCRIPTION =
-  "Card payments for Brazilian Jiu-Jitsu academies with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars, paid to your gym's own Stripe account."
+  "Card payments for BJJ gyms with 0.0% platform markup: sell gear, private lessons and seminar spots, paid to your gym's own Stripe account."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Zero-Markup BJJ Gym Payments | BJJ-US",
+  title: "Zero-Markup Stripe Payments for Your BJJ Gym | BJJ-US",
   description: DESCRIPTION,
   ogTitle: "BJJ-US: Zero-markup Stripe payments for BJJ academies",
 })
@@ -71,7 +71,7 @@ export default function BillingPage() {
       jsonLd={[
         breadcrumbJsonLd("Payments", PATH),
         webPageJsonLd({
-          name: "Zero-Markup BJJ Gym Payments",
+          name: "Zero-Markup Stripe Payments for Your BJJ Gym",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-16",
