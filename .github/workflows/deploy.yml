@@ -44,6 +44,7 @@ jobs:
                    bjj-round-timer/index.html branded-gym-app/index.html \
                    pt/index.html es/index.html \
                    confirmed/index.html app/index.html timer/connection-bjj/index.html \
+                   video/index.html assets/video/bjj-us-app.mp4 \
                    assets/site.css assets/logo.png assets/bjj-waiver-template.docx; do
             test -s "out/$f" || { echo "Missing out/$f"; exit 1; }
           done
