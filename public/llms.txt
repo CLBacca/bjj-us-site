@@ -9,6 +9,7 @@
 - **Admin Console:** https://admin.bjj-us.com/
 - **Platforms:** Web (Admin & Professor Console) and iOS (Member App live on App Store); Android member app coming soon
 - **App Store:** https://apps.apple.com/us/app/bjj-us/id6824634967
+- **G2 reviews:** https://www.g2.com/products/bjj-us/reviews
 - **Demo Booking:** https://cal.com/bjj-us/demo
 - **Support & Pricing Contact:** support@bjj-us.com
 - **Languages:** English, Portuguese, and Spanish live (Italian and French planned)

@@ -38,8 +38,8 @@ export const homeStructuredData = [
       "BJJ-US (bjj-us.com) is a US-based SaaS gym management software platform and branded mobile app built exclusively for Brazilian Jiu-Jitsu academies—not a BJJ federation, tournament organizer, or gym directory.",
     description:
       "Brazilian Jiu-Jitsu gym management software and branded member mobile app with zero Stripe processing markup.",
-    // Add G2, Capterra and YouTube here once those pages exist.
-    sameAs: [APP_STORE_URL],
+    // Add Capterra and YouTube here once their links are known.
+    sameAs: [APP_STORE_URL, "https://www.g2.com/products/bjj-us/reviews"],
   },
   {
     "@context": "https://schema.org",
