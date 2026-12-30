@@ -3,7 +3,7 @@ export const SUPPORT_EMAIL = "support@bjj-us.com"
 export type SendResult = "sent" | "tooMany" | "failed"
 
 // The live page always talks to the live backend; a local copy to a local one.
-function apiBase() {
+export function apiBase() {
   return ["localhost", "127.0.0.1"].includes(window.location.hostname)
     ? "http://127.0.0.1:8001"
     : "https://api.bjj-us.com"

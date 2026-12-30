@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
+import { SiteStats } from '@/components/site-stats';
 import './globals.css';
 
 // All fonts are self-hosted, so a build never depends on Google Fonts.
@@ -76,6 +77,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         className="min-h-screen bg-[#0E0E11] text-zinc-100 antialiased selection:bg-[#E63946]/30 selection:text-white"
       >
         {children}
+        <SiteStats />
       </body>
     </html>
   );

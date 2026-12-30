@@ -5,6 +5,7 @@ import { CheckCircle2, Loader2, Mail } from "lucide-react"
 
 import { HiddenField } from "@/components/hidden-field"
 import { Button } from "@/components/ui/button"
+import { countEvent } from "@/lib/site-stats"
 import { isEmail, sendForm, SUPPORT_EMAIL, type SendResult } from "@/lib/site-form"
 
 // The tips are marketing: they go out only with our postal address in them
@@ -39,7 +40,9 @@ export function WaiverByEmail() {
     }
     setInvalid(false)
     setSending(true)
-    setResult(await sendForm("/public/free-waiver", { email: address, tips, extra }))
+    const answer = await sendForm("/public/free-waiver", { email: address, tips, extra })
+    if (answer === "sent") countEvent("WAIVER_EMAIL")
+    setResult(answer)
     setSending(false)
   }
 

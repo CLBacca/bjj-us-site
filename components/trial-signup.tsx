@@ -7,7 +7,8 @@ import { ArrowRight, Check, CheckCircle2, Copy, Loader2 } from "lucide-react"
 import { APP_STORE_URL } from "@/lib/app-store"
 import { DEMO_URL } from "@/lib/demo"
 import { isEmail, SUPPORT_EMAIL, type SendResult } from "@/lib/site-form"
-import { TRIAL_DAYS } from "@/lib/trial"
+import { type Lang } from "@/lib/i18n"
+import { countEvent } from "@/lib/site-stats"
 import {
   STUDENT_RANGES,
   copyText,
@@ -15,8 +16,10 @@ import {
   sendTrialRequest,
   type TrialRequest,
 } from "@/lib/trial-request"
+import { TRIAL_TEXT } from "@/lib/trial-text"
 
-export function TrialSignup() {
+export function TrialSignup({ lang = "en" }: { lang?: Lang }) {
+  const text = TRIAL_TEXT[lang]
   const [academyName, setAcademyName] = useState("")
   const [ownerName, setOwnerName] = useState("")
   const [email, setEmail] = useState("")
@@ -39,6 +42,7 @@ export function TrialSignup() {
     owner: ownerName.trim(),
     email: email.trim(),
     students,
+    language: lang,
     extra,
   }
 
@@ -58,18 +62,20 @@ export function TrialSignup() {
     setResult(null)
 
     if (!request.academy || !request.owner || !request.email) {
-      setFormError("Please complete your academy name, coach name, and work email.")
+      setFormError(text.missing)
       return
     }
 
     if (!isEmail(request.email)) {
-      setFormError("Please enter a valid work email address.")
+      setFormError(text.badEmail)
       return
     }
 
     setFormError(null)
     setSending(true)
-    setResult(await sendTrialRequest(request))
+    const answer = await sendTrialRequest(request)
+    if (answer === "sent") countEvent("TRIAL")
+    setResult(answer)
     setSending(false)
   }
 
@@ -82,16 +88,16 @@ export function TrialSignup() {
         <div className="flex flex-col justify-between">
           <div>
             <p className="text-sm font-medium text-[#E63946]">
-              {TRIAL_DAYS}-day free trial
+              {text.eyebrow}
             </p>
             <h2 className="font-[family-name:var(--font-display)] mt-3 text-balance text-3xl font-bold tracking-tight text-white">
-              Let&rsquo;s set up your gym
+              {text.title}
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-zinc-300">
-              Send us your gym&rsquo;s name, logo, brand color and the owner&rsquo;s email. We create your gym the same day, the owner adds the schedule and plans, and members join with their invite codes. A member list is optional; we can invite everyone in bulk.
+              {text.intro}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-zinc-300">
-              Prefer to see it first? Book a 30-minute demo.
+              {text.demoFirst}
             </p>
             <a
               href={DEMO_URL}
@@ -99,23 +105,23 @@ export function TrialSignup() {
               rel="noopener noreferrer"
               className="mt-3 inline-flex h-10 items-center rounded-lg border border-white/15 px-5 text-sm font-semibold text-zinc-200 transition-colors hover:border-white/30 hover:text-white"
             >
-              Book a Demo
+              {text.demo}
             </a>
           </div>
 
           <div className="mt-8 space-y-2 border-t border-white/10 pt-6 text-xs text-zinc-400">
             <div>
-              Members always{" "}
+              {text.app[0]}
               <a
                 href={APP_STORE_URL}
                 className="text-zinc-200 underline-offset-4 hover:underline"
               >
-                download the app
-              </a>{" "}
-              for free.
+                {text.app[1]}
+              </a>
+              {text.app[2]}
             </div>
             <div>
-              Pricing or questions?{" "}
+              {text.pricing}{" "}
               <a
                 href={`mailto:${SUPPORT_EMAIL}`}
                 className="text-zinc-200 underline-offset-4 hover:underline"
@@ -136,21 +142,22 @@ export function TrialSignup() {
                   tabIndex={-1}
                   className="font-[family-name:var(--font-display)] text-lg font-bold text-white outline-none"
                 >
-                  Got it. We have your request
+                  {text.doneTitle}
                 </h3>
               </div>
               <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-                We&rsquo;ll write to{" "}
-                <span className="font-medium [overflow-wrap:anywhere] text-white">{request.email}</span>, usually the same day. A confirmation email is on its way; if you don&rsquo;t see it, check your spam folder.
+                {text.done[0]}
+                <span className="font-medium [overflow-wrap:anywhere] text-white">{request.email}</span>
+                {text.done[1]}
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-2.5">
                 <Button asChild size="sm">
                   <a href={DEMO_URL} target="_blank" rel="noopener noreferrer">
-                    Book a Demo
+                    {text.demo}
                   </a>
                 </Button>
                 <Button type="button" variant="outline" size="sm" onClick={() => setResult(null)}>
-                  Wrong email? Change it
+                  {text.change}
                 </Button>
               </div>
             </div>
@@ -163,7 +170,7 @@ export function TrialSignup() {
                     htmlFor="academy-name"
                     className="mb-1.5 block text-xs font-medium text-zinc-300"
                   >
-                    Academy Name
+                    {text.academy}
                   </label>
                   <input
                     id="academy-name"
@@ -172,7 +179,7 @@ export function TrialSignup() {
                     maxLength={120}
                     value={academyName}
                     onChange={(e) => setAcademyName(e.target.value)}
-                    placeholder="Your academy's name"
+                    placeholder={text.academyHint}
                     className="h-10 w-full rounded-lg border border-white/15 bg-[#0E0E11] px-3 text-sm text-white placeholder:text-zinc-500 focus:border-[#E63946] focus:outline-none"
                   />
                 </div>
@@ -181,7 +188,7 @@ export function TrialSignup() {
                     htmlFor="owner-name"
                     className="mb-1.5 block text-xs font-medium text-zinc-300"
                   >
-                    Head Coach / Owner
+                    {text.owner}
                   </label>
                   <input
                     id="owner-name"
@@ -190,7 +197,7 @@ export function TrialSignup() {
                     maxLength={120}
                     value={ownerName}
                     onChange={(e) => setOwnerName(e.target.value)}
-                    placeholder="Your full name"
+                    placeholder={text.ownerHint}
                     className="h-10 w-full rounded-lg border border-white/15 bg-[#0E0E11] px-3 text-sm text-white placeholder:text-zinc-500 focus:border-[#E63946] focus:outline-none"
                   />
                 </div>
@@ -201,7 +208,7 @@ export function TrialSignup() {
                   htmlFor="work-email"
                   className="mb-1.5 block text-xs font-medium text-zinc-300"
                 >
-                  Work Email
+                  {text.email}
                 </label>
                 <input
                   id="work-email"
@@ -210,7 +217,7 @@ export function TrialSignup() {
                   maxLength={254}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="coach@youracademy.com"
+                  placeholder={text.emailHint}
                   className="h-10 w-full rounded-lg border border-white/15 bg-[#0E0E11] px-3 text-sm text-white placeholder:text-zinc-500 focus:border-[#E63946] focus:outline-none"
                 />
               </div>
@@ -220,7 +227,7 @@ export function TrialSignup() {
                   htmlFor="student-count"
                   className="mb-1.5 block text-xs font-medium text-zinc-300"
                 >
-                  Active Students
+                  {text.students}
                 </label>
                 <select
                   id="student-count"
@@ -230,7 +237,7 @@ export function TrialSignup() {
                 >
                   {STUDENT_RANGES.map((range) => (
                     <option key={range} value={range}>
-                      {range}
+                      {range === "141 or more" ? text.orMore : range}
                     </option>
                   ))}
                 </select>
@@ -245,25 +252,23 @@ export function TrialSignup() {
               {(result === "failed" || result === "tooMany") && (
                 <div role="alert" className="rounded-lg border border-amber-500/40 bg-amber-500/5 p-4 text-sm leading-relaxed text-zinc-300">
                   <p>
-                    {result === "tooMany"
-                      ? "We’ve had several requests from your connection. Please email us instead:"
-                      : "We couldn’t send your request. Please try again, or email us instead:"}
+                    {result === "tooMany" ? text.tooMany : text.failed}
                   </p>
                   <div className="mt-3 flex flex-wrap items-center gap-2.5">
                     <Button asChild variant="outline" size="sm">
-                      <a href={mailtoLink(request)}>Open my email app</a>
+                      <a href={mailtoLink(request)}>{text.openEmail}</a>
                     </Button>
                     <Button type="button" variant="outline" size="sm" onClick={copyDetails}>
                       {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
-                      {copied ? "Copied" : "Copy the details"}
+                      {copied ? text.copied : text.copy}
                     </Button>
                   </div>
-                  <p className="mt-3 text-xs text-zinc-400">Send it to {SUPPORT_EMAIL}.</p>
+                  <p className="mt-3 text-xs text-zinc-400">{text.sendTo} {SUPPORT_EMAIL}.</p>
                 </div>
               )}
 
               <Button type="submit" size="lg" className="w-full" disabled={sending}>
-                {sending ? "Sending…" : "Set Up My Gym"}
+                {sending ? text.sending : text.submit}
                 {sending ? (
                   <Loader2 className="ml-2 h-4 w-4 animate-spin" aria-hidden="true" />
                 ) : (
@@ -271,9 +276,9 @@ export function TrialSignup() {
                 )}
               </Button>
               <p className="text-xs text-zinc-400">
-                We use these details only to answer you and set up your gym.{" "}
+                {text.note}{" "}
                 <a href="/privacy/#this-website" className="text-zinc-200 underline-offset-4 hover:underline">
-                  Privacy
+                  {text.privacy}
                 </a>
               </p>
             </form>

@@ -32,6 +32,18 @@ which emails support@bjj-us.com and a confirmation to the gym owner; locally to
 `127.0.0.1:8001`, with `CORS_ALLOW_LOCALHOST=1` on that backend. If it can't
 send, the page offers the visitor's own email app instead.
 
+Languages: the flags at the top right (`components/language-flags.tsx`) go to
+`/pt/`, `/es/` and `/`. The menu, footer and trial form are translated in
+`lib/i18n.ts` and `lib/trial-text.ts`; the feature and legal pages are in
+English only.
+
+Visits are counted by our own backend, without cookies (`lib/site-stats.ts`,
+JJ APP `src/site_stats.py`), and shown on admin.bjj-us.com, in the BJJ-US area.
+A new page shows there as "other" until it's added to `PAGES` in
+`site_stats.py`. Tag links you share with `?utm_source=instagram` (or
+`youtube`, `reddit`, `email`), since many apps don't say where a visit came
+from.
+
 The free waiver by email (`components/waiver-by-email.tsx`) sends to
 `/public/free-waiver` (JJ APP `src/waiver_kit.py`), which emails the Word file
 in `public/assets/` with a checklist. The three follow-up tips are off: they

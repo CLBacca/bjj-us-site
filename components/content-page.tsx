@@ -3,7 +3,9 @@ import { ChevronDown } from "lucide-react"
 
 import { Footer } from "@/components/footer"
 import { Navbar } from "@/components/navbar"
+import { TrialSignup } from "@/components/trial-signup"
 import { DEMO_URL } from "@/lib/demo"
+import { HOME, type Lang } from "@/lib/i18n"
 import { toJsonLd } from "@/lib/structured-data"
 import { TRIAL_DAYS } from "@/lib/trial"
 
@@ -142,6 +144,7 @@ export function ContentPage({
   wide = false,
   children,
   cta,
+  lang = "en",
 }: {
   // The breadcrumb's last item.
   crumb: string
@@ -154,17 +157,21 @@ export function ContentPage({
   wide?: boolean
   children: ReactNode
   cta?: { title?: string; text?: string }
+  // The Portuguese and Spanish pages end with the trial form itself: the home
+  // page's is in English.
+  lang?: Lang
 }) {
   return (
     <div className="min-h-screen bg-[#0E0E11] text-zinc-100">
       {jsonLd?.length ? (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: toJsonLd(jsonLd) }} />
       ) : null}
-      <Navbar />
-      <main className={`mx-auto px-6 pb-24 pt-32 ${wide ? "max-w-5xl" : "max-w-3xl"}`}>
+      <Navbar lang={lang} />
+      <main>
+        <div className={`mx-auto px-6 pb-24 pt-32 ${wide ? "max-w-5xl" : "max-w-3xl"}`}>
         <nav aria-label="Breadcrumb" className="mb-8 text-xs text-zinc-500">
-          <a href="/" className="hover:text-zinc-200">
-            Home
+          <a href={HOME.en} className="hover:text-zinc-200">
+            {lang === "en" ? "Home" : "BJJ-US"}
           </a>
           <span className="mx-2">/</span>
           <span className="text-zinc-300">{crumb}</span>
@@ -184,17 +191,19 @@ export function ContentPage({
 
         {children}
 
-        <TrialCta {...cta} />
+        {lang === "en" ? <TrialCta {...cta} /> : null}
+        </div>
+        {lang === "en" ? null : <TrialSignup lang={lang} />}
       </main>
-      <Footer />
+      <Footer lang={lang} />
     </div>
   )
 }
 
 // A page's questions, under an h2, as on the feature pages.
-export function FaqSection({ title = "Questions", items }: { title?: string; items: FaqItem[] }) {
+export function FaqSection({ title = "Questions", items, id }: { title?: string; items: FaqItem[]; id?: string }) {
   return (
-    <section className="mt-12">
+    <section id={id} className="mt-12 scroll-mt-24">
       <h2 className="mb-6 text-2xl font-bold tracking-tight text-white">{title}</h2>
       <FaqList items={items} />
     </section>
@@ -202,10 +211,16 @@ export function FaqSection({ title = "Questions", items }: { title?: string; ite
 }
 
 // "More about BJJ-US: …" under a feature page.
-export function RelatedLinks({ links }: { links: { href: string; label: string }[] }) {
+export function RelatedLinks({
+  links,
+  label = "More about BJJ-US:",
+}: {
+  links: { href: string; label: string }[]
+  label?: string
+}) {
   return (
     <p className="mt-10 text-sm text-zinc-400">
-      More about BJJ-US:{" "}
+      {label}{" "}
       {links.map(({ href, label }, i) => (
         <span key={href}>
           {i ? " · " : ""}

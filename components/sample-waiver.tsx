@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { Check, Copy, Download } from "lucide-react"
 
+import { countEvent } from "@/lib/site-stats"
 import { WaiverByEmail } from "@/components/waiver-by-email"
 import {
   GUARDIAN_LINES,
@@ -48,6 +49,7 @@ export function SampleWaiver() {
     try {
       await navigator.clipboard.writeText(waiverAsText())
       setStatus("copied")
+      countEvent("WAIVER_COPY")
     } catch {
       setStatus("failed")
     }

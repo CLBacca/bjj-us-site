@@ -1,3 +1,4 @@
+import type { Lang } from "@/lib/i18n"
 import { sendForm, SUPPORT_EMAIL } from "@/lib/site-form"
 import { TRIAL_DAYS } from "@/lib/trial"
 
@@ -11,6 +12,8 @@ export type TrialRequest = {
   owner: string
   email: string
   students: string
+  // The page's language: our reply and the confirmation are in it.
+  language: Lang
   // The hidden field: empty for people, filled in by simple bots.
   extra: string
 }

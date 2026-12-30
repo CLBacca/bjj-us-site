@@ -1,6 +1,7 @@
 import Image from "next/image"
 import logo from "@/public/assets/logo.svg"
 import { APP_STORE_URL } from "@/lib/app-store"
+import { FOOTER, HOME, NAV, type Lang } from "@/lib/i18n"
 
 // Links every public page: the Next content pages (features, families,
 // compare, support) and the static legal pages in public/.
@@ -15,31 +16,24 @@ const FEATURE_LINKS = [
   { href: "/compare/", label: "Compare" },
 ]
 
-const HELP_LINKS = [
-  { href: "/support/", label: "Support" },
-  { href: "/privacy/", label: "Privacy" },
-  { href: "/terms/", label: "Terms" },
-  { href: "/pt/", label: "Português" },
-  { href: "/es/", label: "Español" },
-]
-
 const linkClass = "transition-colors hover:text-white"
 
-export function Footer() {
+export function Footer({ lang = "en" }: { lang?: Lang }) {
+  const text = FOOTER[lang]
   return (
     <footer className="border-t border-white/10 bg-[#0E0E11]">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <a
-            href="/"
-            aria-label="BJJ-US home"
+            href={HOME[lang]}
+            aria-label={NAV[lang].home}
             className="flex items-center gap-2 font-[family-name:var(--font-display)] text-base font-bold uppercase tracking-wide text-white"
           >
             <Image src={logo} alt="" width={28} height={28} />
             BJJ-US
           </a>
           <p className="mt-2 text-xs text-zinc-500">
-            bjj-us.com · Built for US Brazilian Jiu-Jitsu academies · US-hosted data
+            bjj-us.com · {text.tagline}
           </p>
           <a
             href="mailto:support@bjj-us.com"
@@ -51,13 +45,13 @@ export function Footer() {
             href={APP_STORE_URL}
             className="mt-4 flex w-fit items-center rounded-md border border-white/15 px-3 py-2 text-xs font-medium text-zinc-200 transition-colors hover:border-white/30 hover:text-white"
           >
-            Download on the App Store
+            {text.appStore}
           </a>
           <p className="mt-4 text-xs text-zinc-500">&copy; 2026 BJJ-US</p>
         </div>
 
-        <nav aria-label="Features" className="text-xs text-zinc-400">
-          <p className="mb-3 font-semibold text-zinc-200">Features</p>
+        <nav aria-label={text.features} className="text-xs text-zinc-400">
+          <p className="mb-3 font-semibold text-zinc-200">{text.features}</p>
           <ul className="space-y-2.5">
             {FEATURE_LINKS.map(({ href, label }) => (
               <li key={href}>
@@ -69,10 +63,10 @@ export function Footer() {
           </ul>
         </nav>
 
-        <nav aria-label="Help and legal" className="text-xs text-zinc-400">
-          <p className="mb-3 font-semibold text-zinc-200">Help</p>
+        <nav aria-label={text.help} className="text-xs text-zinc-400">
+          <p className="mb-3 font-semibold text-zinc-200">{text.help}</p>
           <ul className="space-y-2.5">
-            {HELP_LINKS.map(({ href, label }) => (
+            {text.helpLinks.map(({ href, label }) => (
               <li key={href}>
                 <a href={href} className={linkClass}>
                   {label}

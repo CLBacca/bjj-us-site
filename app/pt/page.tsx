@@ -9,7 +9,6 @@ import {
   RelatedLinks,
   type FaqItem,
 } from "@/components/content-page"
-import { TRIAL_DAYS } from "@/lib/trial"
 
 const PATH = "pt/"
 const TITLE = "App e Software para Academia de Jiu-Jitsu nos EUA | BJJ-US"
@@ -82,7 +81,7 @@ const webPagePt = {
   url: `https://bjj-us.com/${PATH}`,
   description: DESCRIPTION,
   inLanguage: "pt",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-30",
   isPartOf: { "@id": "https://bjj-us.com/#website" },
   publisher: { "@id": "https://bjj-us.com/#org" },
 }
@@ -91,6 +90,7 @@ export default function PortuguesePage() {
   return (
     <div lang="pt">
       <ContentPage
+        lang="pt"
         crumb="Português"
         eyebrow="Para academias de Jiu-Jitsu nos EUA"
         title="O app da sua academia de Jiu-Jitsu no bolso"
@@ -100,13 +100,9 @@ export default function PortuguesePage() {
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Português", PATH), webPagePt, faqJsonLd(FAQS)]}
-        cta={{
-          title: "Vamos configurar sua academia hoje mesmo",
-          text: `Toda academia começa com ${TRIAL_DAYS} dias grátis. Alunos sempre baixam o aplicativo gratuitamente. Agende uma demonstração ou envie os dados da sua escola.`,
-        }}
       >
         <div className={prose}>
-          <h2>Feito no tatame, pensado para professores brasileiros nos EUA</h2>
+          <h2 id="recursos" className="scroll-mt-24">Feito no tatame, pensado para professores brasileiros nos EUA</h2>
           <p>
             Sistemas genéricos de academia forçam escolas de Jiu-Jitsu em planilhas e modelos de musculação ou cross-training. O BJJ-US nasceu dentro de uma academia ativa nos Estados Unidos para resolver o dia a dia real de donos de academia, professores, pais e alunos.
           </p>
@@ -140,12 +136,11 @@ export default function PortuguesePage() {
           </p>
         </div>
 
-        <FaqSection title="Perguntas frequentes" items={FAQS} />
+        <FaqSection id="perguntas" title="Perguntas frequentes" items={FAQS} />
 
         <RelatedLinks
+          label="Mais sobre o BJJ-US (em inglês):"
           links={[
-            { href: "/", label: "English" },
-            { href: "/es/", label: "Español" },
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
             { href: "/bjj-gym-billing/", label: "0.0% Stripe markup" },
             { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
