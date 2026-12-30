@@ -1,37 +1,50 @@
 "use client"
 
-import { useState, type FormEvent } from "react"
+import { useEffect, useRef, useState, type FormEvent } from "react"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Check, CheckCircle2, Copy } from "lucide-react"
+import { ArrowRight, Check, CheckCircle2, Copy, Loader2 } from "lucide-react"
 import { APP_STORE_URL } from "@/lib/app-store"
 import { DEMO_URL } from "@/lib/demo"
 import { TRIAL_DAYS } from "@/lib/trial"
-
-const SUPPORT_EMAIL = "support@bjj-us.com"
-
-// The gym's size, so we know what to set up. The site shows no prices.
-const STUDENT_RANGES = ["1–60", "61–140", "141 or more"] as const
+import {
+  STUDENT_RANGES,
+  SUPPORT_EMAIL,
+  copyText,
+  mailtoLink,
+  sendTrialRequest,
+  type SendResult,
+  type TrialRequest,
+} from "@/lib/trial-request"
 
 export function TrialSignup() {
   const [academyName, setAcademyName] = useState("")
   const [ownerName, setOwnerName] = useState("")
   const [email, setEmail] = useState("")
   const [students, setStudents] = useState<string>(STUDENT_RANGES[0])
+  const [extra, setExtra] = useState("")
   const [formError, setFormError] = useState<string | null>(null)
-  const [submitted, setSubmitted] = useState(false)
+  const [sending, setSending] = useState(false)
+  const [result, setResult] = useState<SendResult | null>(null)
   const [copied, setCopied] = useState(false)
+  const doneHeading = useRef<HTMLHeadingElement>(null)
 
-  const buildEmailBody = () =>
-    [
-      `Academy: ${academyName.trim()}`,
-      `Head coach / owner: ${ownerName.trim()}`,
-      `Email: ${email.trim()}`,
-      `Active students: ${students}`,
-    ].join("\n")
+  // The form is replaced by the "Got it" message: move there, so keyboard and
+  // screen reader users aren't left on a button that's gone.
+  useEffect(() => {
+    if (result === "sent") doneHeading.current?.focus()
+  }, [result])
+
+  const request: TrialRequest = {
+    academy: academyName.trim(),
+    owner: ownerName.trim(),
+    email: email.trim(),
+    students,
+    extra,
+  }
 
   const copyDetails = async () => {
     try {
-      await navigator.clipboard.writeText(`To: ${SUPPORT_EMAIL}\nSubject: Set up my gym\n\n${buildEmailBody()}`)
+      await navigator.clipboard.writeText(copyText(request))
       setCopied(true)
       window.setTimeout(() => setCopied(false), 2500)
     } catch {
@@ -39,33 +52,26 @@ export function TrialSignup() {
     }
   }
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    const trimmedAcademy = academyName.trim()
-    const trimmedOwner = ownerName.trim()
-    const trimmedEmail = email.trim()
+    if (sending) return
+    setResult(null)
 
-    if (!trimmedAcademy || !trimmedOwner || !trimmedEmail) {
+    if (!request.academy || !request.owner || !request.email) {
       setFormError("Please complete your academy name, coach name, and work email.")
       return
     }
 
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
-    if (!emailRegex.test(trimmedEmail)) {
+    const emailRegex = /^[^\s@,;:<>()"\\]+@[^\s@,;:<>()"\\]+\.[^\s@,;:<>()"\\]+$/
+    if (!emailRegex.test(request.email)) {
       setFormError("Please enter a valid work email address.")
       return
     }
 
-    // The site is static, so the request goes out as an email from the
-    // visitor's own mail app, with a one-click copy fallback for webmail users.
-    const body = buildEmailBody()
-    window.location.href =
-      `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Set up my gym")}` +
-      `&body=${encodeURIComponent(body)}`
-
     setFormError(null)
-    setCopied(false)
-    setSubmitted(true)
+    setSending(true)
+    setResult(await sendTrialRequest(request))
+    setSending(false)
   }
 
   return (
@@ -122,64 +128,47 @@ export function TrialSignup() {
         </div>
 
         <div>
-          {submitted ? (
+          {result === "sent" ? (
             <div className="flex h-full flex-col justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/5 p-7">
               <div className="flex items-center gap-2.5 text-emerald-400">
                 <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
-                <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-white">
-                  One step left: send the email
+                <h3
+                  ref={doneHeading}
+                  tabIndex={-1}
+                  className="font-[family-name:var(--font-display)] text-lg font-bold text-white outline-none"
+                >
+                  Got it. We have your request
                 </h3>
               </div>
               <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-                Your email app should have opened a message to{" "}
-                <span className="font-medium text-white">{SUPPORT_EMAIL}</span>{" "}
-                with your details. Using Gmail or Outlook in your browser? Copy your details below or book a live demo directly.
+                We&rsquo;ll write to{" "}
+                <span className="font-medium break-all text-white">{request.email}</span>, usually the same day. A confirmation email is on its way; if you don&rsquo;t see it, check your spam folder.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-2.5">
-                <Button
-                  type="button"
-                  size="sm"
-                  onClick={copyDetails}
-                  className="bg-[#E63946] text-white hover:bg-[#B42332]"
-                >
-                  {copied ? (
-                    <>
-                      <Check className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
-                      Copied for webmail
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
-                      Copy details
-                    </>
-                  )}
+                <Button asChild size="sm">
+                  <a href={DEMO_URL} target="_blank" rel="noopener noreferrer">
+                    Book a Demo
+                  </a>
                 </Button>
-                <a
-                  href={DEMO_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex h-8 items-center rounded-lg border border-white/15 px-3 text-xs font-semibold text-zinc-200 transition-colors hover:border-white/30 hover:text-white"
-                >
-                  Book a Demo Instead
-                </a>
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  onClick={() => {
-                    setSubmitted(false)
-                    setCopied(false)
-                    setAcademyName("")
-                    setOwnerName("")
-                    setEmail("")
-                  }}
-                >
-                  Start Over
+                <Button type="button" variant="outline" size="sm" onClick={() => setResult(null)}>
+                  Wrong email? Change it
                 </Button>
               </div>
             </div>
           ) : (
             <form onSubmit={handleSubmit} noValidate className="space-y-4">
+              {/* Off screen, skipped by keyboards and screen readers: only bots fill it in. */}
+              <div className="absolute -left-[9999px]" aria-hidden="true">
+                <label htmlFor="trial-extra">Leave this empty</label>
+                <input
+                  id="trial-extra"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={extra}
+                  onChange={(e) => setExtra(e.target.value)}
+                />
+              </div>
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
                   <label
@@ -191,6 +180,8 @@ export function TrialSignup() {
                   <input
                     id="academy-name"
                     type="text"
+                    autoComplete="organization"
+                    maxLength={120}
                     value={academyName}
                     onChange={(e) => setAcademyName(e.target.value)}
                     placeholder="Your academy's name"
@@ -207,6 +198,8 @@ export function TrialSignup() {
                   <input
                     id="owner-name"
                     type="text"
+                    autoComplete="name"
+                    maxLength={120}
                     value={ownerName}
                     onChange={(e) => setOwnerName(e.target.value)}
                     placeholder="Your full name"
@@ -225,6 +218,8 @@ export function TrialSignup() {
                 <input
                   id="work-email"
                   type="email"
+                  autoComplete="email"
+                  maxLength={254}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="coach@youracademy.com"
@@ -259,10 +254,40 @@ export function TrialSignup() {
                 </p>
               )}
 
-              <Button type="submit" size="lg" className="w-full">
-                Set Up My Gym
-                <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+              {(result === "failed" || result === "tooMany") && (
+                <div role="alert" className="rounded-lg border border-amber-500/40 bg-amber-500/5 p-4 text-sm leading-relaxed text-zinc-300">
+                  <p>
+                    {result === "tooMany"
+                      ? "We’ve had several requests from your connection. Please email us instead:"
+                      : "We couldn’t send your request. Please try again, or email us instead:"}
+                  </p>
+                  <div className="mt-3 flex flex-wrap items-center gap-2.5">
+                    <Button asChild variant="outline" size="sm">
+                      <a href={mailtoLink(request)}>Open my email app</a>
+                    </Button>
+                    <Button type="button" variant="outline" size="sm" onClick={copyDetails}>
+                      {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
+                      {copied ? "Copied" : "Copy the details"}
+                    </Button>
+                  </div>
+                  <p className="mt-3 text-xs text-zinc-400">Send it to {SUPPORT_EMAIL}.</p>
+                </div>
+              )}
+
+              <Button type="submit" size="lg" className="w-full" disabled={sending}>
+                {sending ? "Sending…" : "Set Up My Gym"}
+                {sending ? (
+                  <Loader2 className="ml-2 h-4 w-4 animate-spin" aria-hidden="true" />
+                ) : (
+                  <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                )}
               </Button>
+              <p className="text-xs text-zinc-400">
+                We use these details only to answer you and set up your gym.{" "}
+                <a href="/privacy/#this-website" className="text-zinc-200 underline-offset-4 hover:underline">
+                  Privacy
+                </a>
+              </p>
             </form>
           )}
         </div>

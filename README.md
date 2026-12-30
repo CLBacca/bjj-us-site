@@ -26,6 +26,12 @@ npx serve out    # preview the export exactly as Pages serves it
 The home page's FAQ lives in `lib/faq.ts`; the visible FAQ and the FAQPage
 structured data are both built from that list. The trial length is in `lib/trial.ts`.
 
+The "Set up my gym" form (`components/trial-signup.tsx`, `lib/trial-request.ts`)
+sends to `api.bjj-us.com/public/trial-request` (JJ APP `src/trial_request.py`),
+which emails support@bjj-us.com and a confirmation to the gym owner; locally to
+`127.0.0.1:8001`, with `CORS_ALLOW_LOCALHOST=1` on that backend. If it can't
+send, the page offers the visitor's own email app instead.
+
 | Path | Page |
 | --- | --- |
 | `/` | Home (Next.js: `app/page.tsx`) |
