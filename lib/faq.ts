@@ -24,6 +24,11 @@ export const FAQ: FaqItem[] = [
       "Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe payments without generic fitness clutter.",
   },
   {
+    question: "What is BJJ academy software?",
+    answer:
+      "BJJ academy software, sometimes called a BJJ gym management system, is software built around how a jiu-jitsu gym runs: the class schedule, check-ins, belts and stripes, waivers, families and payments. BJJ-US is BJJ gym software for US academies: members use a free app with your gym's name, logo and colors, and owners and professors run the academy from an admin website, with confirmed check-ins, IBJJF-aligned belt and stripe tracking for adults and kids, digital waivers, and zero-markup card payments for gear, private lessons and events.",
+  },
+  {
     question: "How much does BJJ-US cost?",
     answer: priceAnswer,
   },

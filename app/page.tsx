@@ -9,9 +9,9 @@ import { TrialSignup } from "@/components/trial-signup"
 import { Footer } from "@/components/footer"
 import { homeStructuredData, toJsonLd } from "@/lib/structured-data"
 
-const HOME_TITLE = "BJJ-US | Jiu-Jitsu Academy App & Gym Management Software"
+const HOME_TITLE = "BJJ Gym Software & Member App for Jiu-Jitsu Academies | BJJ-US"
 const HOME_DESCRIPTION =
-  "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place."
+  "BJJ gym software and member app for US jiu-jitsu academies: confirmed check-ins, IBJJF belt tracking, waivers, technique videos and your gym's own logo."
 
 export const metadata: Metadata = {
   title: HOME_TITLE,

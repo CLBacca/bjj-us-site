@@ -96,7 +96,7 @@ export const Component = ({ onStartTrial, onExploreSandbox }: ShaderHeroProps) =
         {/* Rendered visible in static HTML (no opacity:0 on SSR) for fast LCP,
             crawlers, and screen readers. */}
         <h1 className="max-w-4xl text-balance text-5xl font-extrabold tracking-tight text-white drop-shadow-lg sm:text-6xl md:text-7xl">
-          The Jiu-Jitsu Academy App Built for Real Mats
+          The BJJ Gym Software Built for Real Mats
         </h1>
 
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-200 sm:text-lg md:text-xl">

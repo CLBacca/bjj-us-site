@@ -27,11 +27,11 @@ const jetbrainsMono = localFont({
 });
 
 const description =
-  "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place.";
+  "BJJ gym software and member app for US jiu-jitsu academies: confirmed check-ins, IBJJF belt tracking, waivers, technique videos and your gym's own logo.";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://bjj-us.com'),
-  title: 'BJJ-US | Jiu-Jitsu Academy App & Gym Management Software',
+  title: 'BJJ Gym Software & Member App for Jiu-Jitsu Academies | BJJ-US',
   description,
   alternates: { canonical: '/' },
   openGraph: {
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     siteName: 'BJJ-US',
     url: '/',
-    title: 'BJJ-US | Jiu-Jitsu Academy App & Gym Management Software',
+    title: 'BJJ Gym Software & Member App for Jiu-Jitsu Academies | BJJ-US',
     description,
   },
   twitter: {
