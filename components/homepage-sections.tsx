@@ -7,7 +7,7 @@ const CHALLENGES = [
     problem:
       "Academy owners juggle separate tools for shop sales, attendance kiosks, paper waivers, and technique video links.",
     solution:
-      "BJJ-US puts check-ins, schedules, belt tracking, waivers, shop and event payments, and your lesson library in one branded app.",
+      "BJJ-US puts check-ins, schedules, belt tracking, waivers, automatic dues, shop and event payments, and your lesson library in one branded app.",
     impact:
       "Less front-desk admin and one clean experience for owners, professors, parents, and students.",
   },
@@ -60,7 +60,7 @@ const CAPABILITY_ROWS = [
   {
     area: "Payments & shop",
     detail:
-      "Card payments for pro-shop gear, private lessons, and paid seminars go to your gym's own Stripe account with 0.0% platform markup. Membership plans and status are tracked for every member.",
+      "Card payments for pro-shop gear, private lessons, and paid seminars go to your gym's own Stripe account with 0.0% platform markup. Members' dues are charged automatically to the card or bank account each payer agrees to.",
   },
   {
     area: "Waivers & families",
@@ -164,7 +164,7 @@ export function SpecMatrixAndBridge() {
           Everything BJJ-US includes out of the box
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-          Every academy gets the full BJJ-specific platform—branded member app, confirmed attendance, belt tracking, training tools, digital waivers, and zero-markup card payments.
+          Every academy gets the full BJJ-specific platform—branded member app, confirmed attendance, belt tracking, training tools, digital waivers, automatic dues, and zero-markup shop and event payments.
         </p>
       </div>
 

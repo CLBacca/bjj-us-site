@@ -40,7 +40,7 @@ jobs:
                    terms/index.html privacy/index.html privacy/app/index.html \
                    support/index.html families/index.html compare/index.html waiver/index.html pay/index.html \
                    bjj-attendance-app/index.html bjj-belt-tracking/index.html \
-                   bjj-gym-billing/index.html bjj-gym-waivers/index.html \
+                   bjj-gym-billing/index.html bjj-gym-waivers/index.html bjj-membership-dues/index.html \
                    bjj-round-timer/index.html branded-gym-app/index.html \
                    pt/index.html es/index.html \
                    confirmed/index.html app/index.html timer/connection-bjj/index.html \
@@ -78,6 +78,7 @@ jobs:
                 "https://bjj-us.com/bjj-attendance-app/",
                 "https://bjj-us.com/bjj-belt-tracking/",
                 "https://bjj-us.com/bjj-gym-billing/",
+                "https://bjj-us.com/bjj-membership-dues/",
                 "https://bjj-us.com/bjj-gym-waivers/",
                 "https://bjj-us.com/bjj-round-timer/",
                 "https://bjj-us.com/branded-gym-app/",

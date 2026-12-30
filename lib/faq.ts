@@ -16,12 +16,12 @@ export const FAQ: FaqItem[] = [
   {
     question: "What is BJJ-US?",
     answer:
-      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup Stripe payments.",
+      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, automatic membership dues, and zero-markup shop, lesson and event payments.",
   },
   {
     question: "Who is BJJ-US best for?",
     answer:
-      "Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup Stripe payments without generic fitness clutter.",
+      "Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and zero-markup shop and event payments without generic fitness clutter.",
   },
   {
     question: "What is BJJ academy software?",
@@ -36,6 +36,11 @@ export const FAQ: FaqItem[] = [
     question: "Does BJJ-US charge a markup on Stripe payments?",
     answer:
       "No. Card payments go to your gym's own Stripe account with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars or events. You pay only Stripe's standard processing fees.",
+  },
+  {
+    question: "Can BJJ-US collect members' monthly dues?",
+    answer:
+      "Yes. Ask members from the admin website. Each payer agrees to the amount, how often and the first date on their own page and adds a card or bank account, and Stripe charges them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues.",
   },
   {
     question: "Does my gym get its own branded app?",

@@ -18,7 +18,7 @@ import { TRIAL_DAYS } from "@/lib/trial"
 // category as a whole. No BJJ-US prices.
 
 const DESCRIPTION =
-  "BJJ-US vs. general gym software: IBJJF belt tracking, confirmed check-ins, an app with your gym's name and logo, and 0.0% markup on Stripe payments."
+  "BJJ-US vs. general gym software: IBJJF belt tracking, confirmed check-ins, an app with your gym's name and logo, and 0.0% markup on shop and event payments."
 
 export const metadata: Metadata = pageMetadata({
   path: "compare/",
@@ -114,7 +114,7 @@ export default function ComparePage() {
       title="BJJ-US vs. general gym software"
       intro={
         <p>
-          Most gym software is built for every kind of gym, from yoga studios to fitness centers. BJJ-US is built only for Brazilian jiu-jitsu academies: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym&rsquo;s name and logo, and Stripe payments with 0.0% platform markup.
+          Most gym software is built for every kind of gym, from yoga studios to fitness centers. BJJ-US is built only for Brazilian jiu-jitsu academies: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym&rsquo;s name and logo, and shop, lesson and event payments with 0.0% platform markup.
         </p>
       }
       jsonLd={structuredData}

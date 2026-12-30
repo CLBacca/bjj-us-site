@@ -13,7 +13,7 @@ import {
 const PATH = "pt/"
 const TITLE = "App e Software para Academia de Jiu-Jitsu nos EUA | BJJ-US"
 const DESCRIPTION =
-  "App com a marca da sua academia de Jiu-Jitsu nos EUA: check-in confirmado, faixas e graus IBJJF, vídeos de técnicas e 0,0% de taxa extra no Stripe."
+  "App com a marca da sua academia de Jiu-Jitsu nos EUA: check-in confirmado, faixas e graus IBJJF, vídeos de técnicas e 0,0% de taxa extra na loja e em eventos."
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -50,7 +50,7 @@ const FAQS: FaqItem[] = [
   {
     question: "O que é o BJJ-US?",
     answer:
-      "BJJ-US é a plataforma e o aplicativo com a marca da sua academia feito exclusivamente para escolas de Brazilian Jiu-Jitsu nos Estados Unidos: horários, check-in confirmado, progresso de faixas e graus, biblioteca de vídeos, termos digitais e pagamentos via Stripe com 0,0% de taxa da plataforma.",
+      "BJJ-US é a plataforma e o aplicativo com a marca da sua academia feito exclusivamente para escolas de Brazilian Jiu-Jitsu nos Estados Unidos: horários, check-in confirmado, progresso de faixas e graus, biblioteca de vídeos, termos digitais, mensalidades automáticas e pagamentos da loja, das aulas particulares e dos eventos via Stripe com 0,0% de taxa da plataforma.",
   },
   {
     question: "O aplicativo funciona em português, inglês e espanhol?",
@@ -96,7 +96,7 @@ export default function PortuguesePage() {
         title="O app da sua academia de Jiu-Jitsu no bolso"
         intro={
           <p>
-            O <strong>BJJ-US</strong> foi feito exclusivamente para academias de Brazilian Jiu-Jitsu nos Estados Unidos: aulas, check-ins confirmados, evolução de faixas e graus, vídeos de técnicas, termos digitais e pagamentos no Stripe com <strong>0,0% de taxa extra</strong>—tudo com o nome, o logo e as cores da sua escola.
+            O <strong>BJJ-US</strong> foi feito exclusivamente para academias de Brazilian Jiu-Jitsu nos Estados Unidos: aulas, check-ins confirmados, evolução de faixas e graus, vídeos de técnicas, termos digitais, mensalidades automáticas e pagamentos da loja e dos eventos com <strong>0,0% de taxa extra</strong>—tudo com o nome, o logo e as cores da sua escola.
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Português", PATH), webPagePt, faqJsonLd(FAQS)]}
@@ -123,7 +123,10 @@ export default function PortuguesePage() {
               <strong>Vídeos de técnicas, foco semanal e cronômetro:</strong> biblioteca de aulas dos professores, foco da semana por turma (Gi, No-Gi, Feminino, Kids Gi, Kids No-Gi), glossário próprio da academia e cronômetro de rounds sem feed social nem anúncios.
             </li>
             <li>
-              <strong>0,0% de taxa extra no Stripe:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, sem repassar porcentagem para o software.
+              <strong>0,0% de taxa extra na loja, nas aulas e nos eventos:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, sem repassar porcentagem para o software.
+            </li>
+            <li>
+              <strong>Mensalidades automáticas:</strong> cada aluno ou responsável aprova o valor, a frequência e a primeira data na própria página e cadastra um cartão ou conta bancária; o Stripe cobra na data certa, direto na conta Stripe da academia. As 10 primeiras academias, nossos membros fundadores, têm 0,0% de taxa do BJJ-US nas mensalidades.
             </li>
             <li>
               <strong>Termos digitais (waivers) e contas de família:</strong> alunos experimentais assinam o termo online antes da primeira aula, e pais gerenciam filhos menores de 16 anos em um único login.
@@ -142,7 +145,8 @@ export default function PortuguesePage() {
           label="Mais sobre o BJJ-US (em inglês):"
           links={[
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
-            { href: "/bjj-gym-billing/", label: "0.0% Stripe markup" },
+            { href: "/bjj-gym-billing/", label: "Shop & event payments" },
+            { href: "/bjj-membership-dues/", label: "Membership dues" },
             { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
             { href: "/compare/", label: "Compare" },
           ]}

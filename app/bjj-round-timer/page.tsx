@@ -98,7 +98,7 @@ export default function RoundTimerPage() {
       ]}
       cta={{
         title: "Want this timer inside your gym's own branded app?",
-        text: "BJJ-US puts the round timer, class schedules, confirmed check-ins, IBJJF-aligned belt tracking, technique videos, and zero-markup Stripe payments in one app branded for your academy.",
+        text: "BJJ-US puts the round timer, class schedules, confirmed check-ins, IBJJF-aligned belt tracking, technique videos, and zero-markup shop and event payments in one app branded for your academy.",
       }}
     >
       <BjjRoundTimer />

@@ -41,9 +41,9 @@ const FAQS: FaqItem[] = [
       "Pro-shop items such as gis, rashguards, and belts, private and semi-private lessons, and paid events including seminars, camps, and in-house competitions—all with 0.0% platform surcharge.",
   },
   {
-    question: "Does BJJ-US charge my members' monthly dues?",
+    question: "Can BJJ-US collect my members' monthly dues?",
     answer:
-      "No. Your gym keeps collecting dues the way it does today. BJJ-US tracks each member's plan and membership status next to their attendance and belt progress.",
+      "Yes. Dues are charged automatically: each payer agrees on their own page and pays by card or bank account into your gym's own Stripe account. Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues too.",
   },
   {
     question: "How do parents pay for kids' events or gear?",
@@ -74,7 +74,7 @@ export default function BillingPage() {
           name: "Zero-Markup Stripe Payments for Your BJJ Gym",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2026-12-30",
         }),
         faqJsonLd(FAQS),
       ]}
@@ -114,9 +114,9 @@ export default function BillingPage() {
           </li>
         </ul>
 
-        <h2>Monthly dues stay the way you run them</h2>
+        <h2>Members&rsquo; dues, charged automatically</h2>
         <p>
-          BJJ-US does not charge your members&rsquo; monthly dues. Your gym keeps collecting them the way it does today, and you record each member&rsquo;s plan and status on <code>admin.bjj-us.com</code>, next to their attendance and belt progress.
+          BJJ-US also charges your members&rsquo; dues on schedule. Each payer agrees to the amount, how often and the first date on their own page, and pays by card or bank account into your gym&rsquo;s own Stripe account. Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues work</a>.
         </p>
 
         <h2>Built for transparent BJJ academy operations</h2>
@@ -129,6 +129,7 @@ export default function BillingPage() {
 
       <RelatedLinks
         links={[
+          { href: "/bjj-membership-dues/", label: "Membership dues" },
           { href: "/bjj-attendance-app/", label: "Attendance" },
           { href: "/bjj-belt-tracking/", label: "Belt tracking" },
           { href: "/bjj-gym-waivers/", label: "Waivers" },
