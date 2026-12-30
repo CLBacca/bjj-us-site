@@ -29,7 +29,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Is the BJJ waiver template free?",
     answer:
-      "Yes. Copy the text or download the Word file, with no account needed. Replace the blanks with your gym's legal name, address and state. It's a sample, not legal advice, so have it reviewed by a lawyer in your state before anyone signs it.",
+      "Yes. Copy the text or download the Word file, with no account needed, or have it emailed to you with a setup checklist. Replace the blanks with your gym's legal name, address and state. It's a sample, not legal advice, so have it reviewed by a lawyer in your state before anyone signs it.",
   },
   {
     question: "What should a BJJ waiver include?",
@@ -83,7 +83,7 @@ export default function WaiversPage() {
           name: "Free BJJ Waiver Template & Online Waivers for Gyms",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2026-12-30",
         }),
         faqJsonLd(FAQS),
       ]}

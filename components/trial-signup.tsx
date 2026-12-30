@@ -1,18 +1,18 @@
 "use client"
 
 import { useEffect, useRef, useState, type FormEvent } from "react"
+import { HiddenField } from "@/components/hidden-field"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Check, CheckCircle2, Copy, Loader2 } from "lucide-react"
 import { APP_STORE_URL } from "@/lib/app-store"
 import { DEMO_URL } from "@/lib/demo"
+import { isEmail, SUPPORT_EMAIL, type SendResult } from "@/lib/site-form"
 import { TRIAL_DAYS } from "@/lib/trial"
 import {
   STUDENT_RANGES,
-  SUPPORT_EMAIL,
   copyText,
   mailtoLink,
   sendTrialRequest,
-  type SendResult,
   type TrialRequest,
 } from "@/lib/trial-request"
 
@@ -62,8 +62,7 @@ export function TrialSignup() {
       return
     }
 
-    const emailRegex = /^[^\s@,;:<>()"\\]+@[^\s@,;:<>()"\\]+\.[^\s@,;:<>()"\\]+$/
-    if (!emailRegex.test(request.email)) {
+    if (!isEmail(request.email)) {
       setFormError("Please enter a valid work email address.")
       return
     }
@@ -142,7 +141,7 @@ export function TrialSignup() {
               </div>
               <p className="mt-3 text-sm leading-relaxed text-zinc-300">
                 We&rsquo;ll write to{" "}
-                <span className="font-medium break-all text-white">{request.email}</span>, usually the same day. A confirmation email is on its way; if you don&rsquo;t see it, check your spam folder.
+                <span className="font-medium [overflow-wrap:anywhere] text-white">{request.email}</span>, usually the same day. A confirmation email is on its way; if you don&rsquo;t see it, check your spam folder.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-2.5">
                 <Button asChild size="sm">
@@ -157,18 +156,7 @@ export function TrialSignup() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} noValidate className="space-y-4">
-              {/* Off screen, skipped by keyboards and screen readers: only bots fill it in. */}
-              <div className="absolute -left-[9999px]" aria-hidden="true">
-                <label htmlFor="trial-extra">Leave this empty</label>
-                <input
-                  id="trial-extra"
-                  type="text"
-                  tabIndex={-1}
-                  autoComplete="off"
-                  value={extra}
-                  onChange={(e) => setExtra(e.target.value)}
-                />
-              </div>
+              <HiddenField id="trial-extra" value={extra} onChange={setExtra} />
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
                   <label

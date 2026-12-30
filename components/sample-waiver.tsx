@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { Check, Copy, Download } from "lucide-react"
 
+import { WaiverByEmail } from "@/components/waiver-by-email"
 import {
   GUARDIAN_LINES,
   HEALTH_DECLARATION,
@@ -79,6 +80,8 @@ export function SampleWaiver() {
           {status === "failed" ? "Couldn’t copy. Use the Word file instead." : ""}
         </span>
       </div>
+
+      <WaiverByEmail />
 
       <div
         role="region"

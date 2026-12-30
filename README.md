@@ -32,6 +32,13 @@ which emails support@bjj-us.com and a confirmation to the gym owner; locally to
 `127.0.0.1:8001`, with `CORS_ALLOW_LOCALHOST=1` on that backend. If it can't
 send, the page offers the visitor's own email app instead.
 
+The free waiver by email (`components/waiver-by-email.tsx`) sends to
+`/public/free-waiver` (JJ APP `src/waiver_kit.py`), which emails the Word file
+in `public/assets/` with a checklist. The three follow-up tips are off: they
+need our postal address (`MARKETING_ADDRESS` on the backend, with a Resend key
+that may cancel emails), then `NEXT_PUBLIC_WAIVER_TIPS: "1"` for the build in
+`deploy.yml`.
+
 | Path | Page |
 | --- | --- |
 | `/` | Home (Next.js: `app/page.tsx`) |
