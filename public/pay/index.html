@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership payments — BJJ-US</title>
+  <!-- Every link is one person's own (&t=…): not for search, and never sent on
+       to another site in a Referer header. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <style>
+    /* The gym's page, in the gym's color (--accent), like the waiver's. */
+    @font-face { font-family: 'Oswald'; font-weight: 200 700; font-display: swap; src: url(../assets/fonts/oswald.woff2) format('woff2'); }
+    @font-face { font-family: 'Public Sans'; font-weight: 100 900; font-display: swap; src: url(../assets/fonts/public-sans.woff2) format('woff2'); }
+    :root {
+      --accent: #E63946; --on-accent: #fff;
+      --bg: #F4F4F5; --card: #fff; --ink: #141417; --muted: #5B5B66; --line: #D9D9DE; --error: #B42332;
+      --display: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+      --body: 'Public Sans', -apple-system, 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--body); }
+    .wrap { width: min(720px, 100% - 32px); margin-inline: auto; }
+    header { background: var(--card); border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 12px 0; }
+    .logo { width: 48px; height: 48px; border-radius: 10px; object-fit: contain; background: #fff; flex: none; }
+    .initial { width: 48px; height: 48px; border-radius: 10px; display: grid; place-items: center; flex: none;
+               background: var(--accent); color: var(--on-accent); font: 600 24px/1 var(--display); }
+    .gym { font: 600 22px/1.1 var(--display); text-transform: uppercase; letter-spacing: .5px; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+    select.lang { width: auto; border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 6px 10px; font: 600 13px var(--body); color: var(--muted); cursor: pointer; }
+    main { padding: 24px 0 48px; }
+    h1 { font: 600 30px/1.1 var(--display); text-transform: uppercase; margin: 0; }
+    .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 14px; }
+    .card h2 { font: 700 13px/1.2 var(--body); letter-spacing: 1.5px; text-transform: uppercase; margin: 0 0 14px; color: var(--muted); }
+    .item { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+    .item:first-child { border-top: 0; padding-top: 0; }
+    .item:last-child { padding-bottom: 0; }
+    .item b { display: block; }
+    .item .price { text-align: right; font-weight: 700; white-space: nowrap; }
+    .item .price small { display: block; }
+    small, .muted { color: var(--muted); font-size: 14px; font-weight: 400; }
+    .alert { border-left: 4px solid var(--error); }
+    .terms { white-space: pre-wrap; border: 1px solid var(--line); border-radius: 10px; padding: 14px; font-size: 14px;
+             line-height: 1.55; background: #FAFAFA; overflow-wrap: anywhere; }
+    label.field { display: block; margin: 10px 0 0; }
+    label.field > span { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+    input[type=text] { width: 100%; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px;
+      font: 16px var(--body); color: var(--ink); background: #fff; }
+    input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+    .choice { display: flex; align-items: flex-start; gap: 10px; padding: 14px 0 4px; cursor: pointer; }
+    .choice input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--accent); flex: none; }
+    .actions { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 14px; }
+    .btn { border: 0; border-radius: 10px; padding: 15px 24px; font: 700 15px var(--body); cursor: pointer;
+           background: var(--accent); color: var(--on-accent); }
+    .btn.secondary { background: #E4E4E7; color: var(--ink); }
+    .btn:disabled { opacity: .5; cursor: default; }
+    .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+    .error { color: var(--error); font-weight: 600; margin: 8px 0; }
+    .ok { display: flex; gap: 14px; align-items: center; }
+    .ok .check { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; flex: none;
+                 background: var(--accent); color: var(--on-accent); font-size: 24px; }
+    .ok p { margin: 0; }
+    footer { padding: 8px 0 32px; color: var(--muted); font-size: 13px; }
+    footer a { color: inherit; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img id="mark" class="logo" src="../assets/logo.svg" alt="" width="48" height="48">
+      <div class="gym" id="gym-name">BJJ-US</div>
+      <select class="lang" id="lang" aria-label="Language: English, Español, Português">
+        <option value="en">EN</option>
+        <option value="es">ES</option>
+        <option value="pt">PT</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="loading" class="muted" data-t="loading">Loading…</p>
+    <div id="fatal" class="card" role="alert" hidden><p class="error" id="fatal-text"></p></div>
+
+    <div id="page" hidden>
+      <div class="head"><h1 data-t="title">Membership payments</h1></div>
+      <div id="success" class="card ok" role="status" hidden>
+        <div class="check" aria-hidden="true">✓</div>
+        <p><b data-t="allSet">You’re all set.</b><br><span id="success-text"></span></p>
+      </div>
+      <div id="trouble" class="card alert" role="alert" hidden>
+        <p style="margin:0 0 6px"><b data-t="problem">It didn’t go through</b></p>
+        <p id="trouble-text" style="margin:0"></p>
+      </div>
+      <div class="card">
+        <h2 id="for-title"></h2>
+        <div id="items"></div>
+      </div>
+      <p class="muted" id="method" hidden></p>
+
+      <form id="form" class="card" novalidate hidden>
+        <h2 data-t="agreement">What you agree to</h2>
+        <p class="muted" id="english-note" style="margin:0 0 10px" hidden></p>
+        <div class="terms" id="terms" tabindex="0" lang="en"></div>
+        <label class="choice"><input type="checkbox" id="agree"><span lang="en">I have read this and I agree to these automatic payments.</span></label>
+        <label class="field"><span data-t="typed">Type your full name</span><input type="text" id="typed" autocomplete="name" maxlength="120"></label>
+        <p class="error" id="error" role="alert" hidden></p>
+      </form>
+      <div class="actions" id="actions" hidden>
+        <button type="button" class="btn" id="use-saved" hidden></button>
+        <button type="button" class="btn" id="go"></button>
+        <p class="muted" style="margin:0" data-t="stripe">You enter your card on Stripe’s page. BJJ-US and the gym never see the number.</p>
+      </div>
+      <button type="button" class="btn secondary" id="change" hidden></button>
+      <p class="muted" id="contact"></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><span data-t="powered">Powered by</span> <a href="../">BJJ-US</a> · <a href="../privacy/app/#dues" data-t="privacy">Privacy</a></div>
+  </footer>
+
+  <script>
+  (() => {
+    'use strict';
+    const API = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://127.0.0.1:8001' : 'https://api.bjj-us.com';
+
+    // The agreement and the box to tick are never translated: they're agreed
+    // to in English, like the waiver.
+    const T = {
+      en: {
+        loading: 'Loading…', title: 'Membership payments', forWho: '{name} pays for', agreement: 'What you agree to',
+        typed: 'Type your full name', go: 'Agree and choose a card', goBank: 'Agree and choose a card or bank account',
+        useSaved: 'Agree and use {method}', other: 'Agree and use another card', change: 'Change my card',
+        changeBank: 'Change my card or bank account', payNow: 'Agree, change my card and pay {amount}',
+        stripe: 'You enter your card on Stripe’s page. BJJ-US and the gym never see the number.',
+        method: 'Paying with {method}.', bank: 'Bank account', expires: 'expires {date}',
+        first: 'First charge {date}', today: 'First charge today', next: 'Next charge {date}', paused: 'Paused',
+        overdue: 'Overdue', starting: 'Being set up',
+        WEEKLY: 'every week', BIWEEKLY: 'every 2 weeks', MONTHLY: 'every month', QUARTERLY: 'every 3 months',
+        SEMIANNUAL: 'every 6 months', YEARLY: 'every year',
+        allSet: 'You’re all set.', setUp: 'Your payments are set up.', copy: 'We emailed you a copy of what you agreed to.',
+        problem: 'It didn’t go through', tryAgain: 'You can try again below, with the same card or another one.',
+        owed: 'A payment of {amount} didn’t go through. Choose a card to pay it.',
+        nothing: 'There’s nothing to set up here right now.', contact: 'Questions? Contact {gym}{how}.',
+        powered: 'Powered by', privacy: 'Privacy', working: 'One moment…',
+        errAgree: 'Please tick the box to agree.', errTyped: 'Please type your full name.',
+        errGone: 'This link has expired. Ask your gym for a new one.',
+        errNetwork: 'Couldn’t reach the server. Check your connection and try again.',
+        errBusy: 'Too many attempts. Please wait a minute and try again.',
+        errChanged: 'Something changed since you opened this page. Check it again below.',
+        errStripe: 'The payment company isn’t answering. Please try again in a few minutes.',
+      },
+      pt: {
+        loading: 'Carregando…', title: 'Pagamento da mensalidade', forWho: '{name} paga por', agreement: 'O que você autoriza',
+        englishNote: 'A autorização fica em inglês, o idioma em que é assinada.',
+        typed: 'Digite seu nome completo', go: 'Autorizar e escolher um cartão', goBank: 'Autorizar e escolher cartão ou conta bancária',
+        useSaved: 'Autorizar e usar {method}', other: 'Autorizar e usar outro cartão', change: 'Trocar meu cartão',
+        changeBank: 'Trocar meu cartão ou conta bancária', payNow: 'Autorizar, trocar o cartão e pagar {amount}',
+        stripe: 'Você digita o cartão na página da Stripe. A BJJ-US e a academia nunca veem o número.',
+        method: 'Pagando com {method}.', bank: 'Conta bancária', expires: 'vence {date}',
+        first: 'Primeira cobrança em {date}', today: 'Primeira cobrança hoje', next: 'Próxima cobrança em {date}', paused: 'Pausado',
+        overdue: 'Em atraso', starting: 'Sendo configurado',
+        WEEKLY: 'por semana', BIWEEKLY: 'a cada 2 semanas', MONTHLY: 'por mês', QUARTERLY: 'a cada 3 meses',
+        SEMIANNUAL: 'a cada 6 meses', YEARLY: 'por ano',
+        allSet: 'Tudo certo.', setUp: 'Seus pagamentos estão configurados.', copy: 'Enviamos por e-mail uma cópia do que você autorizou.',
+        problem: 'Não foi aprovado', tryAgain: 'Você pode tentar de novo abaixo, com o mesmo cartão ou outro.',
+        owed: 'Um pagamento de {amount} não foi aprovado. Escolha um cartão para pagar.',
+        nothing: 'Não há nada para configurar aqui agora.', contact: 'Dúvidas? Fale com {gym}{how}.',
+        powered: 'Desenvolvido por', privacy: 'Privacidade', working: 'Um momento…',
+        errAgree: 'Marque a caixa para concordar.', errTyped: 'Digite seu nome completo.',
+        errGone: 'Este link expirou. Peça um novo à sua academia.',
+        errNetwork: 'Não foi possível acessar o servidor. Verifique sua conexão e tente de novo.',
+        errBusy: 'Muitas tentativas. Aguarde um minuto e tente de novo.',
+        errChanged: 'Algo mudou desde que você abriu esta página. Confira de novo abaixo.',
+        errStripe: 'A empresa de pagamentos não está respondendo. Tente de novo em alguns minutos.',
+      },
+      es: {
+        loading: 'Cargando…', title: 'Pago de la membresía', forWho: '{name} paga por', agreement: 'Lo que autorizas',
+        englishNote: 'La autorización queda en inglés, el idioma en que se firma.',
+        typed: 'Escribe tu nombre completo', go: 'Autorizar y elegir una tarjeta', goBank: 'Autorizar y elegir tarjeta o cuenta bancaria',
+        useSaved: 'Autorizar y usar {method}', other: 'Autorizar y usar otra tarjeta', change: 'Cambiar mi tarjeta',
+        changeBank: 'Cambiar mi tarjeta o cuenta bancaria', payNow: 'Autorizar, cambiar la tarjeta y pagar {amount}',
+        stripe: 'Escribes tu tarjeta en la página de Stripe. BJJ-US y el gimnasio nunca ven el número.',
+        method: 'Pagas con {method}.', bank: 'Cuenta bancaria', expires: 'vence {date}',
+        first: 'Primer cobro el {date}', today: 'Primer cobro hoy', next: 'Próximo cobro el {date}', paused: 'En pausa',
+        overdue: 'Atrasado', starting: 'Configurándose',
+        WEEKLY: 'por semana', BIWEEKLY: 'cada 2 semanas', MONTHLY: 'al mes', QUARTERLY: 'cada 3 meses',
+        SEMIANNUAL: 'cada 6 meses', YEARLY: 'al año',
+        allSet: 'Todo listo.', setUp: 'Tus pagos están configurados.', copy: 'Te enviamos por correo una copia de lo que autorizaste.',
+        problem: 'No se procesó', tryAgain: 'Puedes intentarlo de nuevo abajo, con la misma tarjeta u otra.',
+        owed: 'Un pago de {amount} no se procesó. Elige una tarjeta para pagarlo.',
+        nothing: 'No hay nada que configurar aquí ahora.', contact: '¿Preguntas? Contacta a {gym}{how}.',
+        powered: 'Desarrollado por', privacy: 'Privacidad', working: 'Un momento…',
+        errAgree: 'Marca la casilla para aceptar.', errTyped: 'Escribe tu nombre completo.',
+        errGone: 'Este enlace venció. Pide uno nuevo a tu gimnasio.',
+        errNetwork: 'No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.',
+        errBusy: 'Demasiados intentos. Espera un minuto e inténtalo de nuevo.',
+        errChanged: 'Algo cambió desde que abriste esta página. Revísalo de nuevo abajo.',
+        errStripe: 'La empresa de pagos no responde. Inténtalo de nuevo en unos minutos.',
+      },
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const params = new URLSearchParams(location.search);
+    const gymSlug = (params.get('gym') || '').trim().toLowerCase();
+    const token = params.get('t') || '';
+    const url = `${API}/public/dues/${encodeURIComponent(gymSlug)}/${encodeURIComponent(token)}`;
+    const navLang = (navigator.language || '').toLowerCase();
+    let lang = navLang.startsWith('pt') ? 'pt' : navLang.startsWith('es') ? 'es' : 'en';
+    try { lang = localStorage.getItem('waiver.lang') || lang; } catch (e) { /* private mode */ }
+    if (!T[lang]) lang = 'en';
+    let data = null;        // GET /public/dues/{gym}/{token}
+    let problems = null;    // back from Stripe: what went wrong ([] = nothing)
+    let changing = false;   // they asked to change a card that works
+    let fatal = null;
+
+    const t = (key, vars) => (T[lang][key] || T.en[key] || key).replace(/\{(\w+)\}/g, (_, k) => (vars && vars[k] != null ? vars[k] : ''));
+    const locale = () => ({ pt: 'pt-BR', es: 'es-US', en: 'en-US' })[lang];
+    const money = (cents) => '$' + (cents % 100 ? (cents / 100).toFixed(2) : cents / 100);
+    const day = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString(locale(), { day: 'numeric', month: 'long', year: 'numeric' });
+
+    function methodName(m) {
+      const brand = m.brand ? m.brand.charAt(0).toUpperCase() + m.brand.slice(1) : t('bank');
+      return `${brand} ••${m.last4}`;
+    }
+
+    // ── Branding ────────────────────────────────────────────────────────────
+    function brand(gym) {
+      $('gym-name').textContent = gym.name;
+      const hex = /^#[0-9a-f]{6}$/i.test(gym.theme_primary_hex || '') ? gym.theme_primary_hex : null;
+      if (hex) {
+        const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+        const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+        // A very light brand color would vanish on white: use ink instead.
+        document.documentElement.style.setProperty('--accent', lum > 0.85 ? '#141417' : hex);
+        document.documentElement.style.setProperty('--on-accent', lum > 0.6 && lum <= 0.85 ? '#141417' : '#fff');
+      }
+      // The header starts with the BJJ-US logo: swap in the gym's logo,
+      // or its initial when it has none.
+      const mark = $('mark');
+      if (!mark) return;  // done already
+      if (gym.logo_url && /^https:\/\//.test(gym.logo_url)) {
+        mark.src = gym.logo_url;
+      } else {
+        const initial = document.createElement('span');
+        initial.className = 'initial';
+        initial.setAttribute('aria-hidden', 'true');
+        initial.textContent = gym.name.trim().charAt(0).toUpperCase();
+        mark.replaceWith(initial);
+      }
+    }
+
+    // ── The page ────────────────────────────────────────────────────────────
+    function when(i) {
+      const first = i.first_charge_on;
+      if (i.status === 'REQUESTED') return first === data.today ? t('today') : t('first', { date: day(first) });
+      if (i.status === 'STARTING') return t('starting');
+      if (i.status === 'PAUSED') return t('paused');
+      if (i.status === 'PAST_DUE') return t('overdue');
+      return i.next_charge_on ? t('next', { date: day(i.next_charge_on) }) : '';
+    }
+
+    function show() {
+      document.documentElement.lang = locale();
+      document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t(el.dataset.t); });
+      $('lang').value = lang;
+      $('fatal').hidden = !fatal;
+      if (fatal) $('fatal-text').textContent = t(fatal);
+      $('page').hidden = !data;
+      $('loading').hidden = !!(data || fatal);
+      if (!data) return;
+      document.title = `${t('title')} — ${data.gym.name}`;
+      const wanted = data.items.some((i) => i.status === 'REQUESTED');
+      const owed = data.owed_cents > 0;
+      $('success').hidden = !(problems && !problems.length && data.items.length && !wanted && !owed);
+      $('success-text').textContent = data.has_email ? `${t('setUp')} ${t('copy')}` : t('setUp');
+      $('trouble').hidden = !(problems && problems.length) && !owed;
+      $('trouble-text').textContent = problems && problems.length
+        ? `${[...new Set(problems)].join(' ')} ${t('tryAgain')}` : t('owed', { amount: money(data.owed_cents) });
+      $('for-title').textContent = data.items.length ? t('forWho', { name: data.payer_name }) : data.payer_name;
+
+      const box = $('items');
+      box.textContent = '';
+      if (!data.items.length) box.textContent = t('nothing');
+      data.items.forEach((i) => {
+        const row = document.createElement('div');
+        row.className = 'item';
+        row.innerHTML = '<div><b></b><small></small></div><div class="price"><span></span><small></small></div>';
+        row.querySelector('b').textContent = i.member;
+        row.querySelector('small').textContent = [i.plan, when(i)].filter(Boolean).join(' · ');
+        row.querySelector('.price span').textContent = money(i.amount_cents);
+        row.querySelector('.price small').textContent = t(i.period);
+        box.appendChild(row);
+      });
+      const saved = data.method && wanted && !owed;  // offered as a choice below
+      $('method').hidden = !data.method || saved;
+      if (data.method) {
+        $('method').textContent = t('method', { method: methodName(data.method)
+          + (data.method.expires ? ` (${t('expires', { date: data.method.expires })})` : '') });
+      }
+
+      // Nothing to agree to: only the button that lets them change the card.
+      const asking = data.open && (wanted || owed || changing);
+      $('form').hidden = $('actions').hidden = !asking;
+      $('change').hidden = !data.open || asking;
+      $('change').textContent = t(data.bank_accounts ? 'changeBank' : 'change');
+      $('terms').textContent = data.agreement;
+      $('english-note').hidden = lang === 'en';
+      $('english-note').textContent = lang === 'en' ? '' : t('englishNote');
+      $('use-saved').hidden = !saved;
+      if (saved) $('use-saved').textContent = t('useSaved', { method: methodName(data.method) });
+      $('go').className = saved ? 'btn secondary' : 'btn';
+      $('go').textContent = owed ? t('payNow', { amount: money(data.owed_cents) })
+        : t(saved ? 'other' : data.bank_accounts ? 'goBank' : 'go');
+      const how = [data.gym.contact_phone, data.gym.contact_email].filter(Boolean).join(', ');
+      $('contact').textContent = t('contact', { gym: data.gym.name, how: how && ` (${how})` });
+    }
+
+    $('lang').addEventListener('change', () => {
+      lang = $('lang').value;
+      try { localStorage.setItem('waiver.lang', lang); } catch (e) { /* private mode */ }
+      show();
+    });
+
+    function fail(key) {
+      $('error').textContent = key ? t(key) : '';
+      $('error').hidden = !key;
+      if (key) $('error').scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
+
+    async function call(path, body) {
+      let resp;
+      try {
+        resp = await fetch(url + path, body === undefined ? {} : {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      } catch (e) { throw new Error('errNetwork'); }
+      if (resp.ok) return resp.json();
+      throw new Error({ 404: 'errGone', 409: 'errChanged', 422: 'errTyped', 429: 'errBusy' }[resp.status]
+        || (resp.status === 502 ? 'errStripe' : 'errNetwork'));
+    }
+
+    async function agree(useSaved) {
+      fail(null);
+      if (!$('agree').checked) return fail('errAgree');
+      if ($('typed').value.trim().length < 2) return fail('errTyped');
+      const buttons = [$('go'), $('use-saved')];
+      buttons.forEach((b) => { b.disabled = true; });
+      const pressed = useSaved ? $('use-saved') : $('go');
+      pressed.textContent = t('working');
+      try {
+        const out = await call('/agree', { typed_name: $('typed').value.trim(), agree: true, version: data.version, use_saved: useSaved });
+        if (out.checkout_url) { location.href = out.checkout_url; return; }  // stays "One moment…" until it opens
+        problems = out.problems;
+        await load();
+        window.scrollTo(0, 0);
+      } catch (e) {
+        if (e.message === 'errChanged') await load().catch(() => {});
+        $('agree').checked = false;
+        show();
+        fail(e.message);
+      }
+      buttons.forEach((b) => { b.disabled = false; });
+    }
+    $('go').addEventListener('click', () => agree(false));
+    $('use-saved').addEventListener('click', () => agree(true));
+    $('form').addEventListener('submit', (e) => { e.preventDefault(); });  // Enter must not pay
+    $('change').addEventListener('click', () => { changing = true; problems = null; show(); $('form').scrollIntoView({ behavior: 'smooth' }); });
+
+    async function load() {
+      data = await call('');
+      brand(data.gym);
+      changing = false;
+      show();
+    }
+
+    // Back from Stripe with the browser's button: the page may be a frozen copy.
+    window.addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
+
+    (async () => {
+      show();
+      try {
+        if (!gymSlug || !token) throw new Error('errGone');
+        if (params.get('done')) {
+          problems = (await call('/done', {})).problems;
+          params.delete('done');
+          history.replaceState(null, '', `${location.pathname}?${params}`);
+        }
+        await load();
+      } catch (e) {
+        fatal = e.message in T.en ? e.message : 'errNetwork';
+        show();
+      }
+    })();
+  })();
+  </script>
+</body>
+</html>

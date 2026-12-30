@@ -38,7 +38,7 @@ jobs:
           for f in index.html 404.html CNAME robots.txt sitemap.xml llms.txt llms-full.txt \
                    .well-known/apple-app-site-association \
                    terms/index.html privacy/index.html privacy/app/index.html \
-                   support/index.html families/index.html compare/index.html waiver/index.html \
+                   support/index.html families/index.html compare/index.html waiver/index.html pay/index.html \
                    bjj-attendance-app/index.html bjj-belt-tracking/index.html \
                    bjj-gym-billing/index.html bjj-gym-waivers/index.html \
                    bjj-round-timer/index.html branded-gym-app/index.html \
