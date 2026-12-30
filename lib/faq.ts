@@ -16,7 +16,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "What is BJJ-US?",
     answer:
-      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, automatic membership dues, and zero-markup shop, lesson and event payments.",
+      "BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, check-ins, belt progress and technique videos, all in one place. Built exclusively for Brazilian Jiu-Jitsu academies in the United States, it pairs a branded member app with a web console for owners and professors to manage attendance, IBJJF-aligned promotions, digital waivers, and zero-markup shop, lesson and event payments.",
   },
   {
     question: "Who is BJJ-US best for?",
@@ -40,7 +40,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Can BJJ-US collect members' monthly dues?",
     answer:
-      "Yes. Ask members from the admin website. Each payer agrees to the amount, how often and the first date on their own page and adds a card or bank account, and Stripe charges them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues.",
+      "Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues.",
   },
   {
     question: "Does my gym get its own branded app?",

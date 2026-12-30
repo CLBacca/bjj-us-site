@@ -43,7 +43,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can BJJ-US collect my members' monthly dues?",
     answer:
-      "Yes. Dues are charged automatically: each payer agrees on their own page and pays by card or bank account into your gym's own Stripe account. Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues too.",
+      "Not yet: automatic dues are coming soon. Each payer will agree on their own page and pay by card or bank account into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues too.",
   },
   {
     question: "How do parents pay for kids' events or gear?",
@@ -114,9 +114,9 @@ export default function BillingPage() {
           </li>
         </ul>
 
-        <h2>Members&rsquo; dues, charged automatically</h2>
+        <h2>Members&rsquo; dues, charged automatically: coming soon</h2>
         <p>
-          BJJ-US also charges your members&rsquo; dues on schedule. Each payer agrees to the amount, how often and the first date on their own page, and pays by card or bank account into your gym&rsquo;s own Stripe account. Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues work</a>.
+          Soon BJJ-US will also charge your members&rsquo; dues on schedule. Each payer will agree to the amount, how often and the first date on their own page, and pay by card or bank account into your gym&rsquo;s own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues will work</a>.
         </p>
 
         <h2>Built for transparent BJJ academy operations</h2>
@@ -129,7 +129,7 @@ export default function BillingPage() {
 
       <RelatedLinks
         links={[
-          { href: "/bjj-membership-dues/", label: "Membership dues" },
+          { href: "/bjj-membership-dues/", label: "Membership dues (soon)" },
           { href: "/bjj-attendance-app/", label: "Attendance" },
           { href: "/bjj-belt-tracking/", label: "Belt tracking" },
           { href: "/bjj-gym-waivers/", label: "Waivers" },

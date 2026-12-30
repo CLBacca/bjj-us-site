@@ -15,22 +15,25 @@ import {
 // Members' dues: JJ APP src/dues.py, dues_router.py and dues_page.py, and the
 // payer's page in public/pay/. Every claim here is what that code does; no fee
 // is claimed for dues (the shop, lesson and event 0.0% is on /bjj-gym-billing/).
+// COMING SOON until Stripe Connect is on in production (STRIPE_CONNECT_CLIENT_ID
+// on Render): the backend refuses dues without it. When it's on, take "coming
+// soon" off here and in every page that links here (see README).
 const PATH = "bjj-membership-dues/"
 const DESCRIPTION =
-  "Collect BJJ membership dues automatically: each payer agrees on their own page, pays by card or bank account, and the money goes to your gym's Stripe account."
+  "Coming soon: automatic BJJ membership dues. Each payer agrees on their own page and pays by card or bank account, straight into your gym's Stripe account."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Automatic Membership Dues for BJJ Gyms | BJJ-US",
+  title: "Automatic Membership Dues for BJJ Gyms (Coming Soon) | BJJ-US",
   description: DESCRIPTION,
-  ogTitle: "Automatic membership dues for BJJ academies",
+  ogTitle: "Coming soon: automatic membership dues for BJJ academies",
 })
 
 const FAQS: FaqItem[] = [
   {
     question: "Can BJJ-US collect my members' monthly dues automatically?",
     answer:
-      "Yes. From the Dues page on the admin website, ask your members to set up their payments. Once a payer agrees, Stripe charges their card or bank account on schedule, and the money goes to your gym's own Stripe account.",
+      "Not yet: automatic dues are coming soon. When they open, you'll ask your members from the Dues page on the admin website. Once a payer agrees, Stripe will charge their card or bank account on schedule, and the money will go to your gym's own Stripe account. Email support@bjj-us.com to hear when dues open.",
   },
   {
     question: "Is anyone charged without agreeing?",
@@ -40,7 +43,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US take a cut of members' dues?",
     answer:
-      "Our first 10 gyms, our founding members, pay 0.0% BJJ-US markup on dues: they pay only Stripe's standard fees. For other gyms, email support@bjj-us.com.",
+      "Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues: only Stripe's standard fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "Where does the money go?",
@@ -50,7 +53,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can a parent pay for several kids?",
     answer:
-      "Yes. A parent agrees once and pays for all their kids' memberships with the same card or bank account. For a member under 18, a parent or another adult in the family pays.",
+      "Yes, once dues open. A parent agrees once and pays for all their kids' memberships with the same card or bank account. For a member under 18, a parent or another adult in the family pays.",
   },
   {
     question: "What happens when a payment fails?",
@@ -60,7 +63,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can members pay by bank account?",
     answer:
-      "Yes, if your gym allows it. Turn on ACH Direct Debit in your Stripe account, then allow bank accounts on the Dues page. A bank payment takes about four days to go through.",
+      "Yes, once dues open, if your gym allows it. Turn on ACH Direct Debit in your Stripe account, then allow bank accounts on the Dues page. A bank payment takes about four days to go through.",
   },
   {
     question: "We're moving from another system. Will members be charged twice?",
@@ -73,18 +76,24 @@ export default function MembershipDuesPage() {
   return (
     <ContentPage
       crumb="Membership dues"
-      eyebrow="Membership dues"
-      title="Automatic membership dues for BJJ gyms"
+      eyebrow="Coming soon"
+      title="Automatic membership dues for BJJ gyms: coming soon"
       intro={
-        <p>
-          Charge your members&rsquo; dues automatically, weekly to yearly. Each payer agrees to the amount, how often
-          they pay and the first date on their own page, and the money goes to your gym&rsquo;s own Stripe account.
-        </p>
+        <>
+          <p>
+            <strong>Coming soon.</strong> Soon you&rsquo;ll charge your members&rsquo; dues automatically, weekly to
+            yearly. Each payer will agree to the amount, how often they pay and the first date on their own page, and
+            the money will go to your gym&rsquo;s own Stripe account.
+          </p>
+          <p>
+            Want to hear when dues open? Email <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
+          </p>
+        </>
       }
       jsonLd={[
         breadcrumbJsonLd("Membership dues", PATH),
         webPageJsonLd({
-          name: "Automatic Membership Dues for BJJ Gyms",
+          name: "Automatic Membership Dues for BJJ Gyms (Coming Soon)",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-30",
@@ -93,7 +102,7 @@ export default function MembershipDuesPage() {
       ]}
     >
       <div className={prose}>
-        <h2>How it works</h2>
+        <h2>How it will work</h2>
         <ol>
           <li>
             <strong>Write how a member cancels.</strong> Your words appear in every payment agreement, so payers know
@@ -118,7 +127,7 @@ export default function MembershipDuesPage() {
 
         <h2>Founding members: 0.0% markup on dues</h2>
         <p>
-          Our first 10 gyms are founding members. BJJ-US adds 0.0% to their members&rsquo; dues, so they pay only
+          Our first 10 gyms are founding members. BJJ-US will add 0.0% to their members&rsquo; dues, so they pay only
           Stripe&rsquo;s standard fees. For other gyms, email{" "}
           <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
         </p>

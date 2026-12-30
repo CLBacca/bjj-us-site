@@ -50,7 +50,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿Qué es BJJ-US?",
     answer:
-      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales, cuotas automáticas y pagos de tienda, clases privadas y eventos con Stripe sin recargo de plataforma (0.0%).",
+      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales y pagos de tienda, clases privadas y eventos con Stripe sin recargo de plataforma (0.0%).",
   },
   {
     question: "¿La app está disponible en español, inglés y portugués?",
@@ -96,7 +96,7 @@ export default function SpanishPage() {
         title="La app que pone tu academia de Jiu-Jitsu en tu bolsillo"
         intro={
           <p>
-            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales, cuotas automáticas y pagos de tienda y eventos al <strong>0.0% de recargo</strong>—todo con el nombre, logo y colores de tu escuela.
+            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales y pagos de tienda y eventos al <strong>0.0% de recargo</strong>—todo con el nombre, logo y colores de tu escuela.
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Español", PATH), webPageEs, faqJsonLd(FAQS)]}
@@ -126,7 +126,7 @@ export default function SpanishPage() {
               <strong>0.0% de recargo en tienda, clases y eventos:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, sin perder un porcentaje en comisiones de software.
             </li>
             <li>
-              <strong>Cuotas automáticas:</strong> cada alumno o padre acepta el monto, la frecuencia y la primera fecha en su propia página y agrega una tarjeta o cuenta bancaria; Stripe cobra a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 10 academias, nuestros miembros fundadores, tienen 0.0% de recargo de BJJ-US en las cuotas.
+              <strong>Cuotas automáticas (próximamente):</strong> cada alumno o padre va a aceptar el monto, la frecuencia y la primera fecha en su propia página y agregar una tarjeta o cuenta bancaria; Stripe va a cobrar a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 10 academias, nuestros miembros fundadores, van a tener 0.0% de recargo de BJJ-US en las cuotas.
             </li>
             <li>
               <strong>Exenciones digitales (waivers) y cuentas familiares:</strong> estudiantes de prueba firman online antes de su primera clase, y los padres gestionan a sus hijos menores de 16 años desde un solo inicio de sesión.
@@ -146,7 +146,7 @@ export default function SpanishPage() {
           links={[
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
             { href: "/bjj-gym-billing/", label: "Shop & event payments" },
-            { href: "/bjj-membership-dues/", label: "Membership dues" },
+            { href: "/bjj-membership-dues/", label: "Membership dues (soon)" },
             { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
             { href: "/compare/", label: "Compare" },
           ]}
