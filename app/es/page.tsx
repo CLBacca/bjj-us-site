@@ -126,6 +126,9 @@ export default function SpanishPage() {
               <strong>0.0% de recargo en tienda, clases y eventos:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, sin perder un porcentaje en comisiones de software.
             </li>
             <li>
+              <strong>Pagos en recepción:</strong> anota el efectivo, cheque, Zelle, Venmo o transferencia que recibe tu academia, y mira quién está atrasado, a quién le toca pagar en los próximos 7 días y cuánto debe cada alumno. BJJ-US no le cobra a nadie ahí: solo registra lo que recibió tu academia. También puedes congelar una membresía entre dos fechas.
+            </li>
+            <li>
               <strong>Cuotas automáticas (próximamente):</strong> cada alumno o padre va a aceptar el monto, la frecuencia y la primera fecha en su propia página y agregar una tarjeta o cuenta bancaria; Stripe va a cobrar a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 10 academias, nuestros miembros fundadores, van a tener 0.0% de recargo de BJJ-US en las cuotas.
             </li>
             <li>

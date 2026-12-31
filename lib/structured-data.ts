@@ -62,6 +62,7 @@ export const homeStructuredData = [
     featureList: [
       "Confirmed mobile, arrival, and front-desk kiosk check-in and attendance",
       "0.0% platform markup on shop, private lesson, and event payments through Stripe",
+      "Front desk payment tracking for cash, checks, and Zelle, with who is behind and freezes between dates",
       "Adult and kids belt and stripe tracking that follows the IBJJF belt system",
       "Branded gym mobile app included",
       "Digital liability waivers and family accounts",

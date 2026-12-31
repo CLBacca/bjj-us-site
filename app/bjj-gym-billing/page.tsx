@@ -15,7 +15,7 @@ import {
 
 const PATH = "bjj-gym-billing/"
 const DESCRIPTION =
-  "Card payments for BJJ gyms with 0.0% platform markup: sell gear, private lessons and seminar spots, paid to your gym's own Stripe account."
+  "Card payments for BJJ gyms with 0.0% platform markup, paid to your gym's own Stripe account, plus cash, check and Zelle tracking at the front desk."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
@@ -39,6 +39,16 @@ const FAQS: FaqItem[] = [
     question: "What can my academy sell through BJJ-US?",
     answer:
       "Pro-shop items such as gis, rashguards, and belts, private and semi-private lessons, and paid events including seminars, camps, and in-house competitions—all with 0.0% platform surcharge.",
+  },
+  {
+    question: "Can BJJ-US track members who pay cash, check or Zelle?",
+    answer:
+      "Yes. Write down each payment you take yourself on Front desk payments, on the admin website: cash, a check, Zelle, Venmo or a transfer, or your own card machine. BJJ-US shows who is behind, who is due in the next 7 days and what each member owes. It doesn't charge anyone there: it only keeps track of what your gym received.",
+  },
+  {
+    question: "Can I freeze a membership between two dates?",
+    answer:
+      "Yes. Choose the first day away and the day they're back. The freeze starts and ends by itself, and the member's next payment moves by the days they were away.",
   },
   {
     question: "Can BJJ-US collect my members' monthly dues?",
@@ -111,6 +121,28 @@ export default function BillingPage() {
           </li>
           <li>
             <strong>Paid events &amp; seminars:</strong> Collect seminar, camp, and competition sign-ups via Stripe checkout—with parents signing up children under 16 from their own account.
+          </li>
+        </ul>
+
+        <h2 id="front-desk">Front desk payments: cash, checks and Zelle</h2>
+        <p>
+          Members who pay at the desk are tracked too. On <code>admin.bjj-us.com</code>, open <strong>Front desk payments</strong> and write down each payment you take yourself: cash, a check, Zelle, Venmo or a bank transfer, or your own card machine. BJJ-US doesn&rsquo;t charge anyone or touch this money: it only keeps track of what you received.
+        </p>
+        <ul>
+          <li>
+            <strong>Who is behind:</strong> everyone on a recurring plan, sorted into Behind, Due soon (the next 7 days), Paid and Frozen, with what they owe and who to contact: the member, or a kid&rsquo;s parent.
+          </li>
+          <li>
+            <strong>The next payment date moves by itself:</strong> record a month and it moves on a month. Part of a payment is written down without moving it.
+          </li>
+          <li>
+            <strong>Drop-ins and other sales:</strong> a drop-in class, a joining fee or gear sold at the desk, for members and non-members.
+          </li>
+          <li>
+            <strong>Freezes between two dates:</strong> choose the first day away and the day they&rsquo;re back. The freeze starts and ends by itself, and the next payment moves by the days they were away.
+          </li>
+          <li>
+            <strong>Nothing is erased:</strong> a mistake is voided and stays on the list, and every payment shows who wrote it down. Export memberships and payments to a spreadsheet.
           </li>
         </ul>
 

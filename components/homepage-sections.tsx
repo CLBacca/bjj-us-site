@@ -60,7 +60,7 @@ const CAPABILITY_ROWS = [
   {
     area: "Payments & shop",
     detail:
-      "Card payments for pro-shop gear, private lessons, and paid seminars go to your gym's own Stripe account with 0.0% platform markup. Automatic membership dues are coming soon.",
+      "Card payments for pro-shop gear, private lessons, and paid seminars go to your gym's own Stripe account with 0.0% platform markup. Cash, check and Zelle payments are tracked at the front desk, with who is behind and freezes between dates. Automatic membership dues are coming soon.",
   },
   {
     area: "Waivers & families",

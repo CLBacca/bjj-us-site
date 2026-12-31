@@ -86,7 +86,9 @@ export default function MembershipDuesPage() {
             the money will go to your gym&rsquo;s own Stripe account.
           </p>
           <p>
-            Want to hear when dues open? Email <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
+            Until then, track cash, check and Zelle payments, and who is behind, with{" "}
+            <a href="/bjj-gym-billing/#front-desk">front desk payments</a>. Want to hear when dues open? Email{" "}
+            <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
           </p>
         </>
       }
