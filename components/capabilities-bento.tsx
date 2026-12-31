@@ -85,9 +85,9 @@ export function CapabilitiesBento() {
           </div>
 
           <div className="mt-8 border-t border-white/10 pt-6">
-            <div className="flex items-baseline justify-between">
-              <span className="text-xs text-zinc-400">Platform surcharge</span>
-              <span className="font-[family-name:var(--font-mono)] text-3xl font-bold text-white tabular-nums">
+            <div className="flex items-baseline justify-between gap-4">
+              <span className="text-xs text-zinc-400">Platform markup</span>
+              <span className="font-[family-name:var(--font-display)] text-4xl font-bold leading-none tracking-tight text-white">
                 0.0%
               </span>
             </div>
