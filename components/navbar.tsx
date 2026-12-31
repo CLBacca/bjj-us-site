@@ -5,7 +5,7 @@ import Image from "next/image"
 import { ChevronDown, Menu, X } from "lucide-react"
 import logo from "@/public/assets/logo.svg"
 import { Button } from "@/components/ui/button"
-import { LanguageFlags } from "@/components/language-flags"
+import { LanguageLinks } from "@/components/language-links"
 import { DEMO_URL } from "@/lib/demo"
 import { HOME, NAV, type Lang } from "@/lib/i18n"
 
@@ -93,7 +93,7 @@ export function Navbar({ lang = "en" }: { lang?: Lang }) {
           >
             {text.trial}
           </Button>
-          <LanguageFlags lang={lang} />
+          <LanguageLinks lang={lang} />
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
