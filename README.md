@@ -33,7 +33,7 @@ which emails support@bjj-us.com and a confirmation to the gym owner; locally to
 send, the page offers the visitor's own email app instead.
 
 Languages: the text links at the top right (`components/language-links.tsx`:
-PT/ES on phones, Português/Español on wider screens; no flags) go to
+the codes PT, ES and EN; no flags) go to
 `/pt/`, `/es/` and `/`. The menu, footer and trial form are translated in
 `lib/i18n.ts` and `lib/trial-text.ts`; the feature and legal pages are in
 English only.

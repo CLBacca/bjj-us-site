@@ -125,15 +125,16 @@ export const Component = ({ onStartTrial, onExploreSandbox }: ShaderHeroProps) =
           </Button>
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-zinc-400">
-          <span>0.0% markup for founding gyms</span>
-          <span aria-hidden="true">·</span>
-          <span>14-day free trial</span>
-          <span aria-hidden="true">·</span>
-          <span>Free app for your members</span>
-          <span aria-hidden="true">·</span>
-          <span>US-hosted data</span>
-        </div>
+        {/* Small screens: a 2x2 grid with no separators, so no dot is left
+            at the end of a wrapped line. Wider: one row with dots. */}
+        <ul className="mt-12 grid grid-cols-[auto_auto] justify-center gap-x-6 gap-y-2 text-xs text-zinc-400 md:flex md:items-center md:gap-x-4">
+          {["0.0% markup for founding gyms", "14-day free trial", "Free app for your members", "US-hosted data"].map((point, i) => (
+            <li key={point} className="md:flex md:items-center md:gap-4">
+              {i > 0 && <span aria-hidden="true" className="hidden md:inline">·</span>}
+              {point}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )
