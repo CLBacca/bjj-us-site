@@ -45,7 +45,7 @@ const CAPABILITY_ROWS = [
   {
     area: "Check-in & attendance",
     detail:
-      "One-tap mobile check-in, optional automatic arrival check-in (location never leaves the phone), front-desk kiosk check-in, and professor post-class verification.",
+      "One-tap mobile check-in, optional automatic arrival check-in, front-desk kiosk check-in, and professor post-class verification.",
   },
   {
     area: "Belt & stripe system",

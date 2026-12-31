@@ -12,7 +12,7 @@ Last updated: 2026-12-30
 | --- | --- |
 | **Target audience** | Brazilian Jiu-Jitsu academies in the United States (adult, kids, and family programs) |
 | **Platforms** | iOS member app (live on App Store: https://apps.apple.com/us/app/bjj-us/id6824634967), Web admin & professor console (https://admin.bjj-us.com/); reviews on G2: https://www.g2.com/products/bjj-us/reviews, Android member app (under test phase, coming soon) |
-| **Check-in & attendance** | One-tap mobile app check-in (up to 36 hours ahead), optional automatic arrival check-in (with Undo; phone location never leaves the phone), front-desk kiosk check-in, and professor post-class verification (plus 7-day retroactive edits) |
+| **Check-in & attendance** | One-tap mobile app check-in (up to 36 hours ahead), optional automatic arrival check-in (with Undo), front-desk kiosk check-in, and professor post-class verification (plus 7-day retroactive edits) |
 | **Belt & stripe tracking** | IBJJF-aligned adult belts (White, Blue, Purple, Brown, Black, Coral, Red) and kids belts through age 15 (White, Gray, Yellow, Orange, Green in white/solid/black variants), up to 4 stripes below black and up to 6 degrees on black; tracked by confirmed training days and months at belt |
 | **Curriculum & training tools** | Professor lesson video library, weekly focus (whole gym or by track: Gi, No-Gi, Women, Kids Gi, Kids No-Gi), illustrated self-defense stories, shared BJJ glossary plus private gym-specific terms, and round timer (Tabata, EMOM, 30/30 templates + custom gym presets) |
 | **Payments & shop** | Card payments for pro-shop gear, private lessons, and paid events/seminars go to the gym's own Stripe account; founding members (the first 10 gyms) pay **0.0% platform markup**. |
