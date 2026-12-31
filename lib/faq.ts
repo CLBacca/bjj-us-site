@@ -38,14 +38,14 @@ export const FAQ: FaqItem[] = [
       "No. Card payments go to your gym's own Stripe account with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars or events. You pay only Stripe's standard processing fees.",
   },
   {
-    question: "Can BJJ-US collect members' monthly dues?",
-    answer:
-      "Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.",
-  },
-  {
     question: "Can BJJ-US track members who pay cash, check or Zelle?",
     answer:
       "Yes. Write down each payment you take yourself on Front desk payments, on the admin website: cash, a check, Zelle, Venmo or a transfer, or your own card machine. BJJ-US shows who is behind, who is due in the next 7 days and what each member owes. It doesn't charge anyone there: it only keeps track of what your gym received.",
+  },
+  {
+    question: "Can BJJ-US collect members' monthly dues?",
+    answer:
+      "Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.",
   },
   {
     question: "Does my gym get its own branded app?",
@@ -85,7 +85,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Can I import my current members and how fast can my gym go live?",
     answer:
-      "Your gym can go live the same day. Send us your gym's name, logo, brand color and owner email, then upload your member list as a CSV spreadsheet on admin.bjj-us.com (names, birth dates, belts, stripes, parent links, and plans). BJJ-US creates an invite code for each member to join.",
+      "Your gym can go live the same day. Send us your gym's name, logo, brand color and owner email, then import your members on admin.bjj-us.com from your old gym software's export, whatever its column names, or from our template: names, birth dates, belts, stripes, parent links and plans. You can import your class history too, so past training days count toward each member's next stripe or belt. BJJ-US creates an invite code for each adult member to join.",
   },
   {
     question: "Does BJJ-US have a round timer?",

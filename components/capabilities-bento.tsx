@@ -138,7 +138,7 @@ export function CapabilitiesBento() {
               04. Professor Tools, Waivers &amp; Families
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              Replace front-desk clipboards with digital waivers ready from a state-editable template. Trial students sign online before their first class, parents manage kids under 16 from one login, and professors approve attendance and promotions in seconds.
+              Replace front-desk clipboards with digital waivers that start from a template already filled in with your gym's name, address and state. Trial students sign online before their first class, parents manage kids under 16 from one login, and professors approve attendance and promotions in seconds.
             </p>
             <div className="flex flex-wrap gap-x-5">
               <MoreLink href="/bjj-gym-waivers/">More about waivers</MoreLink>
@@ -163,7 +163,7 @@ export function CapabilitiesBento() {
               05. Technique Library, Weekly Focus &amp; Round Timer
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              Keep students studying what you actually teach on the mat—without distracting social feeds or tap leaderboards. Professors publish their own lesson library, set a weekly focus by track, maintain a custom gym glossary, and give members a built-in round timer.
+              Keep students studying what you actually teach on the mat—without distracting social feeds or leaderboards. Professors publish their own lesson library, set a weekly focus by track, maintain a custom gym glossary, and give members a built-in round timer.
             </p>
             <div className="flex flex-wrap gap-x-5">
               <MoreLink href="/branded-gym-app/">Explore member training tools</MoreLink>

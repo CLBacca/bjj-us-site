@@ -88,7 +88,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can we move our members from our current software?",
     answer:
-      "Yes. Export your member list from your current software and import it on the BJJ-US admin website from a spreadsheet: names, birth dates, belts and stripes, parents' emails to link families, start dates and membership plans. Past attendance doesn't carry over, so training days count from members' first classes on BJJ-US.",
+      "Yes. Export your member list from your current software and import it on the BJJ-US admin website, whatever its column names: names, birth dates, belts and stripes, parents' emails to link families, start dates and membership plans. You can import your class history too, so past training days count toward each member's next stripe or belt.",
   },
 ]
 

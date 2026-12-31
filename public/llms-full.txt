@@ -20,10 +20,10 @@ Last updated: 2026-12-30
 | **Membership dues (coming soon)** | Coming soon, not available yet. When dues open, gyms will ask members from the admin website; each payer will agree to the amount, how often (weekly to yearly) and the first date on their own page, add a card or US bank account, and Stripe will charge on schedule into the gym's own Stripe account. Parents will pay for all their kids with one card. Nobody is charged before agreeing. Founding members (the first 10 gyms) will pay 0.0% BJJ-US markup on dues. |
 | **Digital waivers** | Editable template pre-filled with gym legal name, address, and state; in-app signing, branded online waiver page for trial students (no account required), parent signing for minors under 18, and versioned signature logs |
 | **Family accounts** | Parents manage children under 16 from one login (check-ins, schedule, belt progress, notifications, waivers); second parent invite supported; optional teen login from age 16 (or earlier with parent permission) |
-| **Safety & focus** | App Store 9+ rating; no member-to-member chat, no public profiles, no social feed, no tap leaderboards, no ads, no in-app purchases |
+| **Safety & focus** | App Store 9+ rating; no member-to-member chat, no public profiles, no social feed, no leaderboards, no ads, no in-app purchases |
 | **Languages** | English, Portuguese, and Spanish live (per-member language + matching notifications); Italian and French planned |
 | **Apple Health** | Optional write-only Martial Arts workout logging on iPhone for confirmed classes, with optional on-device calorie estimates |
-| **Onboarding** | Same-day gym setup; CSV member import on admin.bjj-us.com (names, birth dates, belts, stripes, parent links, start dates, plans) |
+| **Onboarding** | Same-day gym setup; member import on admin.bjj-us.com from any gym system's CSV export or the BJJ-US template (names, birth dates, belts, stripes, parent links, start dates, plans); class history import so past training days count toward promotions |
 | **Hosting & privacy** | All data stored and processed in the United States; database-level isolation per gym; no ads; no data selling; on-device location comparison |
 | **Pricing & trial** | 14-day free trial for every gym; free app for members; 0.0% markup on shop, lesson and event payments (and, once automatic dues open, on dues for founding members, the first 10 gyms); pricing provided on request via support@bjj-us.com or live demo at https://cal.com/bjj-us/demo |
 
@@ -74,11 +74,11 @@ A: Every gym starts with a 14-day free trial. For pricing, email support@bjj-us.
 **Q: Does BJJ-US charge a markup on Stripe payments?**
 A: No. Card payments go to your gym's own Stripe account with 0.0% platform markup on pro-shop gear, private lessons, and paid seminars or events. You pay only Stripe's standard processing fees.
 
-**Q: Can BJJ-US collect members' monthly dues?**
-A: Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.
-
 **Q: Can BJJ-US track members who pay cash, check or Zelle?**
 A: Yes. Write down each payment you take yourself on Front desk payments, on the admin website: cash, a check, Zelle, Venmo or a transfer, or your own card machine. BJJ-US shows who is behind, who is due in the next 7 days and what each member owes. It doesn't charge anyone there: it only keeps track of what your gym received.
+
+**Q: Can BJJ-US collect members' monthly dues?**
+A: Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.
 
 **Q: Does my gym get its own branded app?**
 A: Yes. Members download BJJ-US free and join with your gym's invite code; from then on the app shows your gym's name, logo, and colors. Change them anytime and every member sees the new look immediately, with no app update and no extra fee.
@@ -102,7 +102,7 @@ A: Yes. Start from our waiver template with your gym's legal name, address, and 
 A: The BJJ-US member app is live on iPhone and iPad on the App Store, and owners and professors manage the academy from any browser at admin.bjj-us.com. The Android member app is coming soon.
 
 **Q: Can I import my current members and how fast can my gym go live?**
-A: Your gym can go live the same day. Send your gym's name, logo, brand color, and owner email, then upload your member list as a CSV spreadsheet on admin.bjj-us.com (names, birth dates, belts, stripes, parent links, start dates, and plans). BJJ-US creates an invite code for each member to join. Past attendance does not carry over; training days count from members' first classes on BJJ-US.
+A: Your gym can go live the same day. Send your gym's name, logo, brand color, and owner email, then import your members on admin.bjj-us.com from your old gym software's CSV export, whatever its column names, or from the BJJ-US template (names, birth dates, belts, stripes, parent links, start dates, and plans). BJJ-US creates an invite code for each adult member to join. You can also import your class history (one row per check-in), so past training days count toward each member's next stripe or belt; streaks, badges and reports start fresh in BJJ-US. Every import can be undone.
 
 **Q: Does BJJ-US have a round timer?**
 A: Yes. Members open a round timer from the app's Train tab for rolls, positional rounds, shark tank, and competition rounds. It has a start bell, a countdown ring, and a template library with Tabata, EMOM, 30/30, drills, and more, and staff can save the gym's own presets.

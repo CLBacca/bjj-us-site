@@ -29,7 +29,7 @@ const CHALLENGES = [
     solution:
       "Students track their confirmed training days, belt progress, weekly track focus, custom gym glossary, and professor lesson videos in a distraction-free app.",
     impact:
-      "Clearer progression and stronger retention—without noisy social feeds, ads, or tap leaderboards.",
+      "Clearer progression and stronger retention—without noisy social feeds, ads, or leaderboards.",
   },
 ]
 
@@ -83,7 +83,7 @@ const LAUNCH_STEPS = [
   {
     step: "02",
     title: "Import members & add your schedule",
-    text: "Upload your member list via CSV on admin.bjj-us.com, add your class schedule, and set your promotion guidelines.",
+    text: "Import your members from your old gym software's export (any column names) or our template on admin.bjj-us.com, add your class schedule, and set your promotion guidelines.",
   },
   {
     step: "03",
@@ -169,8 +169,9 @@ export function SpecMatrixAndBridge() {
       </div>
 
       <div className="overflow-x-auto rounded-2xl border border-white/10 bg-[#18181B]">
-        <table className="w-full min-w-[560px] border-collapse text-left text-sm">
-          <thead className="text-xs uppercase tracking-wider text-zinc-400">
+        {/* On phones each row stacks: the capability above its description */}
+        <table className="w-full border-collapse text-left text-sm sm:min-w-[560px]">
+          <thead className="hidden text-xs uppercase tracking-wider text-zinc-400 sm:table-header-group">
             <tr className="border-b border-white/10">
               <th scope="col" className="w-1/4 px-6 py-4 font-semibold">
                 Capability
@@ -180,13 +181,13 @@ export function SpecMatrixAndBridge() {
               </th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-white/10">
+          <tbody className="block divide-y divide-white/10 sm:table-row-group">
             {CAPABILITY_ROWS.map((row) => (
-              <tr key={row.area} className="align-top">
-                <th scope="row" className="px-6 py-4 font-semibold text-white">
+              <tr key={row.area} className="block align-top sm:table-row">
+                <th scope="row" className="block px-5 pb-1 pt-4 font-semibold text-white sm:table-cell sm:px-6 sm:py-4">
                   {row.area}
                 </th>
-                <td className="px-6 py-4 leading-relaxed text-zinc-300">
+                <td className="block px-5 pb-4 leading-relaxed text-zinc-300 sm:table-cell sm:px-6 sm:py-4">
                   {row.detail}
                 </td>
               </tr>

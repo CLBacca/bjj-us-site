@@ -185,6 +185,72 @@ export function AcademySandbox() {
     setQuery("")
   }
 
+  const NO_MATCH = "No students match your current belt filter or search query."
+
+  // The pieces of one student's row, shared by the wide-screen table and the
+  // phone cards (the table needs about 880px, so narrower screens get cards).
+  const trainingDays = (student: StudentRecord) => {
+    const required = daysRequired(student.belt)
+    const progressPct =
+      required === null
+        ? 0
+        : Math.min(100, Math.round((student.daysAtBelt / required) * 100))
+    return (
+      <div className="flex items-center gap-3">
+        <span className="font-[family-name:var(--font-mono)] text-xs text-zinc-200 tabular-nums whitespace-nowrap">
+          {required === null
+            ? `${student.daysAtBelt} days`
+            : `${student.daysAtBelt} / ${required} days`}
+        </span>
+        {required !== null && (
+          <div className="h-1.5 w-20 overflow-hidden rounded-full bg-zinc-800">
+            <div
+              className={`h-full transition-all duration-300 ${
+                isPromotionReady(student) ? "bg-[#E63946]" : "bg-zinc-400"
+              }`}
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+        )}
+      </div>
+    )
+  }
+
+  const checkInStatus = (student: StudentRecord) =>
+    student.checkedInToday ? (
+      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-400">
+        <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+        Checked in · {student.lastCheckIn}
+      </span>
+    ) : (
+      <span className="text-xs text-zinc-400">Last seen {student.lastCheckIn}</span>
+    )
+
+  const actions = (student: StudentRecord, buttonClass: string) => (
+    <>
+      <Button
+        type="button"
+        size="sm"
+        variant={student.checkedInToday ? "secondary" : "default"}
+        onClick={() => toggleCheckIn(student.id)}
+        className={buttonClass}
+      >
+        {student.checkedInToday ? "Undo Check-In" : "Check In"}
+      </Button>
+      <Button
+        type="button"
+        size="sm"
+        variant="outline"
+        disabled={student.belt === "Black" && student.stripes === 4}
+        onClick={() => awardStripeOrPromote(student.id)}
+        className={buttonClass}
+      >
+        <Award className="mr-1 h-3.5 w-3.5" aria-hidden="true" />
+        {student.stripes === 4 && student.belt !== "Black" ? "Promote" : "+ Stripe"}
+      </Button>
+    </>
+  )
+
   return (
     <section
       id="mat-sandbox"
@@ -265,7 +331,8 @@ export function AcademySandbox() {
           </div>
         </div>
 
-        <div className="overflow-x-auto">
+        {/* Wide screens: the console as a table */}
+        <div className="hidden overflow-x-auto lg:block">
           <table className="w-full border-collapse text-left text-sm">
             <thead>
               <tr className="border-b border-white/10 text-xs text-zinc-400">
@@ -279,101 +346,57 @@ export function AcademySandbox() {
             <tbody className="divide-y divide-white/5">
               {filteredStudents.length === 0 ? (
                 <tr>
-                  <td
-                    colSpan={5}
-                    className="px-6 py-12 text-center text-sm text-zinc-400"
-                  >
-                    No students match your current belt filter or search query.
+                  <td colSpan={5} className="px-6 py-12 text-center text-sm text-zinc-400">
+                    {NO_MATCH}
                   </td>
                 </tr>
               ) : (
-                filteredStudents.map((student) => {
-                  const required = daysRequired(student.belt)
-                  const progressPct =
-                    required === null
-                      ? 0
-                      : Math.min(100, Math.round((student.daysAtBelt / required) * 100))
-                  const isReady = isPromotionReady(student)
-                  const atMaxRank = student.belt === "Black" && student.stripes === 4
-
-                  return (
-                    <tr
-                      key={student.id}
-                      className="transition-colors hover:bg-white/[0.02]"
-                    >
-                      <td className="px-6 py-4">
-                        <div className="font-medium text-white">{student.name}</div>
-                        <div className="mt-0.5 text-xs text-zinc-400">
-                          {student.program}
-                        </div>
-                      </td>
-                      <td className="px-6 py-4">
-                        <BeltGraphic belt={student.belt} stripes={student.stripes} />
-                      </td>
-                      <td className="px-6 py-4">
-                        <div className="flex items-center gap-3">
-                          <span className="font-[family-name:var(--font-mono)] text-xs text-zinc-200 tabular-nums whitespace-nowrap">
-                            {required === null
-                              ? `${student.daysAtBelt} days`
-                              : `${student.daysAtBelt} / ${required} days`}
-                          </span>
-                          {required !== null && (
-                            <div className="hidden h-1.5 w-20 overflow-hidden rounded-full bg-zinc-800 sm:block">
-                              <div
-                                className={`h-full transition-all duration-300 ${
-                                  isReady ? "bg-[#E63946]" : "bg-zinc-400"
-                                }`}
-                                style={{ width: `${progressPct}%` }}
-                              />
-                            </div>
-                          )}
-                        </div>
-                      </td>
-                      <td className="px-6 py-4 text-xs">
-                        {student.checkedInToday ? (
-                          <span className="inline-flex items-center gap-1.5 font-medium text-emerald-400">
-                            <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                            Checked in · {student.lastCheckIn}
-                          </span>
-                        ) : (
-                          <span className="text-zinc-400">
-                            Last seen {student.lastCheckIn}
-                          </span>
-                        )}
-                      </td>
-                      <td className="px-6 py-4 text-right">
-                        <div className="inline-flex items-center gap-2">
-                          <Button
-                            type="button"
-                            size="sm"
-                            variant={student.checkedInToday ? "secondary" : "default"}
-                            onClick={() => toggleCheckIn(student.id)}
-                            className="h-8 px-3 text-xs"
-                          >
-                            {student.checkedInToday ? "Undo Check-In" : "Check In"}
-                          </Button>
-                          <Button
-                            type="button"
-                            size="sm"
-                            variant="outline"
-                            disabled={atMaxRank}
-                            onClick={() => awardStripeOrPromote(student.id)}
-                            className="h-8 px-3 text-xs"
-                          >
-                            <Award className="mr-1 h-3.5 w-3.5" aria-hidden="true" />
-                            {student.stripes === 4 && student.belt !== "Black"
-                              ? "Promote"
-                              : "+ Stripe"}
-                          </Button>
-                        </div>
-                      </td>
-                    </tr>
-                  )
-                })
+                filteredStudents.map((student) => (
+                  <tr key={student.id} className="transition-colors hover:bg-white/[0.02]">
+                    <td className="px-6 py-4">
+                      <div className="font-medium text-white">{student.name}</div>
+                      <div className="mt-0.5 text-xs text-zinc-400">{student.program}</div>
+                    </td>
+                    <td className="px-6 py-4">
+                      <BeltGraphic belt={student.belt} stripes={student.stripes} />
+                    </td>
+                    <td className="px-6 py-4">{trainingDays(student)}</td>
+                    <td className="px-6 py-4">{checkInStatus(student)}</td>
+                    <td className="px-6 py-4 text-right">
+                      <div className="inline-flex items-center gap-2">
+                        {actions(student, "h-8 px-3 text-xs")}
+                      </div>
+                    </td>
+                  </tr>
+                ))
               )}
             </tbody>
           </table>
         </div>
+
+        {/* Phones and tablets: one card per student, buttons in reach */}
+        <ul className="divide-y divide-white/5 lg:hidden">
+          {filteredStudents.length === 0 ? (
+            <li className="px-5 py-12 text-center text-sm text-zinc-400">{NO_MATCH}</li>
+          ) : (
+            filteredStudents.map((student) => (
+              <li key={student.id} className="space-y-3 px-5 py-4">
+                <div>
+                  <div className="font-medium text-white">{student.name}</div>
+                  <div className="mt-0.5 text-xs text-zinc-400">{student.program}</div>
+                </div>
+                <BeltGraphic belt={student.belt} stripes={student.stripes} />
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                  {trainingDays(student)}
+                  {checkInStatus(student)}
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  {actions(student, "h-10 px-3 text-sm")}
+                </div>
+              </li>
+            ))
+          )}
+        </ul>
       </div>
     </section>
   )
