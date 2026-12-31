@@ -8,7 +8,7 @@ export const HOME: Record<Lang, string> = { en: "/", pt: "/pt/", es: "/es/" }
 const FEATURE_LINKS = [
   { href: "/bjj-attendance-app/", label: "Attendance & Check-In" },
   { href: "/bjj-belt-tracking/", label: "Belt & Stripe Tracking" },
-  { href: "/bjj-gym-billing/", label: "Zero-Markup Payments" },
+  { href: "/bjj-gym-billing/", label: "Card Payments" },
   { href: "/bjj-membership-dues/", label: "Membership Dues (Soon)" },
   { href: "/bjj-gym-waivers/", label: "Digital Waivers" },
   { href: "/branded-gym-app/", label: "Branded Gym App" },

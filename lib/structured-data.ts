@@ -37,7 +37,7 @@ export const homeStructuredData = [
     disambiguatingDescription:
       "BJJ-US (bjj-us.com) is a US-based SaaS gym management software platform and branded mobile app built exclusively for Brazilian Jiu-Jitsu academies—not a BJJ federation, tournament organizer, or gym directory.",
     description:
-      "Brazilian Jiu-Jitsu gym management software and branded member mobile app with zero Stripe processing markup.",
+      "Brazilian Jiu-Jitsu gym management software and branded member mobile app, with card payments into each gym's own Stripe account.",
     // Add Capterra and YouTube here once their links are known.
     sameAs: [APP_STORE_URL, "https://www.g2.com/products/bjj-us/reviews"],
   },
@@ -58,10 +58,10 @@ export const homeStructuredData = [
     downloadUrl: APP_STORE_URL,
     installUrl: APP_STORE_URL,
     description:
-      "BJJ academy management platform with confirmed mobile, arrival, and front-desk kiosk check-ins, adult and kids belt tracking that follows the IBJJF belt system, technique video library, weekly focus by track, digital waivers, branded member apps, and 0.0% markup on shop, lesson and event payments.",
+      "BJJ academy management platform with confirmed mobile, arrival, and front-desk kiosk check-ins, adult and kids belt tracking that follows the IBJJF belt system, technique video library, weekly focus by track, digital waivers, branded member apps, and shop, lesson and event payments into the gym's own Stripe account (0.0% markup for founding members, the first 10 gyms).",
     featureList: [
       "Confirmed mobile, arrival, and front-desk kiosk check-in and attendance",
-      "0.0% platform markup on shop, private lesson, and event payments through Stripe",
+      "Shop, private lesson, and event payments through Stripe into the gym's own account, with 0.0% platform markup for founding members (first 10 gyms)",
       "Front desk payment tracking for cash, checks, and Zelle, with who is behind and freezes between dates",
       "Adult and kids belt and stripe tracking that follows the IBJJF belt system",
       "Branded gym mobile app included",

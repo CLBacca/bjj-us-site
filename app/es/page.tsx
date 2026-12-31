@@ -13,7 +13,7 @@ import {
 const PATH = "es/"
 const TITLE = "App y Software para Academias de Jiu-Jitsu en EE. UU. | BJJ-US"
 const DESCRIPTION =
-  "App para tu academia de Jiu-Jitsu en EE. UU.: check-in confirmado, cinturones IBJJF, videos de técnicas, waivers y 0.0% de recargo en tienda y eventos."
+  "App para tu academia de Jiu-Jitsu en EE. UU.: check-in confirmado, cinturones IBJJF, videos de técnicas, waivers y pagos directo a tu cuenta de Stripe."
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -50,7 +50,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿Qué es BJJ-US?",
     answer:
-      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales y pagos de tienda, clases privadas y eventos con Stripe sin recargo de plataforma (0.0%).",
+      "BJJ-US es una plataforma de gestión y app móvil con la marca de tu academia diseñada exclusivamente para escuelas de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-in confirmado, seguimiento de cinturones y rayas, biblioteca de videos, exenciones digitales y pagos de tienda, clases privadas y eventos con Stripe, directo a la cuenta de tu academia (0.0% de recargo de plataforma para los miembros fundadores).",
   },
   {
     question: "¿La app está disponible en español, inglés y portugués?",
@@ -60,7 +60,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿BJJ-US cobra un porcentaje adicional sobre los pagos de Stripe?",
     answer:
-      "No. Los pagos con tarjeta van a la cuenta de Stripe de tu propia academia, con 0.0% de recargo de plataforma en la tienda, las clases privadas y los seminarios pagos. Solo pagas las comisiones estándar de Stripe.",
+      "No para los miembros fundadores. Los pagos con tarjeta van a la cuenta de Stripe de tu propia academia, y las primeras 10 academias pagan 0.0% de recargo de plataforma en la tienda, las clases privadas y los seminarios pagos: solo las comisiones estándar de Stripe. Para otras academias, escribe a support@bjj-us.com.",
   },
   {
     question: "¿Cómo funciona el seguimiento de cinturones y rayas?",
@@ -96,7 +96,7 @@ export default function SpanishPage() {
         title="La app que pone tu academia de Jiu-Jitsu en tu bolsillo"
         intro={
           <p>
-            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales y pagos de tienda y eventos al <strong>0.0% de recargo</strong>—todo con el nombre, logo y colores de tu escuela.
+            <strong>BJJ-US</strong> está creado exclusivamente para academias de Brazilian Jiu-Jitsu en Estados Unidos: horarios, check-ins confirmados, progreso de cinturones y rayas, videos de técnicas, exenciones digitales y pagos de tienda y eventos directo a la cuenta de Stripe de tu academia—todo con el nombre, logo y colores de tu escuela.
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Español", PATH), webPageEs, faqJsonLd(FAQS)]}
@@ -123,7 +123,7 @@ export default function SpanishPage() {
               <strong>Videos de técnicas, enfoque semanal y temporizador:</strong> biblioteca de lecciones de tus profesores, enfoque semanal por programa (Gi, No-Gi, Mujeres, Kids Gi, Kids No-Gi), glosario privado de tu academia y temporizador de rounds—sin anuncios ni redes sociales.
             </li>
             <li>
-              <strong>0.0% de recargo en tienda, clases y eventos:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, sin perder un porcentaje en comisiones de software.
+              <strong>0.0% de recargo para los miembros fundadores:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, y las primeras 10 academias no pierden ningún porcentaje en comisiones de software.
             </li>
             <li>
               <strong>Pagos en recepción:</strong> anota el efectivo, cheque, Zelle, Venmo o transferencia que recibe tu academia, y mira quién está atrasado, a quién le toca pagar en los próximos 7 días y cuánto debe cada alumno. BJJ-US no le cobra a nadie ahí: solo registra lo que recibió tu academia. También puedes congelar una membresía entre dos fechas.

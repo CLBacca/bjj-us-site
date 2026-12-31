@@ -33,17 +33,17 @@ export function BillingSavingsCalculator() {
       <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-[#E63946]">
-            0.0% markup calculator
+            Founding member calculator
           </p>
           <h2
             id="savings-calc-heading"
             className="mt-1 text-2xl font-bold tracking-tight text-white"
           >
-            See what percentage markups cost your gym
+            See what a percentage markup costs your gym
           </h2>
         </div>
         <p className="text-xs text-zinc-400">
-          Compares 0.0% BJJ-US platform markup vs. typical SaaS payment markups
+          Founding members (first 10 gyms) pay 0.0% BJJ-US markup; compared with typical software payment markups
         </p>
       </div>
 
@@ -106,10 +106,10 @@ export function BillingSavingsCalculator() {
         <div className="flex flex-col justify-between rounded-xl border border-[#E63946]/30 bg-[#0E0E11] p-6">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-              Kept by your academy with 0.0% markup
+              Kept by a founding gym with 0.0% markup
             </p>
             <div className="mt-3 flex items-baseline gap-3">
-              <span className="font-[family-name:var(--font-mono)] text-4xl font-bold text-white tabular-nums">
+              <span className="font-[family-name:var(--font-display)] text-4xl font-bold leading-none tracking-tight text-white">
                 {formatUsd(annualSaved)}
               </span>
               <span className="text-sm text-zinc-400">/ year</span>
@@ -123,7 +123,7 @@ export function BillingSavingsCalculator() {
             </p>
           </div>
           <p className="mt-5 border-t border-white/10 pt-3 text-xs text-zinc-500">
-            Standard Stripe card processing fees still apply directly between your gym and Stripe. BJJ-US adds 0.0%.
+            Standard Stripe card processing fees still apply directly between your gym and Stripe. For founding members, BJJ-US adds 0.0%.
           </p>
         </div>
       </div>

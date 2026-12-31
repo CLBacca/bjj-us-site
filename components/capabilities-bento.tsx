@@ -75,18 +75,18 @@ export function CapabilitiesBento() {
           </div>
         </article>
 
-        {/* 02. Zero-markup payments (col-span-1) */}
+        {/* 02. Card payments, 0.0% markup for founding members (col-span-1) */}
         <article className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#18181B] p-6 sm:p-8">
           <div>
-            <h3 className="text-xl font-bold text-white">02. Zero-Markup Card Payments</h3>
+            <h3 className="text-xl font-bold text-white">02. Card Payments to Your Own Stripe</h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              Sell gear, private lessons, and seminar spots in the app. Card payments go to your gym&rsquo;s own Stripe account with 0.0% platform markup, so you pay only Stripe&rsquo;s standard card fees.
+              Sell gear, private lessons, and seminar spots in the app. Card payments go to your gym&rsquo;s own Stripe account. Our founding members, the first 10 gyms, pay 0.0% BJJ-US markup: only Stripe&rsquo;s standard card fees.
             </p>
           </div>
 
           <div className="mt-8 border-t border-white/10 pt-6">
             <div className="flex items-baseline justify-between gap-4">
-              <span className="text-xs text-zinc-400">Platform markup</span>
+              <span className="text-xs text-zinc-400">Founding members&rsquo; markup</span>
               <span className="font-[family-name:var(--font-display)] text-4xl font-bold leading-none tracking-tight text-white">
                 0.0%
               </span>
@@ -96,7 +96,7 @@ export function CapabilitiesBento() {
               <CheckItem>Private lessons &amp; lesson packs</CheckItem>
               <CheckItem>Paid event &amp; seminar sign-ups</CheckItem>
             </ul>
-            <MoreLink href="/bjj-gym-billing/">Zero-markup payments &amp; savings</MoreLink>
+            <MoreLink href="/bjj-gym-billing/">Card payments &amp; founding offer</MoreLink>
           </div>
         </article>
 

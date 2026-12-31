@@ -18,7 +18,7 @@ import { TRIAL_DAYS } from "@/lib/trial"
 // category as a whole. No BJJ-US prices.
 
 const DESCRIPTION =
-  "BJJ-US vs. general gym software: IBJJF belt tracking, confirmed check-ins, an app with your gym's name and logo, and 0.0% markup on shop and event payments."
+  "BJJ-US vs. general gym software: IBJJF belt tracking, confirmed check-ins, an app with your gym's name and logo, and payments to your own Stripe account."
 
 export const metadata: Metadata = pageMetadata({
   path: "compare/",
@@ -54,7 +54,7 @@ const ROWS = [
   },
   {
     feature: "Payments",
-    bjjUs: "Shop, private lesson and event payments go to your gym's own Stripe account, with 0.0% platform markup.",
+    bjjUs: "Shop, private lesson and event payments go to your gym's own Stripe account; founding members (our first 10 gyms) pay 0.0% platform markup.",
     other: "Varies: some add a percentage on top of card fees or push their own payment processing.",
   },
   {
@@ -73,7 +73,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US charge a markup on Stripe payments?",
     answer:
-      "No. Card payments go to your gym's own Stripe account, and BJJ-US adds 0.0% on shop orders, private lessons and event sign-ups. You pay only Stripe's standard processing fees.",
+      "Not for our founding members. Card payments go to your gym's own Stripe account, and for our first 10 gyms BJJ-US adds 0.0% on shop orders, private lessons and event sign-ups: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "How does BJJ-US track belts and stripes?",
@@ -114,7 +114,7 @@ export default function ComparePage() {
       title="BJJ-US vs. general gym software"
       intro={
         <p>
-          Most gym software is built for every kind of gym, from yoga studios to fitness centers. BJJ-US is built only for Brazilian jiu-jitsu academies: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym&rsquo;s name and logo, and shop, lesson and event payments with 0.0% platform markup.
+          Most gym software is built for every kind of gym, from yoga studios to fitness centers. BJJ-US is built only for Brazilian jiu-jitsu academies: belt tracking that follows the IBJJF belt system, confirmed check-ins, a member app with your gym&rsquo;s name and logo, and shop, lesson and event payments to your gym&rsquo;s own Stripe account.
         </p>
       }
       jsonLd={structuredData}
@@ -195,9 +195,9 @@ export default function ComparePage() {
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-white">0.0% platform markup</h3>
+            <h3 className="text-lg font-semibold text-white">0.0% markup for founding members</h3>
             <p className="mt-2 text-sm leading-relaxed text-zinc-300">
-              Payments go to your gym&rsquo;s own Stripe account. BJJ-US adds nothing on shop orders, private lessons or event sign-ups; you pay only Stripe&rsquo;s standard fees.
+              Payments go to your gym&rsquo;s own Stripe account. For our first 10 gyms, BJJ-US adds nothing on shop orders, private lessons or event sign-ups; they pay only Stripe&rsquo;s standard fees.
             </p>
           </div>
         </section>

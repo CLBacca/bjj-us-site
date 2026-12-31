@@ -15,20 +15,20 @@ import {
 
 const PATH = "bjj-gym-billing/"
 const DESCRIPTION =
-  "Card payments for BJJ gyms with 0.0% platform markup, paid to your gym's own Stripe account, plus cash, check and Zelle tracking at the front desk."
+  "Card payments for BJJ gyms, paid to your own Stripe account, with 0.0% markup for founding members, plus cash, check and Zelle tracking at the desk."
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Zero-Markup Stripe Payments for Your BJJ Gym | BJJ-US",
+  title: "BJJ Gym Card Payments: 0.0% for Founding Members | BJJ-US",
   description: DESCRIPTION,
-  ogTitle: "BJJ-US: Zero-markup Stripe payments for BJJ academies",
+  ogTitle: "BJJ-US: Card payments for BJJ academies, 0.0% for founding members",
 })
 
 const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US charge a percentage markup on Stripe payments?",
     answer:
-      "No. BJJ-US adds 0.0% on pro-shop purchases, private lessons, and paid seminar or event sign-ups. You pay only Stripe's standard card processing fees.",
+      "Not for our founding members. For our first 10 gyms, BJJ-US adds 0.0% on pro-shop purchases, private lessons, and paid seminar or event sign-ups: only Stripe's standard card processing fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "Who receives the payouts and owns the Stripe account?",
@@ -38,7 +38,7 @@ const FAQS: FaqItem[] = [
   {
     question: "What can my academy sell through BJJ-US?",
     answer:
-      "Pro-shop items such as gis, rashguards, and belts, private and semi-private lessons, and paid events including seminars, camps, and in-house competitions—all with 0.0% platform surcharge.",
+      "Pro-shop items such as gis, rashguards, and belts, private and semi-private lessons, and paid events including seminars, camps, and in-house competitions.",
   },
   {
     question: "Can BJJ-US track members who pay cash, check or Zelle?",
@@ -71,17 +71,17 @@ export default function BillingPage() {
   return (
     <ContentPage
       crumb="Payments"
-      eyebrow="Zero-markup payments"
-      title="Zero-markup Stripe payments for BJJ gyms"
+      eyebrow="Card payments"
+      title="Stripe card payments for BJJ gyms"
       intro={
         <p>
-          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app with <strong>0.0% platform markup</strong>. Card payments go to your academy&rsquo;s own Stripe account, and you pay only Stripe&rsquo;s standard processing fees.
+          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <strong>founding members</strong>, the first 10 gyms, pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
         </p>
       }
       jsonLd={[
         breadcrumbJsonLd("Payments", PATH),
         webPageJsonLd({
-          name: "Zero-Markup Stripe Payments for Your BJJ Gym",
+          name: "Stripe Card Payments for Your BJJ Gym",
           path: PATH,
           description: DESCRIPTION,
           dateModified: "2026-12-30",
@@ -94,11 +94,11 @@ export default function BillingPage() {
       <div className={prose}>
         <h2>Your Stripe account, direct payouts</h2>
         <p>
-          Many gym platforms add a hidden percentage surcharge on top of card fees or lock academies into proprietary payment processors. With BJJ-US, the Stripe account is your academy&rsquo;s own:
+          With BJJ-US, card payments run on your academy&rsquo;s own Stripe account:
         </p>
         <ul>
           <li>
-            <strong>0.0% BJJ-US surcharge</strong> on pro-shop items, private lessons, and paid events.
+            <strong>0.0% BJJ-US markup for founding members</strong> (our first 10 gyms) on pro-shop items, private lessons, and paid events.
           </li>
           <li>
             <strong>Direct payouts</strong> straight from Stripe into your academy&rsquo;s bank account.
@@ -114,7 +114,7 @@ export default function BillingPage() {
         <h2>Pro-shop, private lessons, and seminars in one place</h2>
         <ul>
           <li>
-            <strong>Pro-shop gear:</strong> Sell academy gis, rashguards, shorts, and patches directly inside your branded member app without losing a percentage to platform fees.
+            <strong>Pro-shop gear:</strong> Sell academy gis, rashguards, shorts, and patches directly inside your branded member app.
           </li>
           <li>
             <strong>Private lessons &amp; packs:</strong> Members book a professor&rsquo;s free time and pay by card, with a lesson pack, or at the desk.

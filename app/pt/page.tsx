@@ -13,7 +13,7 @@ import {
 const PATH = "pt/"
 const TITLE = "App e Software para Academia de Jiu-Jitsu nos EUA | BJJ-US"
 const DESCRIPTION =
-  "App com a marca da sua academia de Jiu-Jitsu nos EUA: check-in confirmado, faixas e graus IBJJF, vídeos de técnicas e 0,0% de taxa extra na loja e em eventos."
+  "App com a marca da sua academia de Jiu-Jitsu nos EUA: check-in confirmado, faixas e graus IBJJF, vídeos de técnicas e pagamentos direto na sua conta Stripe."
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -50,7 +50,7 @@ const FAQS: FaqItem[] = [
   {
     question: "O que é o BJJ-US?",
     answer:
-      "BJJ-US é a plataforma e o aplicativo com a marca da sua academia feito exclusivamente para escolas de Brazilian Jiu-Jitsu nos Estados Unidos: horários, check-in confirmado, progresso de faixas e graus, biblioteca de vídeos, termos digitais e pagamentos da loja, das aulas particulares e dos eventos via Stripe com 0,0% de taxa da plataforma.",
+      "BJJ-US é a plataforma e o aplicativo com a marca da sua academia feito exclusivamente para escolas de Brazilian Jiu-Jitsu nos Estados Unidos: horários, check-in confirmado, progresso de faixas e graus, biblioteca de vídeos, termos digitais e pagamentos da loja, das aulas particulares e dos eventos via Stripe, direto na conta da academia (0,0% de taxa da plataforma para os membros fundadores).",
   },
   {
     question: "O aplicativo funciona em português, inglês e espanhol?",
@@ -60,7 +60,7 @@ const FAQS: FaqItem[] = [
   {
     question: "O BJJ-US cobra porcentagem sobre os pagamentos no Stripe?",
     answer:
-      "Não. Os pagamentos com cartão vão para a conta Stripe da própria academia, com 0,0% de taxa extra da plataforma em produtos da loja, aulas particulares e seminários pagos. Você paga apenas as taxas padrão do Stripe.",
+      "Não para os membros fundadores. Os pagamentos com cartão vão para a conta Stripe da própria academia, e as 10 primeiras academias pagam 0,0% de taxa extra da plataforma em produtos da loja, aulas particulares e seminários pagos: só as taxas padrão do Stripe. Para as outras academias, escreva para support@bjj-us.com.",
   },
   {
     question: "Como funciona o controle de faixas e graus?",
@@ -96,7 +96,7 @@ export default function PortuguesePage() {
         title="O app da sua academia de Jiu-Jitsu no bolso"
         intro={
           <p>
-            O <strong>BJJ-US</strong> foi feito exclusivamente para academias de Brazilian Jiu-Jitsu nos Estados Unidos: aulas, check-ins confirmados, evolução de faixas e graus, vídeos de técnicas, termos digitais e pagamentos da loja e dos eventos com <strong>0,0% de taxa extra</strong>—tudo com o nome, o logo e as cores da sua escola.
+            O <strong>BJJ-US</strong> foi feito exclusivamente para academias de Brazilian Jiu-Jitsu nos Estados Unidos: aulas, check-ins confirmados, evolução de faixas e graus, vídeos de técnicas, termos digitais e pagamentos da loja e dos eventos direto na conta Stripe da academia—tudo com o nome, o logo e as cores da sua escola.
           </p>
         }
         jsonLd={[breadcrumbJsonLd("Português", PATH), webPagePt, faqJsonLd(FAQS)]}
@@ -123,7 +123,7 @@ export default function PortuguesePage() {
               <strong>Vídeos de técnicas, foco semanal e cronômetro:</strong> biblioteca de aulas dos professores, foco da semana por turma (Gi, No-Gi, Feminino, Kids Gi, Kids No-Gi), glossário próprio da academia e cronômetro de rounds sem feed social nem anúncios.
             </li>
             <li>
-              <strong>0,0% de taxa extra na loja, nas aulas e nos eventos:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, sem repassar porcentagem para o software.
+              <strong>0,0% de taxa extra para os membros fundadores:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, e as 10 primeiras academias não repassam nenhuma porcentagem para o software.
             </li>
             <li>
               <strong>Pagamentos na recepção:</strong> anote o dinheiro, cheque, Zelle, Venmo ou transferência que a academia recebe, e veja quem está atrasado, quem vence nos próximos 7 dias e quanto cada aluno deve. O BJJ-US não cobra ninguém ali: só registra o que a academia recebeu. Também dá para congelar uma matrícula entre duas datas.

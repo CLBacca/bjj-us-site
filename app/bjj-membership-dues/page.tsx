@@ -14,7 +14,7 @@ import {
 
 // Members' dues: JJ APP src/dues.py, dues_router.py and dues_page.py, and the
 // payer's page in public/pay/. Every claim here is what that code does; no fee
-// is claimed for dues (the shop, lesson and event 0.0% is on /bjj-gym-billing/).
+// is claimed for dues (the founding members' shop, lesson and event 0.0% is on /bjj-gym-billing/).
 // COMING SOON until Stripe Connect is on in production (STRIPE_CONNECT_CLIENT_ID
 // on Render): the backend refuses dues without it. When it's on, take "coming
 // soon" off here and in every page that links here (see README).

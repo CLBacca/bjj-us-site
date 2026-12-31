@@ -8,7 +8,7 @@ import { FOOTER, HOME, NAV, type Lang } from "@/lib/i18n"
 const FEATURE_LINKS = [
   { href: "/bjj-attendance-app/", label: "Attendance" },
   { href: "/bjj-belt-tracking/", label: "Belt tracking" },
-  { href: "/bjj-gym-billing/", label: "Zero-markup payments" },
+  { href: "/bjj-gym-billing/", label: "Card payments" },
   { href: "/bjj-membership-dues/", label: "Membership dues (soon)" },
   { href: "/bjj-gym-waivers/", label: "Waivers" },
   { href: "/branded-gym-app/", label: "Branded app" },

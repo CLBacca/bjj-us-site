@@ -98,7 +98,7 @@ export default function RoundTimerPage() {
       ]}
       cta={{
         title: "Want this timer inside your gym's own branded app?",
-        text: "BJJ-US puts the round timer, class schedules, confirmed check-ins, IBJJF-aligned belt tracking, technique videos, and zero-markup shop and event payments in one app branded for your academy.",
+        text: "BJJ-US puts the round timer, class schedules, confirmed check-ins, IBJJF-aligned belt tracking, technique videos, and shop and event payments in one app branded for your academy.",
       }}
     >
       <BjjRoundTimer />
@@ -141,7 +141,7 @@ export default function RoundTimerPage() {
             { href: "/branded-gym-app/", label: "Branded gym app" },
             { href: "/bjj-attendance-app/", label: "Attendance" },
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
-            { href: "/bjj-gym-billing/", label: "Zero-markup payments" },
+            { href: "/bjj-gym-billing/", label: "Card payments" },
             { href: "/compare/", label: "Compare" },
             { href: "/", label: "Home" },
           ]}
