@@ -1,6 +1,7 @@
 import Image from "next/image"
 import logo from "@/public/assets/logo.svg"
 import { APP_STORE_URL } from "@/lib/app-store"
+import { SUPPORT_PHONE, SUPPORT_PHONE_TEL } from "@/lib/site-form"
 import { FOOTER, HOME, NAV, type Lang } from "@/lib/i18n"
 
 // Links every public page: the Next content pages (features, families,
@@ -41,6 +42,12 @@ export function Footer({ lang = "en" }: { lang?: Lang }) {
             className="mt-4 inline-block text-xs text-zinc-300 underline-offset-4 hover:underline"
           >
             support@bjj-us.com
+          </a>
+          <a
+            href={`tel:${SUPPORT_PHONE_TEL}`}
+            className="mt-1.5 block w-fit text-xs text-zinc-300 underline-offset-4 hover:underline"
+          >
+            {SUPPORT_PHONE}
           </a>
           <a
             href={APP_STORE_URL}

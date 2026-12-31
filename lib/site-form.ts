@@ -1,4 +1,7 @@
 export const SUPPORT_EMAIL = "support@bjj-us.com"
+// The public phone line (user, 2026-12-30), shown and dialled.
+export const SUPPORT_PHONE = "(984) 369-5010"
+export const SUPPORT_PHONE_TEL = "+19843695010"
 
 export type SendResult = "sent" | "tooMany" | "failed"
 

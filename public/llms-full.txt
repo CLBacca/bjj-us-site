@@ -25,7 +25,7 @@ Last updated: 2026-12-30
 | **Apple Health** | Optional write-only Martial Arts workout logging on iPhone for confirmed classes, with optional on-device calorie estimates |
 | **Onboarding** | Same-day gym setup; member import on admin.bjj-us.com from any gym system's CSV export or the BJJ-US template (names, birth dates, belts, stripes, parent links, start dates, plans); class history import so past training days count toward promotions |
 | **Hosting & privacy** | All data stored and processed in the United States; database-level isolation per gym; no ads; no data selling; on-device location comparison |
-| **Pricing & trial** | 14-day free trial for every gym; free app for members; founding members (the first 10 gyms) pay 0.0% markup on shop, lesson and event payments (and on dues once automatic dues open); pricing provided on request via support@bjj-us.com or live demo at https://cal.com/bjj-us/demo |
+| **Pricing & trial** | 14-day free trial for every gym; free app for members; founding members (the first 10 gyms) pay 0.0% markup on shop, lesson and event payments (and on dues once automatic dues open); pricing provided on request via support@bjj-us.com, by phone at (984) 369-5010, or live demo at https://cal.com/bjj-us/demo |
 
 ---
 

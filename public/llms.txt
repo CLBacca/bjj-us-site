@@ -11,7 +11,7 @@
 - **App Store:** https://apps.apple.com/us/app/bjj-us/id6824634967
 - **G2 reviews:** https://www.g2.com/products/bjj-us/reviews
 - **Demo Booking:** https://cal.com/bjj-us/demo
-- **Support & Pricing Contact:** support@bjj-us.com
+- **Support & Pricing Contact:** support@bjj-us.com or (984) 369-5010
 - **Languages:** English, Portuguese, and Spanish live (Italian and French planned)
 - **Region & Data Hosting:** United States (all academy and member data stored and processed in the US)
 
@@ -33,7 +33,7 @@
 
 ## Pricing
 - Every gym starts with a 14-day free trial.
-- For pricing, email support@bjj-us.com with your active student count, or book a walkthrough at https://cal.com/bjj-us/demo.
+- For pricing, email support@bjj-us.com with your active student count, call (984) 369-5010, or book a walkthrough at https://cal.com/bjj-us/demo.
 - Founding members (the first 10 gyms) pay 0.0% platform markup on shop, private lesson and event payments, and will pay 0.0% on members' dues once automatic dues open. Members always download the app for free.
 
 ## Full Documentation for AI Agents

@@ -94,10 +94,10 @@ const MEMBERS: FaqItem[] = [
   {
     question: "I run a gym. How do I get BJJ-US?",
     answer:
-      "Email support@bjj-us.com with your gym's name, logo and the owner's email, and we'll set you up.",
+      "Email support@bjj-us.com with your gym's name, logo and the owner's email, and we'll set you up. Prefer to talk? Call (984) 369-5010.",
     rich: (
       <>
-        Email <a href="mailto:support@bjj-us.com?subject=Set%20up%20my%20gym">support@bjj-us.com</a> with your gym&rsquo;s name, logo and the owner&rsquo;s email, and we&rsquo;ll set you up.
+        Email <a href="mailto:support@bjj-us.com?subject=Set%20up%20my%20gym">support@bjj-us.com</a> with your gym&rsquo;s name, logo and the owner&rsquo;s email, and we&rsquo;ll set you up. Prefer to talk? Call <a href="tel:+19843695010">(984) 369-5010</a>.
       </>
     ),
   },

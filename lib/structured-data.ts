@@ -23,10 +23,12 @@ export const homeStructuredData = [
     url: SITE,
     logo: `${SITE}assets/logo.png`,
     email: "support@bjj-us.com",
+    telephone: "+1-984-369-5010",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",
       email: "support@bjj-us.com",
+      telephone: "+1-984-369-5010",
       areaServed: "US",
       availableLanguage: ["English", "Portuguese", "Spanish"],
     },
