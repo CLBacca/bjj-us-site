@@ -40,7 +40,7 @@ const CAPABILITY_ROWS = [
   },
   {
     area: "Platforms",
-    detail: "iOS member app (live on the App Store), Web admin & professor console (admin.bjj-us.com), and Android (coming soon).",
+    detail: "iOS member app (live on the App Store), Web admin & professor console (admin.bjj-us.com), and Android (under test phase, coming soon).",
   },
   {
     area: "Check-in & attendance",
