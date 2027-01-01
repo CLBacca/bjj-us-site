@@ -53,7 +53,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can BJJ-US collect my members' monthly dues?",
     answer:
-      "Yes. Each payer agrees on their own page and pays by card or bank account into your gym's own Stripe account. Our first 5 gyms, our founding members, pay 0.0% BJJ-US markup on dues too.",
+      "Yes. We set it up with you when you join. Each payer agrees on their own page and pays by card or bank account into your gym's own Stripe account. Our first 5 gyms, our founding members, pay 0.0% BJJ-US markup on dues too.",
   },
   {
     question: "How do parents pay for kids' events or gear?",
@@ -148,7 +148,7 @@ export default function BillingPage() {
 
         <h2>Members&rsquo; dues, charged automatically</h2>
         <p>
-          Charge your members&rsquo; dues on schedule too. Each payer agrees to the amount, how often and the first date on their own page, and pays by card or bank account into your gym&rsquo;s own Stripe account. Our first 5 gyms, our founding members, pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues work</a>.
+          Charge your members&rsquo; dues on schedule too. We set it up with you when you join. Each payer agrees to the amount, how often and the first date on their own page, and pays by card or bank account into your gym&rsquo;s own Stripe account. Our first 5 gyms, our founding members, pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues work</a>.
         </p>
 
         <h2>Built for transparent BJJ academy operations</h2>

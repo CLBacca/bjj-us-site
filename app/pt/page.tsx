@@ -129,7 +129,7 @@ export default function PortuguesePage() {
               <strong>Pagamentos na recepção:</strong> anote o dinheiro, cheque, Zelle, Venmo ou transferência que a academia recebe, e veja quem está atrasado, quem vence nos próximos 7 dias e quanto cada aluno deve. O BJJ-US não cobra ninguém ali: só registra o que a academia recebeu. Também dá para congelar uma matrícula entre duas datas.
             </li>
             <li>
-              <strong>Mensalidades automáticas:</strong> cada aluno ou responsável aprova o valor, a frequência e a primeira data na própria página e cadastra um cartão ou conta bancária; o Stripe cobra na data certa, direto na conta Stripe da academia. As 5 primeiras academias, nossos membros fundadores, têm 0,0% de taxa do BJJ-US nas mensalidades.
+              <strong>Mensalidades automáticas:</strong> configuramos com você quando a academia começa. Cada aluno ou responsável aprova o valor, a frequência e a primeira data na própria página e cadastra um cartão ou conta bancária; o Stripe cobra na data certa, direto na conta Stripe da academia. As 5 primeiras academias, nossos membros fundadores, têm 0,0% de taxa do BJJ-US nas mensalidades.
             </li>
             <li>
               <strong>Termos digitais (waivers) e contas de família:</strong> alunos experimentais assinam o termo online antes da primeira aula, e pais gerenciam filhos menores de 16 anos em um único login.

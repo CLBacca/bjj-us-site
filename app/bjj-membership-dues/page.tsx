@@ -16,7 +16,9 @@ import {
 // payer's page in public/pay/. Every claim here is what that code does; no fee
 // is claimed for dues (the founding members' shop, lesson and event 0.0% is on /bjj-gym-billing/).
 // Needs Stripe Connect on in production (STRIPE_CONNECT_CLIENT_ID on Render):
-// the backend refuses dues without it.
+// the backend refuses dues without it. Still off on 2027-01-01: the owner chose
+// to say it's available and switch it on with the first gym that joins, so the
+// page says we set it up with each gym.
 const PATH = "bjj-membership-dues/"
 const DESCRIPTION =
   "Automatic BJJ membership dues. Each payer agrees on their own page and pays by card or bank account, straight into your gym's Stripe account."
@@ -32,7 +34,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can BJJ-US collect my members' monthly dues automatically?",
     answer:
-      "Yes. Connect your gym's own Stripe account, then ask your members from the Dues page on the admin website. Once a payer agrees, Stripe charges their card or bank account on schedule, and the money goes to your gym's own Stripe account.",
+      "Yes. We set it up with you and connect your gym's own Stripe account. Then you ask your members from the Dues page on the admin website. Once a payer agrees, Stripe charges their card or bank account on schedule, and the money goes to your gym's own Stripe account.",
   },
   {
     question: "Is anyone charged without agreeing?",
@@ -82,7 +84,7 @@ export default function MembershipDuesPage() {
           <p>
             Charge your members&rsquo; dues automatically, weekly to yearly. Each payer agrees to the amount, how
             often they pay and the first date on their own page, and the money goes to your gym&rsquo;s own Stripe
-            account.
+            account. We set it up with you when you join.
           </p>
           <p>
             Some members pay by cash, check or Zelle? Track those, and who is behind, with{" "}
@@ -105,7 +107,8 @@ export default function MembershipDuesPage() {
         <h2>How it works</h2>
         <ol>
           <li>
-            <strong>Connect your Stripe account.</strong> Link the one your gym already has, or create one.
+            <strong>We connect your Stripe account.</strong> We do it with you, with the account your gym already has or a
+            new one.
           </li>
           <li>
             <strong>Write how a member cancels.</strong> Your words appear in every payment agreement, so payers know
