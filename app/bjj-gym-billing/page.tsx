@@ -28,7 +28,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US charge a percentage markup on Stripe payments?",
     answer:
-      "Not for our founding members. For our first 10 gyms, BJJ-US adds 0.0% on pro-shop purchases, private lessons, and paid seminar or event sign-ups: only Stripe's standard card processing fees. For other gyms, email support@bjj-us.com.",
+      "Not for our founding members. For our first 5 gyms, BJJ-US adds 0.0% on pro-shop purchases, private lessons, and paid seminar or event sign-ups: only Stripe's standard card processing fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "Who receives the payouts and owns the Stripe account?",
@@ -53,7 +53,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can BJJ-US collect my members' monthly dues?",
     answer:
-      "Not yet: automatic dues are coming soon. Each payer will agree on their own page and pay by card or bank account into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues too.",
+      "Not yet: automatic dues are coming soon. Each payer will agree on their own page and pay by card or bank account into your gym's own Stripe account. Our first 5 gyms, our founding members, will pay 0.0% BJJ-US markup on dues too.",
   },
   {
     question: "How do parents pay for kids' events or gear?",
@@ -75,7 +75,7 @@ export default function BillingPage() {
       title="Stripe card payments for BJJ gyms"
       intro={
         <p>
-          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <strong>founding members</strong>, the first 10 gyms, pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
+          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <strong>founding members</strong>, the first 5 gyms, pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
         </p>
       }
       jsonLd={[
@@ -98,7 +98,7 @@ export default function BillingPage() {
         </p>
         <ul>
           <li>
-            <strong>0.0% BJJ-US markup for founding members</strong> (our first 10 gyms) on pro-shop items, private lessons, and paid events.
+            <strong>0.0% BJJ-US markup for founding members</strong> (our first 5 gyms) on pro-shop items, private lessons, and paid events.
           </li>
           <li>
             <strong>Direct payouts</strong> straight from Stripe into your academy&rsquo;s bank account.
@@ -148,7 +148,7 @@ export default function BillingPage() {
 
         <h2>Members&rsquo; dues, charged automatically: coming soon</h2>
         <p>
-          Soon BJJ-US will also charge your members&rsquo; dues on schedule. Each payer will agree to the amount, how often and the first date on their own page, and pay by card or bank account into your gym&rsquo;s own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues will work</a>.
+          Soon BJJ-US will also charge your members&rsquo; dues on schedule. Each payer will agree to the amount, how often and the first date on their own page, and pay by card or bank account into your gym&rsquo;s own Stripe account. Our first 5 gyms, our founding members, will pay 0.0% BJJ-US markup on dues too. <a href="/bjj-membership-dues/">How automatic membership dues will work</a>.
         </p>
 
         <h2>Built for transparent BJJ academy operations</h2>

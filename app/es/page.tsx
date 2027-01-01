@@ -60,7 +60,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿BJJ-US cobra un porcentaje adicional sobre los pagos de Stripe?",
     answer:
-      "No para los miembros fundadores. Los pagos con tarjeta van a la cuenta de Stripe de tu propia academia, y las primeras 10 academias pagan 0.0% de recargo de plataforma en la tienda, las clases privadas y los seminarios pagos: solo las comisiones estándar de Stripe. Para otras academias, escribe a support@bjj-us.com.",
+      "No para los miembros fundadores. Los pagos con tarjeta van a la cuenta de Stripe de tu propia academia, y las primeras 5 academias pagan 0.0% de recargo de plataforma en la tienda, las clases privadas y los seminarios pagos: solo las comisiones estándar de Stripe. Para otras academias, escribe a support@bjj-us.com.",
   },
   {
     question: "¿Cómo funciona el seguimiento de cinturones y rayas?",
@@ -123,13 +123,13 @@ export default function SpanishPage() {
               <strong>Videos de técnicas, enfoque semanal y temporizador:</strong> biblioteca de lecciones de tus profesores, enfoque semanal por programa (Gi, No-Gi, Mujeres, Kids Gi, Kids No-Gi), glosario privado de tu academia y temporizador de rounds—sin anuncios ni redes sociales.
             </li>
             <li>
-              <strong>0.0% de recargo para los miembros fundadores:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, y las primeras 10 academias no pierden ningún porcentaje en comisiones de software.
+              <strong>0.0% de recargo para los miembros fundadores:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, y las primeras 5 academias no pierden ningún porcentaje en comisiones de software.
             </li>
             <li>
               <strong>Pagos en recepción:</strong> anota el efectivo, cheque, Zelle, Venmo o transferencia que recibe tu academia, y mira quién está atrasado, a quién le toca pagar en los próximos 7 días y cuánto debe cada alumno. BJJ-US no le cobra a nadie ahí: solo registra lo que recibió tu academia. También puedes congelar una membresía entre dos fechas.
             </li>
             <li>
-              <strong>Cuotas automáticas (próximamente):</strong> cada alumno o padre va a aceptar el monto, la frecuencia y la primera fecha en su propia página y agregar una tarjeta o cuenta bancaria; Stripe va a cobrar a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 10 academias, nuestros miembros fundadores, van a tener 0.0% de recargo de BJJ-US en las cuotas.
+              <strong>Cuotas automáticas (próximamente):</strong> cada alumno o padre va a aceptar el monto, la frecuencia y la primera fecha en su propia página y agregar una tarjeta o cuenta bancaria; Stripe va a cobrar a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 5 academias, nuestros miembros fundadores, van a tener 0.0% de recargo de BJJ-US en las cuotas.
             </li>
             <li>
               <strong>Exenciones digitales (waivers) y cuentas familiares:</strong> estudiantes de prueba firman online antes de su primera clase, y los padres gestionan a sus hijos menores de 16 años desde un solo inicio de sesión.

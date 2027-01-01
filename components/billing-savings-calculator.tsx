@@ -43,7 +43,7 @@ export function BillingSavingsCalculator() {
           </h2>
         </div>
         <p className="text-xs text-zinc-400">
-          Founding members (first 10 gyms) pay 0.0% BJJ-US markup; compared with typical software payment markups
+          Founding members (first 5 gyms) pay 0.0% BJJ-US markup; compared with typical software payment markups
         </p>
       </div>
 

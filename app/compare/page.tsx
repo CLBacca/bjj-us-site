@@ -54,7 +54,7 @@ const ROWS = [
   },
   {
     feature: "Payments",
-    bjjUs: "Shop, private lesson and event payments go to your gym's own Stripe account; founding members (our first 10 gyms) pay 0.0% platform markup.",
+    bjjUs: "Shop, private lesson and event payments go to your gym's own Stripe account; founding members (our first 5 gyms) pay 0.0% platform markup.",
     other: "Varies: some add a percentage on top of card fees or push their own payment processing.",
   },
   {
@@ -73,7 +73,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US charge a markup on Stripe payments?",
     answer:
-      "Not for our founding members. Card payments go to your gym's own Stripe account, and for our first 10 gyms BJJ-US adds 0.0% on shop orders, private lessons and event sign-ups: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.",
+      "Not for our founding members. Card payments go to your gym's own Stripe account, and for our first 5 gyms BJJ-US adds 0.0% on shop orders, private lessons and event sign-ups: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "How does BJJ-US track belts and stripes?",
@@ -197,7 +197,7 @@ export default function ComparePage() {
           <div>
             <h3 className="text-lg font-semibold text-white">0.0% markup for founding members</h3>
             <p className="mt-2 text-sm leading-relaxed text-zinc-300">
-              Payments go to your gym&rsquo;s own Stripe account. For our first 10 gyms, BJJ-US adds nothing on shop orders, private lessons or event sign-ups; they pay only Stripe&rsquo;s standard fees.
+              Payments go to your gym&rsquo;s own Stripe account. For our first 5 gyms, BJJ-US adds nothing on shop orders, private lessons or event sign-ups; they pay only Stripe&rsquo;s standard fees.
             </p>
           </div>
         </section>

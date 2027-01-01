@@ -43,7 +43,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US take a cut of members' dues?",
     answer:
-      "Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues: only Stripe's standard fees. For other gyms, email support@bjj-us.com.",
+      "Our first 5 gyms, our founding members, will pay 0.0% BJJ-US markup on dues: only Stripe's standard fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "Where does the money go?",
@@ -129,7 +129,7 @@ export default function MembershipDuesPage() {
 
         <h2>Founding members: 0.0% markup on dues</h2>
         <p>
-          Our first 10 gyms are founding members. BJJ-US will add 0.0% to their members&rsquo; dues, so they pay only
+          Our first 5 gyms are founding members. BJJ-US will add 0.0% to their members&rsquo; dues, so they pay only
           Stripe&rsquo;s standard fees. For other gyms, email{" "}
           <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
         </p>

@@ -15,9 +15,9 @@ Last updated: 2026-12-30
 | **Check-in & attendance** | One-tap mobile app check-in (up to 36 hours ahead), optional automatic arrival check-in (with Undo), front-desk kiosk check-in, and professor post-class verification (plus 7-day retroactive edits) |
 | **Belt & stripe tracking** | IBJJF-aligned adult belts (White, Blue, Purple, Brown, Black, Coral, Red) and kids belts through age 15 (White, Gray, Yellow, Orange, Green in white/solid/black variants), up to 4 stripes below black and up to 6 degrees on black; tracked by confirmed training days and months at belt |
 | **Curriculum & training tools** | Professor lesson video library, weekly focus (whole gym or by track: Gi, No-Gi, Women, Kids Gi, Kids No-Gi), illustrated self-defense stories, shared BJJ glossary plus private gym-specific terms, and round timer (Tabata, EMOM, 30/30 templates + custom gym presets) |
-| **Payments & shop** | Card payments for pro-shop gear, private lessons, and paid events/seminars go to the gym's own Stripe account; founding members (the first 10 gyms) pay **0.0% platform markup**. |
+| **Payments & shop** | Card payments for pro-shop gear, private lessons, and paid events/seminars go to the gym's own Stripe account; founding members (the first 5 gyms) pay **0.0% platform markup**. |
 | **Front desk payments** | Gyms write down payments they take themselves (cash, checks, Zelle, Venmo or bank transfers, or their own card machine) on the admin website's Front desk payments page. BJJ-US doesn't charge anyone or touch this money; it shows who is behind, who is due in the next 7 days and what each member owes, with who to contact (the member or a kid's parent). Recording a payment moves the next payment date on; drop-ins and gear sold at the desk can be recorded too; memberships can be frozen between two dates; mistakes are voided, never erased; export to a spreadsheet. |
-| **Membership dues (coming soon)** | Coming soon, not available yet. When dues open, gyms will ask members from the admin website; each payer will agree to the amount, how often (weekly to yearly) and the first date on their own page, add a card or US bank account, and Stripe will charge on schedule into the gym's own Stripe account. Parents will pay for all their kids with one card. Nobody is charged before agreeing. Founding members (the first 10 gyms) will pay 0.0% BJJ-US markup on dues. |
+| **Membership dues (coming soon)** | Coming soon, not available yet. When dues open, gyms will ask members from the admin website; each payer will agree to the amount, how often (weekly to yearly) and the first date on their own page, add a card or US bank account, and Stripe will charge on schedule into the gym's own Stripe account. Parents will pay for all their kids with one card. Nobody is charged before agreeing. Founding members (the first 5 gyms) will pay 0.0% BJJ-US markup on dues. |
 | **Digital waivers** | Editable template pre-filled with gym legal name, address, and state; in-app signing, branded online waiver page for trial students (no account required), parent signing for minors under 18, and versioned signature logs |
 | **Family accounts** | Parents manage children under 16 from one login (check-ins, schedule, belt progress, notifications, waivers); second parent invite supported; optional teen login from age 16 (or earlier with parent permission) |
 | **Safety & focus** | App Store 9+ rating; no member-to-member chat, no public profiles, no social feed, no leaderboards, no ads, no in-app purchases |
@@ -25,7 +25,7 @@ Last updated: 2026-12-30
 | **Apple Health** | Optional write-only Martial Arts workout logging on iPhone for confirmed classes, with optional on-device calorie estimates |
 | **Onboarding** | Same-day gym setup; member import on admin.bjj-us.com from any gym system's CSV export or the BJJ-US template (names, birth dates, belts, stripes, parent links, start dates, plans); class history import so past training days count toward promotions |
 | **Hosting & privacy** | All data stored and processed in the United States; database-level isolation per gym; no ads; no data selling; on-device location comparison |
-| **Pricing & trial** | 14-day free trial for every gym; free app for members; founding members (the first 10 gyms) pay 0.0% markup on shop, lesson and event payments (and on dues once automatic dues open); pricing provided on request via support@bjj-us.com, by phone at (984) 369-5010, or live demo at https://cal.com/bjj-us/demo |
+| **Pricing & trial** | 14-day free trial for every gym; free app for members; founding members (the first 5 gyms) pay 0.0% markup on shop, lesson and event payments (and on dues once automatic dues open); pricing provided on request via support@bjj-us.com, by phone at (984) 369-5010, or live demo at https://cal.com/bjj-us/demo |
 
 ---
 
@@ -51,7 +51,7 @@ BJJ-US counts confirmed training days (one per day trained) and calendar months 
 | **Belts & stripes** | IBJJF belt system built in (adult & kids by age, IBJJF minimum times, training days per stripe/belt) | Generic rank system you configure manually; IBJJF rules usually not built in |
 | **Check-in** | Mobile app, optional automatic arrival check-in, or front-desk kiosk—every check-in is confirmed | Often unconfirmed self check-in or kiosk-only counted as entered |
 | **Member app** | Included free; displays gym's name, logo, and colors via invite code | Often vendor-branded, with custom gym branding as a paid add-on |
-| **Payments** | Shop, private lesson, and event payments go to the gym's own Stripe account; 0.0% platform markup for founding members (first 10 gyms) | Varies; some add percentage markups or proprietary payment processing |
+| **Payments** | Shop, private lesson, and event payments go to the gym's own Stripe account; 0.0% platform markup for founding members (first 5 gyms) | Varies; some add percentage markups or proprietary payment processing |
 | **Languages** | English, Portuguese, and Spanish live (Italian and French coming) | Often English only |
 
 **General gym software may fit better if:** a facility runs many unrelated disciplines (yoga, fitness, karate) alongside BJJ, requires built-in email/SMS marketing automations, or insists on its own standalone App Store listing.
@@ -72,13 +72,13 @@ A: Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs�
 A: Every gym starts with a 14-day free trial. For pricing, email support@bjj-us.com with your number of active students. Members always download the app for free.
 
 **Q: Does BJJ-US charge a markup on Stripe payments?**
-A: Not for our founding members. Card payments go to your gym's own Stripe account, and our first 10 gyms pay 0.0% BJJ-US markup on pro-shop gear, private lessons, and paid seminars or events: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.
+A: Not for our founding members. Card payments go to your gym's own Stripe account, and our first 5 gyms pay 0.0% BJJ-US markup on pro-shop gear, private lessons, and paid seminars or events: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.
 
 **Q: Can BJJ-US track members who pay cash, check or Zelle?**
 A: Yes. Write down each payment you take yourself on Front desk payments, on the admin website: cash, a check, Zelle, Venmo or a transfer, or your own card machine. BJJ-US shows who is behind, who is due in the next 7 days and what each member owes. It doesn't charge anyone there: it only keeps track of what your gym received.
 
 **Q: Can BJJ-US collect members' monthly dues?**
-A: Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.
+A: Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 5 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.
 
 **Q: Does my gym get its own branded app?**
 A: Yes. Members download BJJ-US free and join with your gym's invite code; from then on the app shows your gym's name, logo, and colors. Change them anytime and every member sees the new look immediately, with no app update and no extra fee.

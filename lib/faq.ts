@@ -35,7 +35,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Does BJJ-US charge a markup on Stripe payments?",
     answer:
-      "Not for our founding members. Card payments go to your gym's own Stripe account, and our first 10 gyms pay 0.0% BJJ-US markup on pro-shop gear, private lessons, and paid seminars or events: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.",
+      "Not for our founding members. Card payments go to your gym's own Stripe account, and our first 5 gyms pay 0.0% BJJ-US markup on pro-shop gear, private lessons, and paid seminars or events: only Stripe's standard processing fees. For other gyms, email support@bjj-us.com.",
   },
   {
     question: "Can BJJ-US track members who pay cash, check or Zelle?",
@@ -45,7 +45,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Can BJJ-US collect members' monthly dues?",
     answer:
-      "Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 10 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.",
+      "Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 5 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.",
   },
   {
     question: "Does my gym get its own branded app?",

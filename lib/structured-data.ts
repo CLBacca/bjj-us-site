@@ -60,10 +60,10 @@ export const homeStructuredData = [
     downloadUrl: APP_STORE_URL,
     installUrl: APP_STORE_URL,
     description:
-      "BJJ academy management platform with confirmed mobile, arrival, and front-desk kiosk check-ins, adult and kids belt tracking that follows the IBJJF belt system, technique video library, weekly focus by track, digital waivers, branded member apps, and shop, lesson and event payments into the gym's own Stripe account (0.0% markup for founding members, the first 10 gyms).",
+      "BJJ academy management platform with confirmed mobile, arrival, and front-desk kiosk check-ins, adult and kids belt tracking that follows the IBJJF belt system, technique video library, weekly focus by track, digital waivers, branded member apps, and shop, lesson and event payments into the gym's own Stripe account (0.0% markup for founding members, the first 5 gyms).",
     featureList: [
       "Confirmed mobile, arrival, and front-desk kiosk check-in and attendance",
-      "Shop, private lesson, and event payments through Stripe into the gym's own account, with 0.0% platform markup for founding members (first 10 gyms)",
+      "Shop, private lesson, and event payments through Stripe into the gym's own account, with 0.0% platform markup for founding members (first 5 gyms)",
       "Front desk payment tracking for cash, checks, and Zelle, with who is behind and freezes between dates",
       "Adult and kids belt and stripe tracking that follows the IBJJF belt system",
       "Branded gym mobile app included",

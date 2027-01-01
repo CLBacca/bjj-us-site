@@ -60,7 +60,7 @@ const FAQS: FaqItem[] = [
   {
     question: "O BJJ-US cobra porcentagem sobre os pagamentos no Stripe?",
     answer:
-      "Não para os membros fundadores. Os pagamentos com cartão vão para a conta Stripe da própria academia, e as 10 primeiras academias pagam 0,0% de taxa extra da plataforma em produtos da loja, aulas particulares e seminários pagos: só as taxas padrão do Stripe. Para as outras academias, escreva para support@bjj-us.com.",
+      "Não para os membros fundadores. Os pagamentos com cartão vão para a conta Stripe da própria academia, e as 5 primeiras academias pagam 0,0% de taxa extra da plataforma em produtos da loja, aulas particulares e seminários pagos: só as taxas padrão do Stripe. Para as outras academias, escreva para support@bjj-us.com.",
   },
   {
     question: "Como funciona o controle de faixas e graus?",
@@ -123,13 +123,13 @@ export default function PortuguesePage() {
               <strong>Vídeos de técnicas, foco semanal e cronômetro:</strong> biblioteca de aulas dos professores, foco da semana por turma (Gi, No-Gi, Feminino, Kids Gi, Kids No-Gi), glossário próprio da academia e cronômetro de rounds sem feed social nem anúncios.
             </li>
             <li>
-              <strong>0,0% de taxa extra para os membros fundadores:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, e as 10 primeiras academias não repassam nenhuma porcentagem para o software.
+              <strong>0,0% de taxa extra para os membros fundadores:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, e as 5 primeiras academias não repassam nenhuma porcentagem para o software.
             </li>
             <li>
               <strong>Pagamentos na recepção:</strong> anote o dinheiro, cheque, Zelle, Venmo ou transferência que a academia recebe, e veja quem está atrasado, quem vence nos próximos 7 dias e quanto cada aluno deve. O BJJ-US não cobra ninguém ali: só registra o que a academia recebeu. Também dá para congelar uma matrícula entre duas datas.
             </li>
             <li>
-              <strong>Mensalidades automáticas (em breve):</strong> cada aluno ou responsável vai aprovar o valor, a frequência e a primeira data na própria página e cadastrar um cartão ou conta bancária; o Stripe vai cobrar na data certa, direto na conta Stripe da academia. As 10 primeiras academias, nossos membros fundadores, vão ter 0,0% de taxa do BJJ-US nas mensalidades.
+              <strong>Mensalidades automáticas (em breve):</strong> cada aluno ou responsável vai aprovar o valor, a frequência e a primeira data na própria página e cadastrar um cartão ou conta bancária; o Stripe vai cobrar na data certa, direto na conta Stripe da academia. As 5 primeiras academias, nossos membros fundadores, vão ter 0,0% de taxa do BJJ-US nas mensalidades.
             </li>
             <li>
               <strong>Termos digitais (waivers) e contas de família:</strong> alunos experimentais assinam o termo online antes da primeira aula, e pais gerenciam filhos menores de 16 anos em um único login.
