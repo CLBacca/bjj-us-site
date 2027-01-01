@@ -129,7 +129,7 @@ export default function SpanishPage() {
               <strong>Pagos en recepción:</strong> anota el efectivo, cheque, Zelle, Venmo o transferencia que recibe tu academia, y mira quién está atrasado, a quién le toca pagar en los próximos 7 días y cuánto debe cada alumno. BJJ-US no le cobra a nadie ahí: solo registra lo que recibió tu academia. También puedes congelar una membresía entre dos fechas.
             </li>
             <li>
-              <strong>Cuotas automáticas (próximamente):</strong> cada alumno o padre va a aceptar el monto, la frecuencia y la primera fecha en su propia página y agregar una tarjeta o cuenta bancaria; Stripe va a cobrar a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 5 academias, nuestros miembros fundadores, van a tener 0.0% de recargo de BJJ-US en las cuotas.
+              <strong>Cuotas automáticas:</strong> cada alumno o padre acepta el monto, la frecuencia y la primera fecha en su propia página y agrega una tarjeta o cuenta bancaria; Stripe cobra a tiempo, directo en la cuenta de Stripe de tu academia. Las primeras 5 academias, nuestros miembros fundadores, tienen 0.0% de recargo de BJJ-US en las cuotas.
             </li>
             <li>
               <strong>Exenciones digitales (waivers) y cuentas familiares:</strong> estudiantes de prueba firman online antes de su primera clase, y los padres gestionan a sus hijos menores de 16 años desde un solo inicio de sesión.
@@ -149,7 +149,7 @@ export default function SpanishPage() {
           links={[
             { href: "/bjj-belt-tracking/", label: "Belt tracking" },
             { href: "/bjj-gym-billing/", label: "Shop & event payments" },
-            { href: "/bjj-membership-dues/", label: "Membership dues (soon)" },
+            { href: "/bjj-membership-dues/", label: "Membership dues" },
             { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
             { href: "/compare/", label: "Compare" },
           ]}

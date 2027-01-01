@@ -64,7 +64,7 @@ that may cancel emails), then `NEXT_PUBLIC_WAIVER_TIPS: "1"` for the build in
 | `/bjj-attendance-app/` | Feature page: confirmed check-ins and attendance |
 | `/bjj-belt-tracking/` | Feature page: belts, stripes, promotion guidelines (numbers mirror the backend's DEFAULT_GUIDELINES) |
 | `/bjj-gym-waivers/` | Free sample waiver (`lib/sample-waiver.ts`, the same text as the app's template; its Word file is `public/assets/bjj-waiver-template.docx` — change them together), signing in the app and online |
-| `/bjj-membership-dues/` | Feature page, marked **coming soon** until Stripe Connect is on in production (since 2026-12-30; when it's on, take "coming soon" off this page, the payments page, home FAQ, nav/footer, PT/ES and the llms files): members' dues charged automatically (JJ APP `src/dues.py`; the payer's page is `/pay/`). 0.0% on dues is for founding members only (the first 5 gyms); every other 0.0% claim on the site covers shop, lesson and event payments |
+| `/bjj-membership-dues/` | Feature page, shown as available since 2027-01-01 (needs Stripe Connect on in production): members' dues charged automatically (JJ APP `src/dues.py`; the payer's page is `/pay/`). 0.0% on dues is for founding members only (the first 5 gyms); every other 0.0% claim on the site covers shop, lesson and event payments |
 | `/branded-gym-app/` | Feature page: each gym's name, logo and colors |
 | `/families/` | Kids and families — App Store Age Suitability URL: how children use the app, what it leaves out, who sees a child's information |
 | `/waiver/?gym=<subdomain>` | A gym's waiver for trial students (no account yet); `&t=<token>` is a lead's personal link. Talks to `api.bjj-us.com/public/waiver` (JJ APP `src/waiver_web.py`); locally to `127.0.0.1:8001` |

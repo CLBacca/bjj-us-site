@@ -45,7 +45,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Can BJJ-US collect members' monthly dues?",
     answer:
-      "Not yet: automatic membership dues are coming soon. When they open, you'll ask members from the admin website, each payer will agree to the amount, how often and the first date on their own page and add a card or bank account, and Stripe will charge them on schedule into your gym's own Stripe account. Our first 5 gyms, our founding members, will pay 0.0% BJJ-US markup on dues. Until then, track cash, check and Zelle payments on Front desk payments.",
+      "Yes. You ask members from the admin website, each payer agrees to the amount, how often and the first date on their own page and adds a card or bank account, and Stripe charges them on schedule into your gym's own Stripe account. Our first 5 gyms, our founding members, pay 0.0% BJJ-US markup on dues. Cash, check and Zelle payments are tracked on Front desk payments.",
   },
   {
     question: "Does my gym get its own branded app?",

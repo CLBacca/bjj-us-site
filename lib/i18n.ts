@@ -9,7 +9,7 @@ const FEATURE_LINKS = [
   { href: "/bjj-attendance-app/", label: "Attendance & Check-In" },
   { href: "/bjj-belt-tracking/", label: "Belt & Stripe Tracking" },
   { href: "/bjj-gym-billing/", label: "Card Payments" },
-  { href: "/bjj-membership-dues/", label: "Membership Dues (Soon)" },
+  { href: "/bjj-membership-dues/", label: "Membership Dues" },
   { href: "/bjj-gym-waivers/", label: "Digital Waivers" },
   { href: "/branded-gym-app/", label: "Branded Gym App" },
   { href: "/bjj-round-timer/", label: "Free BJJ Round Timer" },
