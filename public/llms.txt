@@ -50,6 +50,7 @@
 - [Free BJJ Round Timer](https://bjj-us.com/bjj-round-timer/): Free web and gym-TV round timer with IBJJF belt match durations, Live Roll, Positional, Shark Tank, Tabata, EMOM, and full-screen phase colors.
 - [Kids & Family Accounts](https://bjj-us.com/families/): App Store 9+ suitability, how parents manage children under 16 from one login, what the app excludes (no chat, social feed, or ads), and child privacy rules.
 - [BJJ-US vs. General Gym Software](https://bjj-us.com/compare/): Side-by-side comparison of BJJ-US against general multi-discipline gym software across belts, confirmed check-ins, branded apps, Stripe fees, and languages.
+- [Founding Gyms](https://bjj-us.com/founding-gyms/): The offer for the first 5 gyms: 6 months free, then the same price they pay for their gym system today (locked as the gym grows), 0% BJJ-US fees for as long as they stay (Stripe's own fees apply), setup and member move done by BJJ-US, and ongoing support. In return: an honest written opinion, short videos and the gym's logo on bjj-us.com.
 - [Support & Help Center](https://bjj-us.com/support/): Member and gym staff troubleshooting for invite codes, check-ins, location privacy, Apple Health, family accounts, and waivers.
 - [BJJ-US em Português (EUA)](https://bjj-us.com/pt/): Portuguese overview of BJJ-US for Brazilian Jiu-Jitsu academy owners in the United States.
 - [BJJ-US en Español (EE. UU.)](https://bjj-us.com/es/): Spanish overview of BJJ-US for Brazilian Jiu-Jitsu academy owners in the United States.

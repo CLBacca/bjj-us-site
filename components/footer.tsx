@@ -16,6 +16,7 @@ const FEATURE_LINKS = [
   { href: "/bjj-round-timer/", label: "Free BJJ round timer" },
   { href: "/families/", label: "Families" },
   { href: "/compare/", label: "Compare" },
+  { href: "/founding-gyms/", label: "Founding gyms" },
 ]
 
 const linkClass = "transition-colors hover:text-white"

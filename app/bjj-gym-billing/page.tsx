@@ -75,7 +75,7 @@ export default function BillingPage() {
       title="Stripe card payments for BJJ gyms"
       intro={
         <p>
-          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <strong>founding members</strong>, the first 5 gyms, pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
+          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <a href="/founding-gyms/">founding members</a>, the first 5 gyms, pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
         </p>
       }
       jsonLd={[

@@ -144,6 +144,7 @@ export function ContentPage({
   wide = false,
   children,
   cta,
+  closing,
   lang = "en",
 }: {
   // The breadcrumb's last item.
@@ -157,6 +158,8 @@ export function ContentPage({
   wide?: boolean
   children: ReactNode
   cta?: { title?: string; text?: string }
+  // Ends the page in place of the "Start Trial" box.
+  closing?: ReactNode
   // The Portuguese and Spanish pages end with the trial form itself: the home
   // page's is in English.
   lang?: Lang
@@ -191,7 +194,7 @@ export function ContentPage({
 
         {children}
 
-        {lang === "en" ? <TrialCta {...cta} /> : null}
+        {closing ?? (lang === "en" ? <TrialCta {...cta} /> : null)}
         </div>
         {lang === "en" ? null : <TrialSignup lang={lang} />}
       </main>
