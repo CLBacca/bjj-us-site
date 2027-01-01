@@ -60,11 +60,11 @@ const FAQS: FaqItem[] = [
   {
     question: "What will we pay after the 6 free months?",
     answer:
-      "The same as you pay for your gym system today. We agree on the amount with you in writing before you start, and it stays the same as your gym grows.",
+      "The same as you pay for your gym system today. The amount goes in a written agreement between BJJ-US and your gym before you start, and it stays the same as your gym grows.",
   },
   {
     question: "We don't use a gym system today. Can we still be a founding gym?",
-    answer: "Yes. We agree on a price with you in writing before you start.",
+    answer: "Yes. We agree on a price with you before you start, in a written agreement between BJJ-US and your gym.",
   },
   {
     question: "Are there really no fees?",
@@ -172,7 +172,7 @@ export default function FoundingGymsPage() {
         <h2>How moving in works</h2>
         <ol className="mt-4 list-decimal space-y-2 pl-5">
           <li>
-            <strong>We talk.</strong> You see the app, and we agree on the offer in writing.
+            <strong>We talk.</strong> You see the app, and we put the offer in a written agreement.
           </li>
           <li>
             <strong>You send us your member list.</strong> An export from your current system or a spreadsheet works.
