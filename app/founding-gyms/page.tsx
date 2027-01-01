@@ -18,8 +18,6 @@ import {
 // 6 months free, then the price of their current system, 0% BJJ-US fees, moved
 // in by us, support while they stay. In return: a written opinion, short
 // videos, their logo. Change a promise here only when the owner does.
-// Members' dues say "coming soon" until Stripe Connect is on in production
-// (see README, /bjj-membership-dues/).
 const PATH = "founding-gyms/"
 const DESCRIPTION =
   "The first 5 BJJ gyms on BJJ-US get 6 months free, then pay what they pay for their gym system today, with 0% BJJ-US fees and a full move-in done for them."
@@ -46,7 +44,7 @@ const OFFER = [
   },
   {
     title: "0% BJJ-US fees",
-    text: "For as long as you stay. Shop, private lesson and event payments go straight to your own Stripe account. Only Stripe’s processing fees apply.",
+    text: "For as long as you stay. Memberships, shop, private lesson and event payments go straight to your own Stripe account. Only Stripe’s processing fees apply.",
   },
   {
     title: "We do the computer part",
@@ -71,12 +69,12 @@ const FAQS: FaqItem[] = [
   {
     question: "Are there really no fees?",
     answer:
-      "BJJ-US takes 0% of your shop, private lesson and event payments for as long as you stay. Stripe charges its own processing fees, which go to Stripe, not to us.",
+      "BJJ-US takes 0% of your membership, shop, private lesson and event payments for as long as you stay. Stripe charges its own processing fees, which go to Stripe, not to us.",
   },
   {
     question: "Does the 0% include monthly memberships?",
     answer:
-      "Yes. Automatic membership dues are coming soon, and founding gyms will pay 0% BJJ-US fees on them too. Until then, you can track cash, check and Zelle payments, and who is behind.",
+      "Yes. We set up automatic membership payments with you when you join, and you pay 0% BJJ-US fees on them too. You can also track cash, check and Zelle payments, and who is behind.",
   },
   {
     question: "Do we have to say good things about BJJ-US?",
