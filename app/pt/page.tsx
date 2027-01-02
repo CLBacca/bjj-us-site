@@ -123,7 +123,7 @@ export default function PortuguesePage() {
               <strong>Vídeos de técnicas, foco semanal e cronômetro:</strong> biblioteca de aulas dos professores, foco da semana por turma (Gi, No-Gi, Feminino, Kids Gi, Kids No-Gi), glossário próprio da academia e cronômetro de rounds sem feed social nem anúncios.
             </li>
             <li>
-              <strong>0,0% de taxa extra para os membros fundadores:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, e as 5 primeiras academias não repassam nenhuma porcentagem para o software.
+              <strong>0,0% de taxa extra para os membros fundadores:</strong> os pagamentos da loja, das aulas particulares e dos seminários vão para a conta Stripe da sua academia, e as 5 primeiras academias ganham 6 meses grátis e não repassam nenhuma porcentagem para o software.
             </li>
             <li>
               <strong>Pagamentos na recepção:</strong> anote o dinheiro, cheque, Zelle, Venmo ou transferência que a academia recebe, e veja quem está atrasado, quem vence nos próximos 7 dias e quanto cada aluno deve. O BJJ-US não cobra ninguém ali: só registra o que a academia recebeu. Também dá para congelar uma matrícula entre duas datas.

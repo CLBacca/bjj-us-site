@@ -80,7 +80,7 @@ export function CapabilitiesBento() {
           <div>
             <h3 className="text-xl font-bold text-white">02. Card Payments to Your Own Stripe</h3>
             <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-              Sell gear, private lessons, and seminar spots in the app. Card payments go to your gym&rsquo;s own Stripe account. Our founding members, the first 5 gyms, pay 0.0% BJJ-US markup: only Stripe&rsquo;s standard card fees.
+              Sell gear, private lessons, and seminar spots in the app. Card payments go to your gym&rsquo;s own Stripe account. Our founding members, the first 5 gyms, get 6 months free and pay 0.0% BJJ-US markup: only Stripe&rsquo;s standard card fees.
             </p>
           </div>
 

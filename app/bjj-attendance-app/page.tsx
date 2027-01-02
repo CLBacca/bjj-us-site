@@ -66,7 +66,7 @@ export default function AttendancePage() {
           name: "BJJ Attendance App for Jiu-Jitsu Gyms",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2027-01-01",
         }),
         faqJsonLd(FAQS),
       ]}

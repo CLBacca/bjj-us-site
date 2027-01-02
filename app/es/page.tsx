@@ -123,7 +123,7 @@ export default function SpanishPage() {
               <strong>Videos de técnicas, enfoque semanal y temporizador:</strong> biblioteca de lecciones de tus profesores, enfoque semanal por programa (Gi, No-Gi, Mujeres, Kids Gi, Kids No-Gi), glosario privado de tu academia y temporizador de rounds—sin anuncios ni redes sociales.
             </li>
             <li>
-              <strong>0.0% de recargo para los miembros fundadores:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, y las primeras 5 academias no pierden ningún porcentaje en comisiones de software.
+              <strong>0.0% de recargo para los miembros fundadores:</strong> los pagos de la tienda, las clases privadas y los seminarios van a la cuenta de Stripe de tu academia, y las primeras 5 academias reciben 6 meses gratis y no pierden ningún porcentaje en comisiones de software.
             </li>
             <li>
               <strong>Pagos en recepción:</strong> anota el efectivo, cheque, Zelle, Venmo o transferencia que recibe tu academia, y mira quién está atrasado, a quién le toca pagar en los próximos 7 días y cuánto debe cada alumno. BJJ-US no le cobra a nadie ahí: solo registra lo que recibió tu academia. También puedes congelar una membresía entre dos fechas.

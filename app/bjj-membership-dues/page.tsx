@@ -133,7 +133,7 @@ export default function MembershipDuesPage() {
 
         <h2>Founding members: 0.0% markup on dues</h2>
         <p>
-          Our first 5 gyms are founding members. BJJ-US adds 0.0% to their members&rsquo; dues, so they pay only
+          Our first 5 gyms are <a href="/founding-gyms/">founding members</a>: they get 6 months free, and BJJ-US adds 0.0% to their members&rsquo; dues, so they pay only
           Stripe&rsquo;s standard fees. For other gyms, email{" "}
           <a href="mailto:support@bjj-us.com">support@bjj-us.com</a>.
         </p>

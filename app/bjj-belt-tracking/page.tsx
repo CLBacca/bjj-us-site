@@ -72,7 +72,7 @@ export default function BeltTrackingPage() {
           name: "BJJ Belt and Stripe Tracking for Gyms",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2027-01-01",
         }),
         faqJsonLd(FAQS),
       ]}

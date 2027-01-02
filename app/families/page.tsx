@@ -32,7 +32,7 @@ export default function FamiliesPage() {
           name: "Kids BJJ Gym App & Family Accounts",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-11-03",
+          dateModified: "2027-01-01",
         }),
       ]}
       intro={
@@ -45,7 +45,7 @@ export default function FamiliesPage() {
       }
       cta={{
         title: "Run a jiu-jitsu gym?",
-        text: "Every gym starts with a 14-day free trial. Members always download the app for free.",
+        text: "Every gym starts with a 30-day free trial. Members always download the app for free.",
       }}
     >
       <div className={prose}>

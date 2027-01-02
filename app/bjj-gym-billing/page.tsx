@@ -63,7 +63,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Does BJJ-US show my gym's prices publicly?",
     answer:
-      "Your academy's shop items are visible inside your gym's branded experience. For BJJ-US platform pricing, every gym starts with a 14-day free trial and can email support@bjj-us.com or book a demo.",
+      "Your academy's shop items are visible inside your gym's branded experience. For BJJ-US platform pricing, every gym starts with a 30-day free trial and can email support@bjj-us.com or book a demo.",
   },
 ]
 
@@ -75,7 +75,7 @@ export default function BillingPage() {
       title="Stripe card payments for BJJ gyms"
       intro={
         <p>
-          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <a href="/founding-gyms/">founding members</a>, the first 5 gyms, pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
+          Sell gear, private lessons, and seminar spots in your gym&rsquo;s app. Card payments go to your academy&rsquo;s own Stripe account, and our <a href="/founding-gyms/">founding members</a>, the first 5 gyms, get 6 months free and pay <strong>0.0% platform markup</strong>: only Stripe&rsquo;s standard processing fees.
         </p>
       }
       jsonLd={[

@@ -9,7 +9,7 @@ export interface FaqItem {
 
 // No prices on the site: gyms ask support for pricing.
 const priceAnswer =
-  `Every gym starts with a ${TRIAL_DAYS}-day free trial. For pricing, email support@bjj-us.com with your number of active students. ` +
+  `Every gym starts with a ${TRIAL_DAYS}-day free trial, and our first 5 gyms, our founding members, get 6 months free. For pricing, email support@bjj-us.com with your number of active students. ` +
   "Members always download the app for free."
 
 export const FAQ: FaqItem[] = [

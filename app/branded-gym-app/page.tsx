@@ -33,7 +33,7 @@ const FAQS: FaqItem[] = [
   },
   {
     question: "Does branding cost extra?",
-    answer: "No. Your name, logo and colors are always included, starting with a 14-day free trial.",
+    answer: "No. Your name, logo and colors are always included, starting with a 30-day free trial.",
   },
   {
     question: "How do members join my gym in the app?",
@@ -64,7 +64,7 @@ export default function BrandedAppPage() {
           name: "Branded BJJ Gym App With Your Logo & Colors",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2027-01-01",
         }),
         faqJsonLd(FAQS),
       ]}

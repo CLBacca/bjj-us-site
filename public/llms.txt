@@ -32,7 +32,7 @@
 - **Not built for:** Multi-discipline fitness/yoga/karate chains needing built-in email/SMS marketing automations or a standalone custom App Store listing per gym.
 
 ## Pricing
-- Every gym starts with a 14-day free trial.
+- Every gym starts with a 30-day free trial. Founding members (the first 5 gyms) get 6 months free: https://bjj-us.com/founding-gyms/
 - For pricing, email support@bjj-us.com with your active student count, call (984) 369-5010, or book a walkthrough at https://cal.com/bjj-us/demo.
 - Founding members (the first 5 gyms) pay 0.0% platform markup on shop, private lesson and event payments and on members' dues. Members always download the app for free.
 

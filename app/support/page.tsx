@@ -138,13 +138,13 @@ export default function SupportPage() {
           name: "BJJ-US App Support, Check-In & Waiver Help Center",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-30",
+          dateModified: "2027-01-01",
         }),
         faqJsonLd([...MEMBERS, ...STAFF]),
       ]}
       cta={{
         title: "Run a jiu-jitsu gym?",
-        text: "Every gym starts with a 14-day free trial. Members always download the app for free.",
+        text: "Every gym starts with a 30-day free trial. Members always download the app for free.",
       }}
     >
       <FaqList items={MEMBERS} />

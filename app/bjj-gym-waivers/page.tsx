@@ -83,7 +83,7 @@ export default function WaiversPage() {
           name: "Free BJJ Waiver Template & Online Waivers for Gyms",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-30",
+          dateModified: "2027-01-01",
         }),
         faqJsonLd(FAQS),
       ]}

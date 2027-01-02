@@ -197,7 +197,7 @@ export default function ComparePage() {
           <div>
             <h3 className="text-lg font-semibold text-white">0.0% markup for founding members</h3>
             <p className="mt-2 text-sm leading-relaxed text-zinc-300">
-              Payments go to your gym&rsquo;s own Stripe account. For our first 5 gyms, BJJ-US adds nothing on shop orders, private lessons or event sign-ups; they pay only Stripe&rsquo;s standard fees.
+              Payments go to your gym&rsquo;s own Stripe account. Our first 5 gyms get 6 months free, and BJJ-US adds nothing on their shop orders, private lessons or event sign-ups; they pay only Stripe&rsquo;s standard fees.
             </p>
           </div>
         </section>

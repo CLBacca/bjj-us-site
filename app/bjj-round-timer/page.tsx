@@ -91,7 +91,7 @@ export default function RoundTimerPage() {
           name: "Free BJJ Round Timer for Jiu-Jitsu Sparring & TVs",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2027-01-01",
         }),
         webAppJsonLd,
         faqJsonLd(FAQS),
