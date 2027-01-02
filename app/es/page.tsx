@@ -70,7 +70,7 @@ const FAQS: FaqItem[] = [
   {
     question: "¿Funciona en iPhone, Android y computadora?",
     answer:
-      "La app para miembros ya está disponible en iPhone y iPad en el App Store, y el panel web para dueños y profesores funciona desde cualquier navegador en admin.bjj-us.com. La versión de Android llegará pronto.",
+      "La app para miembros ya está disponible en iPhone y iPad en el App Store, y el panel web para dueños y profesores funciona desde cualquier navegador en admin.bjj-us.com. La versión de Android está en fase de pruebas y llegará pronto.",
   },
 ]
 

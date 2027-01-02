@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import { pageMetadata } from "@/lib/page-metadata"
+import { TRIAL_DAYS } from "@/lib/trial"
 
 import {
   breadcrumbJsonLd,
@@ -94,10 +95,10 @@ const MEMBERS: FaqItem[] = [
   {
     question: "I run a gym. How do I get BJJ-US?",
     answer:
-      "Email support@bjj-us.com with your gym's name, logo and the owner's email, and we'll set you up. Prefer to talk? Call (984) 369-5010.",
+      `Email support@bjj-us.com with your gym's name, logo and the owner's email, and we'll set you up. Every gym starts with a ${TRIAL_DAYS}-day free trial, and our first 5 gyms get 6 months free. Prefer to talk? Call (984) 369-5010.`,
     rich: (
       <>
-        Email <a href="mailto:support@bjj-us.com?subject=Set%20up%20my%20gym">support@bjj-us.com</a> with your gym&rsquo;s name, logo and the owner&rsquo;s email, and we&rsquo;ll set you up. Prefer to talk? Call <a href="tel:+19843695010">(984) 369-5010</a>.
+        Email <a href="mailto:support@bjj-us.com?subject=Set%20up%20my%20gym">support@bjj-us.com</a> with your gym&rsquo;s name, logo and the owner&rsquo;s email, and we&rsquo;ll set you up. Every gym starts with a {TRIAL_DAYS}-day free trial, and our <a href="/founding-gyms/">first 5 gyms</a> get 6 months free. Prefer to talk? Call <a href="tel:+19843695010">(984) 369-5010</a>.
       </>
     ),
   },

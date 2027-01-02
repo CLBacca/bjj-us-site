@@ -70,7 +70,7 @@ const FAQS: FaqItem[] = [
   {
     question: "O app já está disponível para iPhone e Android?",
     answer:
-      "O aplicativo de alunos já está no ar na App Store para iPhone e iPad, e o painel administrativo web funciona em qualquer navegador em admin.bjj-us.com. A versão Android está chegando em breve.",
+      "O aplicativo de alunos já está no ar na App Store para iPhone e iPad, e o painel administrativo web funciona em qualquer navegador em admin.bjj-us.com. A versão Android está em fase de testes e chega em breve.",
   },
 ]
 

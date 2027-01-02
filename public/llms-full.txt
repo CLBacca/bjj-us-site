@@ -68,6 +68,9 @@ A: BJJ-US is the app that keeps your Jiu-Jitsu academy in your pocket: classes, 
 **Q: Who is BJJ-US best for?**
 A: Best for US Brazilian Jiu-Jitsu academies—adult, kids, or family programs—that want their own branded member app, IBJJF-aligned belt tracking, confirmed attendance, and shop and event payments to their own Stripe account, without generic fitness clutter.
 
+**Q: What is BJJ academy software?**
+A: BJJ academy software, sometimes called a BJJ gym management system, is software built around how a jiu-jitsu gym runs: the class schedule, check-ins, belts and stripes, waivers, families and payments. BJJ-US is BJJ gym software for US academies: members use a free app with your gym's name, logo and colors, and owners and professors run the academy from an admin website, with confirmed check-ins, IBJJF-aligned belt and stripe tracking for adults and kids, digital waivers, and card payments for gear, private lessons and events into the gym's own Stripe account.
+
 **Q: How much does BJJ-US cost?**
 A: Every gym starts with a 30-day free trial, and our first 5 gyms, our founding members, get 6 months free. For pricing, email support@bjj-us.com with your number of active students. Members always download the app for free.
 
@@ -99,7 +102,7 @@ A: Yes. A parent manages their children under 16 from one login: checking them i
 A: Yes. Start from our waiver template with your gym's legal name, address, and state filled in. Members sign in the app, trial students sign online on your branded waiver page before their first class (no account required), and parents sign for kids. Every signature is stored with the exact version signed.
 
 **Q: Is BJJ-US available on iPhone, Android, and the web?**
-A: The BJJ-US member app is live on iPhone and iPad on the App Store, and owners and professors manage the academy from any browser at admin.bjj-us.com. The Android member app is coming soon.
+A: The BJJ-US member app is live on iPhone and iPad on the App Store, and owners and professors manage the academy from any browser at admin.bjj-us.com. The Android member app is in testing and coming soon.
 
 **Q: Can I import my current members and how fast can my gym go live?**
 A: Your gym can go live the same day. Send your gym's name, logo, brand color, and owner email, then import your members on admin.bjj-us.com from your old gym software's CSV export, whatever its column names, or from the BJJ-US template (names, birth dates, belts, stripes, parent links, start dates, and plans). BJJ-US creates an invite code for each adult member to join. You can also import your class history (one row per check-in), so past training days count toward each member's next stripe or belt; streaks, badges and reports start fresh in BJJ-US. Every import can be undone.

@@ -38,7 +38,7 @@ const FAQS: FaqItem[] = [
   {
     question: "How do members join my gym in the app?",
     answer:
-      "With an invite code from your gym. You can upload your member list as a spreadsheet (CSV) on the BJJ-US admin website, and BJJ-US creates an invite code for each member.",
+      "With an invite code from your gym. You can upload your member list as a spreadsheet (CSV) on the BJJ-US admin website, and BJJ-US creates an invite code for each adult member. Parents add their kids from their own login.",
   },
   {
     question: "Is the app available in Portuguese or Spanish?",

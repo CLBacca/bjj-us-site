@@ -80,7 +80,7 @@ export const FAQ: FaqItem[] = [
   {
     question: "Is BJJ-US available on iPhone, Android, and the web?",
     answer:
-      "The BJJ-US member app is live on iPhone and iPad on the App Store, and owners and professors manage the academy from any browser at admin.bjj-us.com. The Android member app is coming soon.",
+      "The BJJ-US member app is live on iPhone and iPad on the App Store, and owners and professors manage the academy from any browser at admin.bjj-us.com. The Android member app is in testing and coming soon.",
   },
   {
     question: "Can I import my current members and how fast can my gym go live?",
