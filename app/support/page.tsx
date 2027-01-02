@@ -138,7 +138,7 @@ export default function SupportPage() {
           name: "BJJ-US App Support, Check-In & Waiver Help Center",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-16",
+          dateModified: "2026-12-30",
         }),
         faqJsonLd([...MEMBERS, ...STAFF]),
       ]}
