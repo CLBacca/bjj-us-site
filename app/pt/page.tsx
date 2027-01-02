@@ -81,7 +81,7 @@ const webPagePt = {
   url: `https://bjj-us.com/${PATH}`,
   description: DESCRIPTION,
   inLanguage: "pt",
-  dateModified: "2026-12-30",
+  dateModified: "2027-01-01",
   isPartOf: { "@id": "https://bjj-us.com/#website" },
   publisher: { "@id": "https://bjj-us.com/#org" },
 }

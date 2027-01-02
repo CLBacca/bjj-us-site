@@ -98,7 +98,7 @@ const structuredData = [
     name: "BJJ-US vs. General Gym Software",
     path: "compare/",
     description: DESCRIPTION,
-    dateModified: "2026-12-30",
+    dateModified: "2027-01-01",
   }),
   faqJsonLd(FAQS),
 ]

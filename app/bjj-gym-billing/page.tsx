@@ -84,7 +84,7 @@ export default function BillingPage() {
           name: "Stripe Card Payments for Your BJJ Gym",
           path: PATH,
           description: DESCRIPTION,
-          dateModified: "2026-12-30",
+          dateModified: "2027-01-01",
         }),
         faqJsonLd(FAQS),
       ]}
